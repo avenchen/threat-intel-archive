@@ -1,0 +1,3 @@
+interface:
+  display_name: "威脅情資分析助理"
+  short_description: "Build and verify daily defensive threat intelligence reports"

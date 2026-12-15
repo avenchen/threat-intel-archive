@@ -1,0 +1,50 @@
+{
+  "day": "2099-12-15",
+  "scope": "離線演練（合成資料，非實際公告）｜台北時間 00:00–23:59。",
+  "editorial": "此演練只用於測試格式、去重、來源與搜尋。",
+  "coverage": [],
+  "items": [
+    {
+      "id": "CVE-2099-99001",
+      "product": "示範服務 Alpha",
+      "affected": "示範版本 1.0",
+      "fix": "示範修補版本 1.1",
+      "profile": "dos",
+      "score": 9.2,
+      "score_ver": "3.1",
+      "score_source": "合成測試",
+      "kev": false,
+      "network": true,
+      "attack": "T1499.004",
+      "attack_basis": "合成演練，不代表實際攻擊。",
+      "sources": [{"source_id": "nist-nvd", "url": "https://example.org/advisories/demo-a"}]
+    },
+    {
+      "id": "TVN-209912001",
+      "canonical_id": "CVE-2099-99001",
+      "product": "同一筆示範服務 Alpha",
+      "profile": "dos",
+      "score": 9.2,
+      "kev": false,
+      "sources": [{"source_id": "twcert-tvn", "url": "https://example.org/advisories/demo-alias"}]
+    },
+    {
+      "id": "CVE-2099-99002",
+      "product": "示範套件 Beta",
+      "profile": "unknown",
+      "severity_reason": "合成 KEV 測試",
+      "score": 0,
+      "kev": true,
+      "attack": "",
+      "sources": [{"source_id": "cisa-kev", "url": "https://example.org/advisories/demo-b"}]
+    },
+    {
+      "id": "CVE-2099-99003",
+      "product": "示範套件 Gamma",
+      "profile": "unknown",
+      "score": 6.0,
+      "kev": false,
+      "sources": [{"source_id": "nist-nvd", "url": "https://example.org/advisories/demo-c"}]
+    }
+  ]
+}
