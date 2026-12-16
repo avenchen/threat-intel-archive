@@ -87,11 +87,8 @@ jobs:
             git push
           fi
 
-      - name: Configure Pages (auto-enable)
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-
+      # 首次需在 Settings → Pages → Source 選「GitHub Actions」啟用一次（內建 token
+      # 無權自動建立 Pages 站台）。啟用後以下步驟即可自動發佈。
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
