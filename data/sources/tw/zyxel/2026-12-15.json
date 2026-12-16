@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "tw",
+    "id": "zyxel",
+    "name": "合勤科技",
+    "url": "https://www.zyxel.com/global/en/support/security-advisories",
+    "scope": "邊界設備",
+    "path": "sources/tw/zyxel",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "zyxel",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.zyxel.com/global/en/support/security-advisories",
+    "checked_utc": "2026-12-15T10:01:17.212457+00:00"
+  },
+  "items": []
+}

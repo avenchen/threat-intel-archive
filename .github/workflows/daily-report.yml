@@ -1,0 +1,97 @@
+name: Daily Threat Intel Report
+
+# 每日台北 05:00（= 21:00 UTC 前一日）自動產出前一完整台北曆日的高風險漏洞日報，
+# 提交資料到 data/，並把可瀏覽網站發佈到 GitHub Pages。純防禦通報，不做漏洞重現。
+on:
+  schedule:
+    - cron: '0 21 * * *'      # 05:00 Asia/Taipei
+  workflow_dispatch:
+    inputs:
+      day:
+        description: '指定日期 YYYY-MM-DD（留空＝前一完整台北曆日）'
+        required: false
+        default: ''
+
+permissions:
+  contents: write     # 提交 data/
+  pages: write        # 發佈 Pages
+  id-token: write     # Pages 部署驗證
+
+concurrency:
+  group: daily-threat-intel
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Compute target day (Asia/Taipei)
+        id: day
+        run: |
+          IN='${{ github.event.inputs.day }}'
+          if [ -n "$IN" ]; then DAY="$IN"; else DAY="$(TZ=Asia/Taipei date -d 'yesterday' +%F)"; fi
+          echo "day=$DAY" >> "$GITHUB_OUTPUT"
+          echo "目標日：$DAY"
+
+      - name: Generate daily report
+        env:
+          THREAT_INTEL_WORKSPACE: ${{ github.workspace }}/data
+          DAY: ${{ steps.day.outputs.day }}
+        run: |
+          set -euo pipefail
+          cd skill/threat-intelligence-assistant
+          STAGE="$(mktemp -d)"
+          python3 scripts/collect.py "$DAY" "$STAGE"
+          python3 scripts/normalize-public.py "$STAGE"
+          python3 scripts/render.py "$THREAT_INTEL_WORKSPACE/intake/$DAY.json"
+          python3 scripts/artifacts.py verify "$DAY"
+          mkdir -p "$THREAT_INTEL_WORKSPACE/zip"
+          rm -f "$THREAT_INTEL_WORKSPACE/zip/$DAY.zip"
+          python3 scripts/artifacts.py pack "$DAY" --out "$THREAT_INTEL_WORKSPACE/zip/$DAY.zip"
+          rm -rf "$STAGE"
+
+      - name: Build site for all archived days
+        env:
+          THREAT_INTEL_WORKSPACE: ${{ github.workspace }}/data
+        run: |
+          set -euo pipefail
+          cd skill/threat-intelligence-assistant
+          DATES=$(ls "$THREAT_INTEL_WORKSPACE/report" | grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' | sort)
+          ARGS=""
+          for d in $DATES; do ARGS="$ARGS --date $d"; done
+          rm -rf "$GITHUB_WORKSPACE/_site"
+          python3 scripts/artifacts.py archive --out "$GITHUB_WORKSPACE/_site" $ARGS
+
+      - name: Commit archived data
+        env:
+          DAY: ${{ steps.day.outputs.day }}
+        run: |
+          git config user.name "threat-intel-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "資料無變更，略過提交"
+          else
+            git commit -m "chore(archive): ${DAY} 高風險漏洞日報 [skip ci]"
+            git push
+          fi
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4

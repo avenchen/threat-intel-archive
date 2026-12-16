@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "tw",
+    "id": "asus",
+    "name": "華碩",
+    "url": "https://www.asus.com/content/asus-product-security-advisory/",
+    "scope": "路由器與終端",
+    "path": "sources/tw/asus",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "asus",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.asus.com/content/asus-product-security-advisory/",
+    "checked_utc": "2026-12-15T10:01:17.023554+00:00"
+  },
+  "items": []
+}

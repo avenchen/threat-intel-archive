@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "github-advisory",
+    "name": "GitHub Advisory Database",
+    "url": "https://github.com/advisories",
+    "scope": "開源套件",
+    "path": "sources/intl/github-advisory",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "github-advisory",
+    "status": "入口無法確認／須人工複核",
+    "http": "403",
+    "url_checked": "https://github.com/advisories",
+    "checked_utc": "2026-12-15T11:46:31.282887+00:00"
+  },
+  "items": []
+}

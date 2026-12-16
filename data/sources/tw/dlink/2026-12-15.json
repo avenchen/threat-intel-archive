@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "tw",
+    "id": "dlink",
+    "name": "友訊科技",
+    "url": "https://www.dlink.com/en/security-advisories",
+    "scope": "網通",
+    "path": "sources/tw/dlink",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "dlink",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.dlink.com/en/security-advisories",
+    "checked_utc": "2026-12-15T10:01:18.196056+00:00"
+  },
+  "items": []
+}

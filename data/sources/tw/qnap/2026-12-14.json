@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "tw",
+    "id": "qnap",
+    "name": "威聯通科技",
+    "url": "https://www.qnap.com/zh-tw/security-advisories",
+    "scope": "NAS",
+    "path": "sources/tw/qnap",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "qnap",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.qnap.com/zh-tw/security-advisories",
+    "checked_utc": "2026-12-15T11:46:33.302223+00:00"
+  },
+  "items": []
+}

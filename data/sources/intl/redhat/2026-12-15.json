@@ -1,0 +1,101 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "redhat",
+    "name": "Red Hat Security",
+    "url": "https://access.redhat.com/security/security-updates/",
+    "scope": "Linux",
+    "path": "sources/intl/redhat",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "redhat",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://access.redhat.com/security/security-updates/",
+    "checked_utc": "2026-12-15T10:01:16.125209+00:00"
+  },
+  "items": [
+    {
+      "id": "CVE-2026-151681",
+      "product": "Red Hat Self-service automation portal 2",
+      "profile": "scope",
+      "score": 9.9,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T02:20:14+08:00（NVD）；CNA 2026-12-15T01:12:11+08:00",
+      "updated": "2026-12-15T02:20:14+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-151681"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "嚴重"
+    },
+    {
+      "id": "CVE-2026-151682",
+      "product": "Red Hat Ansible Automation Orchestrator 2026",
+      "profile": "scope",
+      "score": 9.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T02:20:14+08:00（NVD）；CNA 2026-12-15T01:12:17+08:00",
+      "updated": "2026-12-15T02:20:14+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-151682"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "嚴重"
+    },
+    {
+      "id": "CVE-2026-151693",
+      "product": "Red Hat OpenShift Service Mesh 3",
+      "profile": "scope",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T02:20:14+08:00（NVD）；CNA 2026-12-15T01:12:17+08:00",
+      "updated": "2026-12-15T04:18:47+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-151693"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "高風險"
+    }
+  ]
+}

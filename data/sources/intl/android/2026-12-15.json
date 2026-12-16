@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "android",
+    "name": "Android Security Bulletins",
+    "url": "https://source.android.com/docs/security/bulletin",
+    "scope": "行動裝置",
+    "path": "sources/intl/android",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "android",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://source.android.com/docs/security/bulletin",
+    "checked_utc": "2026-12-15T10:01:16.480261+00:00"
+  },
+  "items": []
+}
