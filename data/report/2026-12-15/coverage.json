@@ -10,7 +10,7 @@
     "status": "已讀官方 KEV 快照，與本期候選 CVE 比對",
     "http": "200",
     "url_checked": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
-    "checked_utc": "2026-12-16T07:10:17.240873+00:00"
+    "checked_utc": "2026-12-16T07:12:05.257832+00:00"
   },
   {
     "group": "intl",
@@ -23,7 +23,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.cisa.gov/news-events/ics-advisories",
-    "checked_utc": "2026-12-16T07:10:17.281026+00:00"
+    "checked_utc": "2026-12-16T07:12:05.342131+00:00"
   },
   {
     "group": "intl",
@@ -36,7 +36,7 @@
     "status": "已查 NVD API 台北公告時間窗；依 NVD published，與原廠首次公布時間可能不同",
     "http": "200",
     "url_checked": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=1",
-    "checked_utc": "2026-12-16T07:10:17.644925+00:00"
+    "checked_utc": "2026-12-16T07:12:24.564455+00:00"
   },
   {
     "group": "intl",
@@ -49,7 +49,7 @@
     "status": "已以 CVE Program 核對 319 筆高／嚴重候選；非當日全站逐篇檢查",
     "http": "200",
     "url_checked": "https://www.cve.org/",
-    "checked_utc": "2026-12-16T07:10:17.220117+00:00"
+    "checked_utc": "2026-12-16T07:12:05.180174+00:00"
   },
   {
     "group": "intl",
@@ -62,7 +62,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://kb.cert.org/vuls/",
-    "checked_utc": "2026-12-16T07:10:17.662514+00:00"
+    "checked_utc": "2026-12-16T07:12:05.552821+00:00"
   },
   {
     "group": "intl",
@@ -75,7 +75,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://cert.cyber.gouv.fr/avis/",
-    "checked_utc": "2026-12-16T07:10:17.334739+00:00"
+    "checked_utc": "2026-12-16T07:12:05.366092+00:00"
   },
   {
     "group": "intl",
@@ -88,7 +88,7 @@
     "status": "入口無法確認／須人工複核",
     "http": "301",
     "url_checked": "https://cert.europa.eu/publications/security-advisories/",
-    "checked_utc": "2026-12-16T07:10:17.962084+00:00"
+    "checked_utc": "2026-12-16T07:12:06.122800+00:00"
   },
   {
     "group": "intl",
@@ -101,7 +101,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://jvn.jp/en/",
-    "checked_utc": "2026-12-16T07:10:17.382269+00:00"
+    "checked_utc": "2026-12-16T07:12:05.974873+00:00"
   },
   {
     "group": "intl",
@@ -114,7 +114,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.govcert.gov.hk/en/alerts.php",
-    "checked_utc": "2026-12-16T07:10:18.189113+00:00"
+    "checked_utc": "2026-12-16T07:12:06.247219+00:00"
   },
   {
     "group": "intl",
@@ -127,7 +127,7 @@
     "status": "入口無法確認／須人工複核",
     "http": "403",
     "url_checked": "https://www.csa.gov.sg/alerts-and-advisories",
-    "checked_utc": "2026-12-16T07:10:17.301016+00:00"
+    "checked_utc": "2026-12-16T07:12:05.223062+00:00"
   },
   {
     "group": "intl",
@@ -140,7 +140,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.incibe.es/en/incibe-cert/notices/alerts",
-    "checked_utc": "2026-12-16T07:10:29.066992+00:00"
+    "checked_utc": "2026-12-16T07:12:14.363709+00:00"
   },
   {
     "group": "intl",
@@ -153,7 +153,7 @@
     "status": "入口無法確認／須人工複核",
     "http": "000",
     "url_checked": "https://www.cert-in.org.in/s2cMainServlet?pageid=VLNLIST02",
-    "checked_utc": "2026-12-16T07:10:43.249894+00:00"
+    "checked_utc": "2026-12-16T07:12:31.231391+00:00"
   },
   {
     "group": "intl",
@@ -166,7 +166,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://github.com/advisories",
-    "checked_utc": "2026-12-16T07:10:17.996108+00:00"
+    "checked_utc": "2026-12-16T07:12:06.011757+00:00"
   },
   {
     "group": "intl",
@@ -179,7 +179,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://osv.dev/list",
-    "checked_utc": "2026-12-16T07:10:17.421429+00:00"
+    "checked_utc": "2026-12-16T07:12:05.422261+00:00"
   },
   {
     "group": "intl",
@@ -192,7 +192,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://ubuntu.com/security/notices",
-    "checked_utc": "2026-12-16T07:10:18.188851+00:00"
+    "checked_utc": "2026-12-16T07:12:07.653417+00:00"
   },
   {
     "group": "intl",
@@ -205,7 +205,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://security-tracker.debian.org/tracker/",
-    "checked_utc": "2026-12-16T07:10:17.733924+00:00"
+    "checked_utc": "2026-12-16T07:12:05.615041+00:00"
   },
   {
     "group": "intl",
@@ -218,7 +218,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://access.redhat.com/security/security-updates/",
-    "checked_utc": "2026-12-16T07:10:17.740706+00:00"
+    "checked_utc": "2026-12-16T07:12:05.526066+00:00"
   },
   {
     "group": "intl",
@@ -231,7 +231,7 @@
     "status": "入口無法確認／須人工複核",
     "http": "301",
     "url_checked": "https://www.suse.com/security/",
-    "checked_utc": "2026-12-16T07:10:17.780960+00:00"
+    "checked_utc": "2026-12-16T07:12:05.795919+00:00"
   },
   {
     "group": "intl",
@@ -244,7 +244,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://secdb.alpinelinux.org/",
-    "checked_utc": "2026-12-16T07:10:18.234185+00:00"
+    "checked_utc": "2026-12-16T07:12:06.027674+00:00"
   },
   {
     "group": "intl",
@@ -257,7 +257,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://security.archlinux.org/",
-    "checked_utc": "2026-12-16T07:10:18.674386+00:00"
+    "checked_utc": "2026-12-16T07:12:06.772560+00:00"
   },
   {
     "group": "intl",
@@ -270,7 +270,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.freebsd.org/security/advisories/",
-    "checked_utc": "2026-12-16T07:10:17.995514+00:00"
+    "checked_utc": "2026-12-16T07:12:06.104074+00:00"
   },
   {
     "group": "intl",
@@ -283,7 +283,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://msrc.microsoft.com/update-guide/",
-    "checked_utc": "2026-12-16T07:10:17.802672+00:00"
+    "checked_utc": "2026-12-16T07:12:05.997634+00:00"
   },
   {
     "group": "intl",
@@ -296,7 +296,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://support.apple.com/en-us/100100",
-    "checked_utc": "2026-12-16T07:10:17.890332+00:00"
+    "checked_utc": "2026-12-16T07:12:06.194707+00:00"
   },
   {
     "group": "intl",
@@ -309,7 +309,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://source.android.com/docs/security/bulletin",
-    "checked_utc": "2026-12-16T07:10:18.197745+00:00"
+    "checked_utc": "2026-12-16T07:12:06.454298+00:00"
   },
   {
     "group": "intl",
@@ -322,7 +322,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://chromereleases.googleblog.com/search/label/Stable%20updates",
-    "checked_utc": "2026-12-16T07:10:18.163801+00:00"
+    "checked_utc": "2026-12-16T07:12:06.234254+00:00"
   },
   {
     "group": "intl",
@@ -335,7 +335,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.mozilla.org/en-US/security/advisories/",
-    "checked_utc": "2026-12-16T07:10:18.362886+00:00"
+    "checked_utc": "2026-12-16T07:12:06.295197+00:00"
   },
   {
     "group": "intl",
@@ -348,7 +348,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://helpx.adobe.com/security.html",
-    "checked_utc": "2026-12-16T07:10:18.291646+00:00"
+    "checked_utc": "2026-12-16T07:12:06.335746+00:00"
   },
   {
     "group": "intl",
@@ -361,7 +361,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.oracle.com/security-alerts/",
-    "checked_utc": "2026-12-16T07:10:18.204185+00:00"
+    "checked_utc": "2026-12-16T07:12:06.183454+00:00"
   },
   {
     "group": "intl",
@@ -374,7 +374,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
-    "checked_utc": "2026-12-16T07:10:18.482280+00:00"
+    "checked_utc": "2026-12-16T07:12:06.393235+00:00"
   },
   {
     "group": "intl",
@@ -387,7 +387,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
-    "checked_utc": "2026-12-16T07:10:18.446644+00:00"
+    "checked_utc": "2026-12-16T07:12:06.533712+00:00"
   },
   {
     "group": "intl",
@@ -400,7 +400,7 @@
     "status": "入口無法確認／須人工複核",
     "http": "500",
     "url_checked": "https://www.fortiguard.com/psirt",
-    "checked_utc": "2026-12-16T07:10:18.840364+00:00"
+    "checked_utc": "2026-12-16T07:12:06.639475+00:00"
   },
   {
     "group": "intl",
@@ -413,7 +413,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://security.paloaltonetworks.com/",
-    "checked_utc": "2026-12-16T07:10:18.738289+00:00"
+    "checked_utc": "2026-12-16T07:12:06.694336+00:00"
   },
   {
     "group": "intl",
@@ -426,7 +426,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.postgresql.org/support/security/",
-    "checked_utc": "2026-12-16T07:10:19.130796+00:00"
+    "checked_utc": "2026-12-16T07:12:07.677154+00:00"
   },
   {
     "group": "intl",
@@ -439,7 +439,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://my.f5.com/manage/s/article/K67091411",
-    "checked_utc": "2026-12-16T07:10:19.257023+00:00"
+    "checked_utc": "2026-12-16T07:12:06.968915+00:00"
   },
   {
     "group": "intl",
@@ -452,7 +452,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://support.broadcom.com/web/ecx/security-advisory",
-    "checked_utc": "2026-12-16T07:10:18.523195+00:00"
+    "checked_utc": "2026-12-16T07:12:06.647574+00:00"
   },
   {
     "group": "intl",
@@ -465,7 +465,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.jenkins.io/security/advisories/",
-    "checked_utc": "2026-12-16T07:10:18.731941+00:00"
+    "checked_utc": "2026-12-16T07:12:07.041156+00:00"
   },
   {
     "group": "intl",
@@ -478,7 +478,7 @@
     "status": "入口無法確認／須人工複核",
     "http": "403",
     "url_checked": "https://www.dell.com/support/security/",
-    "checked_utc": "2026-12-16T07:10:18.538176+00:00"
+    "checked_utc": "2026-12-16T07:12:06.690075+00:00"
   },
   {
     "group": "intl",
@@ -491,7 +491,7 @@
     "status": "入口無法確認／須人工複核",
     "http": "301",
     "url_checked": "https://about.gitlab.com/releases/categories/patch-releases/",
-    "checked_utc": "2026-12-16T07:10:18.536117+00:00"
+    "checked_utc": "2026-12-16T07:12:06.675548+00:00"
   },
   {
     "group": "intl",
@@ -504,7 +504,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
-    "checked_utc": "2026-12-16T07:10:18.931588+00:00"
+    "checked_utc": "2026-12-16T07:12:06.961416+00:00"
   },
   {
     "group": "intl",
@@ -517,7 +517,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.drupal.org/security",
-    "checked_utc": "2026-12-16T07:10:19.131784+00:00"
+    "checked_utc": "2026-12-16T07:12:07.028910+00:00"
   },
   {
     "group": "tw",
@@ -530,7 +530,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.twcert.org.tw/tw/lp-132-1-1-60.html",
-    "checked_utc": "2026-12-16T07:10:20.169532+00:00"
+    "checked_utc": "2026-12-16T07:12:08.427667+00:00"
   },
   {
     "group": "tw",
@@ -543,7 +543,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/",
-    "checked_utc": "2026-12-16T07:10:18.693445+00:00"
+    "checked_utc": "2026-12-16T07:12:06.935264+00:00"
   },
   {
     "group": "tw",
@@ -556,7 +556,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.synology.com/zh-tw/security/advisory",
-    "checked_utc": "2026-12-16T07:10:19.117202+00:00"
+    "checked_utc": "2026-12-16T07:12:07.475803+00:00"
   },
   {
     "group": "tw",
@@ -569,7 +569,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.qnap.com/zh-tw/security-advisories",
-    "checked_utc": "2026-12-16T07:10:18.993331+00:00"
+    "checked_utc": "2026-12-16T07:12:07.065548+00:00"
   },
   {
     "group": "tw",
@@ -582,7 +582,7 @@
     "status": "入口無法確認／須人工複核",
     "http": "403",
     "url_checked": "https://www.asustor.com/security/security_advisory",
-    "checked_utc": "2026-12-16T07:10:18.949350+00:00"
+    "checked_utc": "2026-12-16T07:12:07.057122+00:00"
   },
   {
     "group": "tw",
@@ -595,7 +595,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.asus.com/content/asus-product-security-advisory/",
-    "checked_utc": "2026-12-16T07:10:20.204017+00:00"
+    "checked_utc": "2026-12-16T07:12:08.321391+00:00"
   },
   {
     "group": "tw",
@@ -608,7 +608,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.zyxel.com/global/en/support/security-advisories",
-    "checked_utc": "2026-12-16T07:10:19.063926+00:00"
+    "checked_utc": "2026-12-16T07:12:07.191085+00:00"
   },
   {
     "group": "tw",
@@ -621,7 +621,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.dlink.com/en/security-advisories",
-    "checked_utc": "2026-12-16T07:10:20.205311+00:00"
+    "checked_utc": "2026-12-16T07:12:08.112574+00:00"
   },
   {
     "group": "tw",
@@ -634,7 +634,7 @@
     "status": "入口無法確認／須人工複核",
     "http": "403",
     "url_checked": "https://www.moxa.com/en/support/product-support/security-advisory/security-advisories-all",
-    "checked_utc": "2026-12-16T07:10:19.032622+00:00"
+    "checked_utc": "2026-12-16T07:12:07.172062+00:00"
   },
   {
     "group": "tw",
@@ -647,7 +647,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.advantech.com/zh-tw/security-advisory",
-    "checked_utc": "2026-12-16T07:10:19.160082+00:00"
+    "checked_utc": "2026-12-16T07:12:07.179848+00:00"
   },
   {
     "group": "observation",
@@ -660,7 +660,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://cloud.google.com/blog/topics/threat-intelligence",
-    "checked_utc": "2026-12-16T07:10:19.207358+00:00"
+    "checked_utc": "2026-12-16T07:12:09.417628+00:00"
   },
   {
     "group": "observation",
@@ -673,7 +673,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/",
-    "checked_utc": "2026-12-16T07:10:19.251072+00:00"
+    "checked_utc": "2026-12-16T07:12:07.965093+00:00"
   },
   {
     "group": "observation",
@@ -686,7 +686,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://unit42.paloaltonetworks.com/category/threat-research/",
-    "checked_utc": "2026-12-16T07:10:19.309700+00:00"
+    "checked_utc": "2026-12-16T07:12:08.587698+00:00"
   },
   {
     "group": "observation",
@@ -699,7 +699,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.sophos.com/en-us/blog/category/threat-research",
-    "checked_utc": "2026-12-16T07:10:19.373171+00:00"
+    "checked_utc": "2026-12-16T07:12:07.738504+00:00"
   },
   {
     "group": "observation",
@@ -712,6 +712,6 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://www.trendmicro.com/en_us/research.html",
-    "checked_utc": "2026-12-16T07:10:19.367535+00:00"
+    "checked_utc": "2026-12-16T07:12:07.876629+00:00"
   }
 ]

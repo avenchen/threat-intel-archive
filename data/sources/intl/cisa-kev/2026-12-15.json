@@ -13,7 +13,7 @@
     "status": "已讀官方 KEV 快照，與本期候選 CVE 比對",
     "http": "200",
     "url_checked": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
-    "checked_utc": "2026-12-16T07:10:17.240873+00:00"
+    "checked_utc": "2026-12-16T07:12:05.257832+00:00"
   },
   "items": []
 }
