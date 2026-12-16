@@ -13,9 +13,154 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://support.apple.com/en-us/100100",
-    "checked_utc": "2026-12-15T10:01:16.123461+00:00"
+    "checked_utc": "2026-12-16T07:10:17.890332+00:00"
   },
   "items": [
+    {
+      "id": "CVE-2026-112450",
+      "product": "Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:00+08:00（NVD）；CNA 2026-12-15T05:21:20+08:00",
+      "updated": "2026-12-16T04:18:08+08:00",
+      "affected": "低於 26.7.4；低於 27.2；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149521"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149524"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149525"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149526"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112463",
+      "product": "Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:00+08:00（NVD）；CNA 2026-12-15T05:21:21+08:00",
+      "updated": "2026-12-16T04:18:08+08:00",
+      "affected": "低於 26.7.4；低於 27.2；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149521"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149524"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149525"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149526"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112489",
+      "product": "Apple macOS",
+      "profile": "local",
+      "score": 7.0,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:00+08:00（NVD）；CNA 2026-12-15T05:21:21+08:00",
+      "updated": "2026-12-16T06:19:08+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149521"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "本機檔案或權限邊界不足",
+      "path": "在本機或客戶端檔案作業中，預期權限或檔案邊界可能未生效。",
+      "detect": "稽核敏感位置的檔案擁有者、權限變更與異常檔案寫入。",
+      "mitigate": "更新；避免提升權限執行檔案操作並檢查現有檔案權限。",
+      "level": "高風險"
+    },
     {
       "id": "CVE-2026-112579",
       "product": "Apple macOS",
@@ -84,6 +229,635 @@
       "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
       "detect": "建立資產清單並保留異常服務與安全事件記錄。",
       "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112583",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:02+08:00（NVD）；CNA 2026-12-15T05:21:23+08:00",
+      "updated": "2026-12-16T06:19:08+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112587",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:03+08:00（NVD）；CNA 2026-12-15T05:21:24+08:00",
+      "updated": "2026-12-16T06:19:08+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112588",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:03+08:00（NVD）；CNA 2026-12-15T05:21:24+08:00",
+      "updated": "2026-12-16T06:19:09+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112592",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:03+08:00（NVD）；CNA 2026-12-15T05:21:24+08:00",
+      "updated": "2026-12-16T06:19:09+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112644",
+      "product": "Apple iOS and iPadOS／Apple macOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:05+08:00（NVD）；CNA 2026-12-15T05:21:26+08:00",
+      "updated": "2026-12-16T04:18:08+08:00",
+      "affected": "低於 26.7.2；低於 27.2；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149227"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149521"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149522"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112645",
+      "product": "Apple iOS and iPadOS／Apple macOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:05+08:00（NVD）；CNA 2026-12-15T05:21:27+08:00",
+      "updated": "2026-12-16T04:18:08+08:00",
+      "affected": "低於 26.7.2；低於 27.2；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149227"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149521"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149522"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112649",
+      "product": "Apple iOS and iPadOS／Apple macOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:05+08:00（NVD）；CNA 2026-12-15T05:21:27+08:00",
+      "updated": "2026-12-16T04:18:08+08:00",
+      "affected": "低於 26.7.2；低於 27.2；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149227"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149521"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149522"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112650",
+      "product": "Apple iOS and iPadOS／Apple macOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:06+08:00（NVD）；CNA 2026-12-15T05:21:27+08:00",
+      "updated": "2026-12-16T04:18:09+08:00",
+      "affected": "低於 26.7.2；低於 27.2；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149227"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149521"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149522"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112661",
+      "product": "Apple iOS and iPadOS／Apple macOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:06+08:00（NVD）；CNA 2026-12-15T05:21:28+08:00",
+      "updated": "2026-12-16T04:18:09+08:00",
+      "affected": "低於 26.7.2；低於 27.2；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149227"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149521"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149522"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149526"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112663",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:06+08:00（NVD）；CNA 2026-12-15T05:21:28+08:00",
+      "updated": "2026-12-16T06:19:09+08:00",
+      "affected": "低於 15.8.4；低於 26.7.2；低於 27.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149521"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149522"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112664",
+      "product": "Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:06+08:00（NVD）；CNA 2026-12-15T05:21:28+08:00",
+      "updated": "2026-12-16T04:18:09+08:00",
+      "affected": "低於 26.7.2；低於 27.2；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149227"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149521"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149522"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149524"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149526"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112667",
+      "product": "Apple iOS and iPadOS／Apple macOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:07+08:00（NVD）；CNA 2026-12-15T05:21:28+08:00",
+      "updated": "2026-12-16T04:18:09+08:00",
+      "affected": "低於 26.7.2；低於 27.2；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149227"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149522"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-112694",
+      "product": "Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:07+08:00（NVD）；CNA 2026-12-15T05:21:29+08:00",
+      "updated": "2026-12-16T06:19:09+08:00",
+      "affected": "低於 26.7.4；低於 27.2；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149230"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149521"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149524"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149525"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/149526"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-113923",
+      "product": "Apple iOS and iPadOS／Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:10+08:00（NVD）；CNA 2026-12-15T05:21:33+08:00",
+      "updated": "2026-12-16T06:19:10+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-113928",
+      "product": "Apple HomeView Software／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:11+08:00（NVD）；CNA 2026-12-15T05:21:33+08:00",
+      "updated": "2026-12-16T06:19:10+08:00",
+      "affected": "低於 27.3；低於 26.7.4；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
       "level": "高風險"
     },
     {
@@ -212,6 +986,65 @@
       "level": "高風險"
     },
     {
+      "id": "CVE-2026-113977",
+      "product": "Apple HomeView Software／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:12+08:00（NVD）；CNA 2026-12-15T05:21:34+08:00",
+      "updated": "2026-12-16T04:18:09+08:00",
+      "affected": "低於 27.3；低於 26.7.4；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
       "id": "CVE-2026-113990",
       "product": "Apple macOS",
       "profile": "scope",
@@ -279,6 +1112,68 @@
       "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
       "detect": "建立資產清單並保留異常服務與安全事件記錄。",
       "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-114006",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:13+08:00（NVD）；CNA 2026-12-15T05:21:36+08:00",
+      "updated": "2026-12-16T06:19:10+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-114009",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:13+08:00（NVD）；CNA 2026-12-15T05:21:36+08:00",
+      "updated": "2026-12-16T04:18:09+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
       "level": "高風險"
     },
     {
@@ -364,6 +1259,259 @@
       "level": "高風險"
     },
     {
+      "id": "CVE-2026-132333",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:22+08:00（NVD）；CNA 2026-12-15T05:21:41+08:00",
+      "updated": "2026-12-16T06:19:38+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132348",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:23+08:00（NVD）；CNA 2026-12-15T05:21:43+08:00",
+      "updated": "2026-12-16T06:19:38+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132366",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:25+08:00（NVD）；CNA 2026-12-15T05:21:45+08:00",
+      "updated": "2026-12-16T06:19:38+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132368",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:25+08:00（NVD）；CNA 2026-12-15T05:21:45+08:00",
+      "updated": "2026-12-16T06:19:38+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132377",
+      "product": "Apple iOS and iPadOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:25+08:00（NVD）；CNA 2026-12-15T05:21:46+08:00",
+      "updated": "2026-12-16T06:19:38+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132406",
+      "product": "Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:27+08:00（NVD）；CNA 2026-12-15T05:21:47+08:00",
+      "updated": "2026-12-16T04:19:53+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132408",
+      "product": "Apple HomeView Software／Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:27+08:00（NVD）；CNA 2026-12-15T05:21:47+08:00",
+      "updated": "2026-12-16T04:19:53+08:00",
+      "affected": "低於 27.3；低於 26.7.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
       "id": "CVE-2026-132409",
       "product": "Apple HomeView Software／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
       "profile": "memory",
@@ -400,6 +1548,45 @@
         {
           "source_id": "apple",
           "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132415",
+      "product": "Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:28+08:00（NVD）；CNA 2026-12-15T05:21:48+08:00",
+      "updated": "2026-12-16T04:19:53+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
         }
       ],
       "attack": "",
@@ -455,6 +1642,65 @@
       "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
       "detect": "關聯應用程式崩潰、重啟及異常流量。",
       "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132439",
+      "product": "Apple HomeView Software／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
+      "profile": "local",
+      "score": 7.0,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:30+08:00（NVD）；CNA 2026-12-15T05:21:50+08:00",
+      "updated": "2026-12-16T06:19:39+08:00",
+      "affected": "低於 27.3；低於 26.7.4；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "本機檔案或權限邊界不足",
+      "path": "在本機或客戶端檔案作業中，預期權限或檔案邊界可能未生效。",
+      "detect": "稽核敏感位置的檔案擁有者、權限變更與異常檔案寫入。",
+      "mitigate": "更新；避免提升權限執行檔案操作並檢查現有檔案權限。",
       "level": "高風險"
     },
     {
@@ -520,6 +1766,112 @@
       "level": "嚴重"
     },
     {
+      "id": "CVE-2026-132490",
+      "product": "Apple HomeView Software／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:34+08:00（NVD）；CNA 2026-12-15T05:21:55+08:00",
+      "updated": "2026-12-16T06:19:39+08:00",
+      "affected": "低於 27.3；低於 26.7.4；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132509",
+      "product": "Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:34+08:00（NVD）；CNA 2026-12-15T05:21:55+08:00",
+      "updated": "2026-12-16T04:19:53+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
       "id": "CVE-2026-132512",
       "product": "Apple HomeView Software／Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS",
       "profile": "memory",
@@ -571,6 +1923,96 @@
       "level": "高風險"
     },
     {
+      "id": "CVE-2026-132515",
+      "product": "Apple HomeView Software／Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:35+08:00（NVD）；CNA 2026-12-15T05:21:56+08:00",
+      "updated": "2026-12-16T04:19:53+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132517",
+      "product": "Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:35+08:00（NVD）；CNA 2026-12-15T05:21:56+08:00",
+      "updated": "2026-12-16T04:19:54+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
       "id": "CVE-2026-132519",
       "product": "Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple visionOS",
       "profile": "memory",
@@ -603,6 +2045,194 @@
         {
           "source_id": "apple",
           "url": "https://support.apple.com/en-us/150149"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132520",
+      "product": "Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:35+08:00（NVD）；CNA 2026-12-15T05:21:57+08:00",
+      "updated": "2026-12-16T04:19:54+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132521",
+      "product": "Apple HomeView Software／Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:36+08:00（NVD）；CNA 2026-12-15T05:21:57+08:00",
+      "updated": "2026-12-16T04:19:54+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132528",
+      "product": "Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple visionOS",
+      "profile": "local",
+      "score": 7.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:36+08:00（NVD）；CNA 2026-12-15T05:21:58+08:00",
+      "updated": "2026-12-16T04:19:54+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "本機檔案或權限邊界不足",
+      "path": "在本機或客戶端檔案作業中，預期權限或檔案邊界可能未生效。",
+      "detect": "稽核敏感位置的檔案擁有者、權限變更與異常檔案寫入。",
+      "mitigate": "更新；避免提升權限執行檔案操作並檢查現有檔案權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-132537",
+      "product": "Apple HomeView Software／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:37+08:00（NVD）；CNA 2026-12-15T05:21:58+08:00",
+      "updated": "2026-12-16T06:19:39+08:00",
+      "affected": "低於 27.3；低於 26.7.4；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150186"
         }
       ],
       "attack": "",
@@ -763,6 +2393,181 @@
         {
           "source_id": "apple",
           "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145377",
+      "product": "Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:52+08:00（NVD）；CNA 2026-12-15T05:22:01+08:00",
+      "updated": "2026-12-16T04:20:55+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145380",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:52+08:00（NVD）；CNA 2026-12-15T05:22:01+08:00",
+      "updated": "2026-12-16T06:19:45+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145381",
+      "product": "Apple macOS",
+      "profile": "scope",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:52+08:00（NVD）；CNA 2026-12-15T05:22:01+08:00",
+      "updated": "2026-12-15T20:19:56+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145387",
+      "product": "Apple iOS and iPadOS／Apple macOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:53+08:00（NVD）；CNA 2026-12-15T05:22:02+08:00",
+      "updated": "2026-12-16T06:19:46+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145391",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 7.7,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:53+08:00（NVD）；CNA 2026-12-15T05:22:02+08:00",
+      "updated": "2026-12-15T23:18:06+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
         }
       ],
       "attack": "",
@@ -966,6 +2771,358 @@
       "level": "高風險"
     },
     {
+      "id": "CVE-2026-145403",
+      "product": "Apple HomeView Software／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:54+08:00（NVD）；CNA 2026-12-15T05:22:04+08:00",
+      "updated": "2026-12-16T06:19:46+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145404",
+      "product": "Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:54+08:00（NVD）；CNA 2026-12-15T05:22:04+08:00",
+      "updated": "2026-12-16T04:20:55+08:00",
+      "affected": "低於 27.3；低於 26.7.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145406",
+      "product": "Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:54+08:00（NVD）；CNA 2026-12-15T05:22:04+08:00",
+      "updated": "2026-12-16T04:20:55+08:00",
+      "affected": "低於 27.3；低於 26.7.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145409",
+      "product": "Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:55+08:00（NVD）；CNA 2026-12-15T05:22:04+08:00",
+      "updated": "2026-12-16T04:20:55+08:00",
+      "affected": "低於 27.3；低於 26.7.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145410",
+      "product": "Apple HomeView Software／Apple Safari／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:55+08:00（NVD）；CNA 2026-12-15T05:22:04+08:00",
+      "updated": "2026-12-16T04:20:55+08:00",
+      "affected": "低於 27.3；低於 26.7.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150149"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145415",
+      "product": "Apple macOS",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:55+08:00（NVD）；CNA 2026-12-15T05:22:05+08:00",
+      "updated": "2026-12-16T04:20:56+08:00",
+      "affected": "低於 15.8.4；低於 26.7.4；低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145421",
+      "product": "Apple HomeView Software／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
+      "profile": "scope",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:56+08:00（NVD）；CNA 2026-12-15T05:22:05+08:00",
+      "updated": "2026-12-15T20:19:56+08:00",
+      "affected": "低於 27.3；低於 26.7.4；低於 15.8.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150142"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150144"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150145"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145423",
+      "product": "Apple iOS and iPadOS",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T06:18:56+08:00（NVD）；CNA 2026-12-15T05:22:05+08:00",
+      "updated": "2026-12-16T06:19:46+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
       "id": "CVE-2026-145427",
       "product": "Apple HomeView Software／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
       "profile": "memory",
@@ -1010,6 +3167,53 @@
       "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
       "detect": "關聯應用程式崩潰、重啟及異常流量。",
       "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145439",
+      "product": "Apple HomeView Software／Apple iOS and iPadOS／Apple macOS／Apple tvOS／Apple visionOS／Apple watchOS",
+      "profile": "scope",
+      "score": 7.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T06:18:56+08:00（NVD）；CNA 2026-12-15T05:22:06+08:00",
+      "updated": "2026-12-16T03:18:19+08:00",
+      "affected": "低於 27.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150141"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150143"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150146"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150147"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150148"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150186"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
       "level": "高風險"
     },
     {

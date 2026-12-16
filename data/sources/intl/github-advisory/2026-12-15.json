@@ -10,10 +10,10 @@
   },
   "coverage": {
     "id": "github-advisory",
-    "status": "入口無法確認／須人工複核",
-    "http": "403",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
     "url_checked": "https://github.com/advisories",
-    "checked_utc": "2026-12-15T10:01:15.565545+00:00"
+    "checked_utc": "2026-12-16T07:10:17.996108+00:00"
   },
   "items": []
 }

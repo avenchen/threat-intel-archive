@@ -13,20 +13,20 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://access.redhat.com/security/security-updates/",
-    "checked_utc": "2026-12-15T10:01:16.125209+00:00"
+    "checked_utc": "2026-12-16T07:10:17.740706+00:00"
   },
   "items": [
     {
       "id": "CVE-2026-151681",
-      "product": "Red Hat Self-service automation portal 2",
+      "product": "Red Hat Ansible Automation Platform 2／Red Hat Self-service automation portal 2",
       "profile": "scope",
       "score": 9.9,
       "score_ver": "3.1",
-      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
       "kev": false,
       "network": true,
       "published": "2026-12-15T02:20:14+08:00（NVD）；CNA 2026-12-15T01:12:11+08:00",
-      "updated": "2026-12-15T02:20:14+08:00",
+      "updated": "2026-12-16T03:19:35+08:00",
       "affected": "版本須依原廠公告核對",
       "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
       "sources": [
@@ -49,11 +49,11 @@
       "profile": "scope",
       "score": 9.1,
       "score_ver": "3.1",
-      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
       "kev": false,
       "network": true,
       "published": "2026-12-15T02:20:14+08:00（NVD）；CNA 2026-12-15T01:12:17+08:00",
-      "updated": "2026-12-15T02:20:14+08:00",
+      "updated": "2026-12-16T02:18:12+08:00",
       "affected": "版本須依原廠公告核對",
       "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
       "sources": [
@@ -87,6 +87,114 @@
         {
           "source_id": "redhat",
           "url": "https://access.redhat.com/security/cve/CVE-2026-151693"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-119789",
+      "product": "Red Hat Migration Toolkit for Virtualization",
+      "profile": "scope",
+      "score": 9.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T18:19:51+08:00（NVD）；CNA 2026-12-15T17:45:25+08:00",
+      "updated": "2026-12-16T03:18:12+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-119789"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "嚴重"
+    },
+    {
+      "id": "CVE-2026-139814",
+      "product": "Red Hat Migration Toolkit for Virtualization",
+      "profile": "auth",
+      "score": 7.7,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T18:19:56+08:00（NVD）；CNA 2026-12-15T17:53:47+08:00",
+      "updated": "2026-12-16T02:17:53+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-139814"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+      "kind": "身分驗證缺失或繞過",
+      "path": "受影響服務未完整查核身分或工作階段，可能讓未獲授權者使用受保護功能。",
+      "detect": "比對身分提供者與應用程式日誌，找缺少合法驗證事件的資源存取。",
+      "mitigate": "套用修補；未修補前限制來源。在疑似暴露時撤銷相關工作階段並調查受影響資源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-151718",
+      "product": "Red Hat Enterprise Linux 6／Red Hat Enterprise Linux 7／Red Hat Enterprise Linux 8／Red Hat Enterprise Linux 9",
+      "profile": "memory",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-15T20:20:20+08:00（NVD）；CNA 2026-12-15T19:46:27+08:00",
+      "updated": "2026-12-15T20:20:20+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-151718"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-58221",
+      "product": "Samba／Red Hat Enterprise Linux 10／Red Hat Enterprise Linux 6／Red Hat Enterprise Linux 7／Red Hat Enterprise Linux 8／Red Hat Enterprise Linux 9",
+      "profile": "scope",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-15T20:20:26+08:00（NVD）；CNA 2026-12-15T19:38:19+08:00",
+      "updated": "2026-12-15T23:18:19+08:00",
+      "affected": "4.0.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-58221"
         }
       ],
       "attack": "",
