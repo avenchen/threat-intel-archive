@@ -476,12 +476,12 @@
 - **發布／更新：** 2026-12-16T01:17:52+08:00（NVD）；CNA 2026-12-16T00:59:57+08:00 / 2026-12-17T06:21:21+08:00
 - **來源：** [nist-nvd](https://nvd.nist.gov/vuln/detail/CVE-2026-136989)；[cve-program](https://www.cve.org/CVERecord?id=CVE-2026-136989)
 
-### CVE-2026-137554｜Red Hat Enterprise Linux 10／Red Hat Enterprise Linux 10.2 Extended Update Support／Red Hat Directory Server 11／Red Hat Directory Server 12／Red Hat Directory Server 13／Red Hat Enterprise Linux 6｜嚴重
+### CVE-2026-137554｜Red Hat Enterprise Linux 10／Red Hat Enterprise Linux 10.2 Extended Update Support／Red Hat Directory Server 13.3／Red Hat Directory Server 11／Red Hat Directory Server 12／Red Hat Directory Server 13｜嚴重
 
 **資源層授權不足**
 
 - **受影響範圍：** 版本須依原廠公告核對
-- **修補版本／狀態：** CNA 將 0:3.3.0-7.el10_3、0:3.2.0-15.el10_2 標為不受影響；須依公告核對對應產品及分支。
+- **修補版本／狀態：** CNA 將 0:3.3.0-7.el10_3、0:3.2.0-15.el10_2、1797422050 標為不受影響；須依公告核對對應產品及分支。
 - **風險來源：** CVSS 3.1 9.8（NVD 收錄分數（其他評分來源；完整來源見原紀錄））；未見於已查 KEV 快照，不代表未遭利用
 - **防禦視角路徑：** 已登入的低權限帳號可能影響不屬於其授權範圍的資源。
 - **ATT&CK：** 未映射。僅憑結構化紀錄不足以可靠對照，未強行標記。
@@ -4242,12 +4242,12 @@
 - **發布／更新：** 2026-12-16T19:18:05+08:00（NVD）；CNA 2026-12-16T18:44:45+08:00 / 2026-12-17T05:39:38+08:00
 - **來源：** [nist-nvd](https://nvd.nist.gov/vuln/detail/CVE-2026-154029)；[cve-program](https://www.cve.org/CVERecord?id=CVE-2026-154029)
 
-### CVE-2026-18389｜Red Hat OpenShift Dev Spaces｜高風險
+### CVE-2026-18389｜Red Hat OpenShift Dev Spaces 3.31｜高風險
 
 **漏洞類型待核對**
 
 - **受影響範圍：** 版本須依原廠公告核對
-- **修補版本／狀態：** 尚未從結構化記錄核實修補版；請以對應原廠公告為準。
+- **修補版本／狀態：** CNA 將 1792495212 標為不受影響；須依公告核對對應產品及分支。
 - **風險來源：** CVSS 3.1 8.6（NVD 收錄分數（其他評分來源；完整來源見原紀錄））；未見於已查 KEV 快照，不代表未遭利用
 - **防禦視角路徑：** 結構化資料不足，須先核對受影響元件、版本及部署條件。
 - **ATT&CK：** 未映射。僅憑結構化紀錄不足以可靠對照，未強行標記。
