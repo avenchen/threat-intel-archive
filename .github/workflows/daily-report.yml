@@ -84,7 +84,14 @@ jobs:
             echo "資料無變更，略過提交"
           else
             git commit -m "chore(archive): ${DAY} 高風險漏洞日報 [skip ci]"
-            git push
+            # 併發 re-run 可能讓 main 先被別的執行推進，故推送前先 rebase，並重試。
+            for attempt in 1 2 3 4 5; do
+              if git push; then echo "已推送（第 $attempt 次嘗試）"; break; fi
+              echo "推送被拒，fetch + rebase 後重試（第 $attempt 次）"
+              git fetch origin main
+              git rebase origin/main || { git rebase --abort; sleep 3; git reset --soft origin/main; git add data; git commit -m "chore(archive): ${DAY} 高風險漏洞日報 [skip ci]"; }
+              sleep $((attempt * 3))
+            done
           fi
 
       # 首次需在 Settings → Pages → Source 選「GitHub Actions」啟用一次（內建 token
