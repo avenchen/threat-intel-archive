@@ -46,6 +46,24 @@ python3 -I skill/threat-intelligence-assistant/scripts/sbom-match.py \
 - ⚠️ SBOM 與比對結果會揭露內部軟體清單，屬私有資產：本 repo 為公開，`.gitignore`
   已擋下 `*.cdx.json`／`*.spdx.json`／`sbom-match.*`／`private/`，請勿提交。
 
+### 每日自動私有比對（GitHub Actions）
+workflow 每天產報後，若設有 secret 會自動比對並上傳**私有 artifact**。在
+**Settings → Secrets and variables → Actions** 新增兩個 repository secret：
+
+| Secret | 值 |
+|---|---|
+| `SBOM_B64` | 你的 SBOM 的 base64：`base64 -w0 your-sbom.json`（macOS：`base64 -i your-sbom.json \| tr -d '\n'`） |
+| `SBOM_ENC_PASS` | 自訂解密密碼（**公開 repo 的 artifact 任何人可下載，故 CI 會用此密碼加密，只上傳密文**） |
+
+每次執行後到 **Actions → 該次 run → Artifacts** 下載 `sbom-match-<日期>`，解密：
+```bash
+openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass pass:'你的密碼' \
+  -in sbom-match.tar.gz.enc | tar xzf -
+# 得到 sbom-match.md 與 sbom-match.json
+```
+> 未設 `SBOM_ENC_PASS` 時會改上傳明文並發出警告；公開 repo 請務必設定加密密碼。
+> 更新 SBOM：重算 `SBOM_B64` 覆蓋該 secret 即可。
+
 ## 手動補任一天（本機）
 ```bash
 bash run-daily.sh 2026-12-10

@@ -78,6 +78,7 @@ jobs:
       - name: SBOM 關聯比對（私有）
         env:
           SBOM_B64: ${{ secrets.SBOM_B64 }}
+          SBOM_ENC_PASS: ${{ secrets.SBOM_ENC_PASS }}
           THREAT_INTEL_WORKSPACE: ${{ github.workspace }}/data
         run: |
           set -euo pipefail
@@ -91,9 +92,20 @@ jobs:
             echo "SBOM 比對未成功（可能格式問題），不中斷排程"
           fi
           rm -f "$RUNNER_TEMP/sbom/sbom.json"
+          # 公開 repo 的 artifact 任何人可下載，故設有 SBOM_ENC_PASS 時加密，只保留密文。
+          cd "$GITHUB_WORKSPACE/private"
+          if [ -f sbom-match.md ] && [ -n "${SBOM_ENC_PASS:-}" ]; then
+            tar czf - sbom-match.md sbom-match.json \
+              | openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt \
+                  -pass env:SBOM_ENC_PASS -out sbom-match.tar.gz.enc
+            rm -f sbom-match.md sbom-match.json
+            echo "已加密為 sbom-match.tar.gz.enc（需 SBOM_ENC_PASS 才能解開）"
+          elif [ -f sbom-match.md ]; then
+            echo "::warning::未設定 SBOM_ENC_PASS，artifact 為明文；公開 repo 不建議，請設加密密碼"
+          fi
 
       - name: 上傳 SBOM 比對結果（私有 artifact）
-        if: ${{ hashFiles('private/sbom-match.md') != '' }}
+        if: ${{ hashFiles('private/sbom-match.tar.gz.enc', 'private/sbom-match.md') != '' }}
         uses: actions/upload-artifact@v4
         with:
           name: sbom-match-${{ steps.day.outputs.day }}
