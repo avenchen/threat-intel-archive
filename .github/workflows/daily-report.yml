@@ -73,6 +73,33 @@ jobs:
           rm -rf "$GITHUB_WORKSPACE/_site"
           python3 scripts/artifacts.py archive --out "$GITHUB_WORKSPACE/_site" $ARGS
 
+      # 私有 SBOM 關聯比對：僅在設有 SBOM_B64 secret 時執行。輸出寫入 private/
+      # （已被 .gitignore 擋下，且 Commit 步驟只 add data/），結果以私有 artifact 下載。
+      - name: SBOM 關聯比對（私有）
+        env:
+          SBOM_B64: ${{ secrets.SBOM_B64 }}
+          THREAT_INTEL_WORKSPACE: ${{ github.workspace }}/data
+        run: |
+          set -euo pipefail
+          if [ -z "${SBOM_B64:-}" ]; then echo "未設定 SBOM_B64，略過 SBOM 比對"; exit 0; fi
+          mkdir -p "$RUNNER_TEMP/sbom" "$GITHUB_WORKSPACE/private"
+          printf '%s' "$SBOM_B64" | base64 -d > "$RUNNER_TEMP/sbom/sbom.json"
+          if ! python3 -I skill/threat-intelligence-assistant/scripts/sbom-match.py \
+                 --sbom "$RUNNER_TEMP/sbom/sbom.json" \
+                 --workspace "$THREAT_INTEL_WORKSPACE" --all \
+                 --out "$GITHUB_WORKSPACE/private"; then
+            echo "SBOM 比對未成功（可能格式問題），不中斷排程"
+          fi
+          rm -f "$RUNNER_TEMP/sbom/sbom.json"
+
+      - name: 上傳 SBOM 比對結果（私有 artifact）
+        if: ${{ hashFiles('private/sbom-match.md') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: sbom-match-${{ steps.day.outputs.day }}
+          path: private/
+          retention-days: 14
+
       - name: Commit archived data
         env:
           DAY: ${{ steps.day.outputs.day }}
