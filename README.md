@@ -27,6 +27,25 @@ data/                                    # 保留的每日資料（＝工作區�
 run-daily.sh                             # 本機手動補跑用
 ```
 
+## SBOM 關聯比對（私有，不進公開 repo）
+把你的 SBOM 與各日高風險漏洞的「廠商 產品」字串做**名稱／版本關聯**，找出可能跟你
+的軟體清單有關、不該漏掉的項目。支援 CycloneDX JSON、SPDX JSON／tag-value。
+
+```bash
+python3 -I skill/threat-intelligence-assistant/scripts/sbom-match.py \
+  --sbom <你的-sbom.json> \
+  --workspace data --all \
+  --out private/        # 私有輸出，已被 .gitignore 擋下
+# 產出 private/sbom-match.md（人看）與 sbom-match.json（機讀）
+```
+
+- 掃描 `--all`（全部歸檔日）或多個 `--date YYYY-MM-DD`，跨日以 CVE 去重。
+- 報告分兩段：**受影響元件一覽**（建議更新的產品）與 **KEV／嚴重優先清單**。
+- 結果是「可能相關、**需人工確認**」，非 CPE 版本判定；**未列出不代表不受影響**
+  （命名差異可能漏判，可用 `--alias keywords.json` 補關鍵字）。
+- ⚠️ SBOM 與比對結果會揭露內部軟體清單，屬私有資產：本 repo 為公開，`.gitignore`
+  已擋下 `*.cdx.json`／`*.spdx.json`／`sbom-match.*`／`private/`，請勿提交。
+
 ## 手動補任一天（本機）
 ```bash
 bash run-daily.sh 2026-12-10

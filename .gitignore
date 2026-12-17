@@ -1,2 +1,11 @@
 __pycache__/
 *.pyc
+
+# 私有資產：SBOM 與比對結果屬內部軟體清單，絕不進公開 repo
+/sbom/
+/private/
+*.cdx.json
+*.spdx.json
+*.sbom.json
+sbom-match.json
+sbom-match.md
