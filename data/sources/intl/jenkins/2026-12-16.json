@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "jenkins",
+    "name": "Jenkins Security Advisories",
+    "url": "https://www.jenkins.io/security/advisories/",
+    "scope": "CI/CD",
+    "path": "sources/intl/jenkins",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "jenkins",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.jenkins.io/security/advisories/",
+    "checked_utc": "2026-12-17T01:39:22.772755+00:00"
+  },
+  "items": []
+}

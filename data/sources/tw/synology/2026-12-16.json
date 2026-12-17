@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "tw",
+    "id": "synology",
+    "name": "群暉科技",
+    "url": "https://www.synology.com/zh-tw/security/advisory",
+    "scope": "NAS",
+    "path": "sources/tw/synology",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "synology",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.synology.com/zh-tw/security/advisory",
+    "checked_utc": "2026-12-17T01:39:23.419643+00:00"
+  },
+  "items": []
+}

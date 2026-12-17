@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "arch",
+    "name": "Arch Linux Security",
+    "url": "https://security.archlinux.org/",
+    "scope": "Linux",
+    "path": "sources/intl/arch",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "arch",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://security.archlinux.org/",
+    "checked_utc": "2026-12-17T01:39:22.782951+00:00"
+  },
+  "items": []
+}

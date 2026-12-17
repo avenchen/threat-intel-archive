@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "debian",
+    "name": "Debian Security Tracker",
+    "url": "https://security-tracker.debian.org/tracker/",
+    "scope": "Linux",
+    "path": "sources/intl/debian",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "debian",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://security-tracker.debian.org/tracker/",
+    "checked_utc": "2026-12-17T01:39:21.885636+00:00"
+  },
+  "items": []
+}

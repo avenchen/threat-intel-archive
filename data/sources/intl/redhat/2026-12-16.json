@@ -1,0 +1,722 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "redhat",
+    "name": "Red Hat Security",
+    "url": "https://access.redhat.com/security/security-updates/",
+    "scope": "Linux",
+    "path": "sources/intl/redhat",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "redhat",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://access.redhat.com/security/security-updates/",
+    "checked_utc": "2026-12-17T01:39:21.860762+00:00"
+  },
+  "items": [
+    {
+      "id": "CVE-2026-112206",
+      "product": "New Red Hat build of Keycloak 26.4.19／Red Hat build of Keycloak 26.4／Red Hat Single Sign-On 7",
+      "profile": "dos",
+      "score": 7.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T00:18:00+08:00（NVD）；CNA 2026-12-16T00:00:54+08:00",
+      "updated": "2026-12-16T03:18:11+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "CNA 將 26.4.19-2、26.4-33、26.4-34 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-112206"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+      "kind": "資源耗盡或拒絕服務",
+      "path": "元件處理不受信任輸入後可能耗盡資源、崩潰或無法提供服務。",
+      "detect": "關聯處理延遲、記憶體、CPU、程序崩潰與重啟。",
+      "mitigate": "更新後比對版本；限制輸入來源與處理大小，為工作程序設置逾時和資源上限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-114461",
+      "product": "New Red Hat build of Keycloak 26.4.19／Red Hat build of Keycloak 26.4／Red Hat Single Sign-On 7.6.15／Red Hat Single Sign-On 7.6 for RHEL 7／Red Hat Single Sign-On 7.6 for RHEL 8／Red Hat Single Sign-On 7.6 for RHEL 9",
+      "profile": "auth",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T00:18:00+08:00（NVD）；CNA 2026-12-16T00:00:59+08:00",
+      "updated": "2026-12-16T06:19:10+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "CNA 將 26.4.19-2、26.4-33、26.4-34、0:18.0.22-1.redhat_00002.1.el7sso、0:18.0.22-1.redhat_00002.1.el8sso、0:18.0.22-1.redhat_00002.1.el9sso、7.6-89 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-114461"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+      "kind": "身分驗證缺失或繞過",
+      "path": "受影響服務未完整查核身分或工作階段，可能讓未獲授權者使用受保護功能。",
+      "detect": "比對身分提供者與應用程式日誌，找缺少合法驗證事件的資源存取。",
+      "mitigate": "套用修補；未修補前限制來源。在疑似暴露時撤銷相關工作階段並調查受影響資源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-127227",
+      "product": "New Red Hat build of Keycloak 26.4.19／Red Hat build of Keycloak 26.4／Red Hat Single Sign-On 7.6.15／Red Hat Single Sign-On 7.6 for RHEL 7／Red Hat Single Sign-On 7.6 for RHEL 8／Red Hat Single Sign-On 7.6 for RHEL 9",
+      "profile": "unknown",
+      "score": 9.6,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T00:18:04+08:00（NVD）；CNA 2026-12-16T00:01:31+08:00",
+      "updated": "2026-12-16T03:18:14+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "CNA 將 26.4.19-2、26.4-33、26.4-34、0:18.0.22-1.redhat_00002.1.el7sso、0:18.0.22-1.redhat_00002.1.el8sso、0:18.0.22-1.redhat_00002.1.el9sso、7.6-89 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-127227"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "漏洞類型待核對",
+      "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+      "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+      "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "嚴重"
+    },
+    {
+      "id": "CVE-2026-133222",
+      "product": "New Red Hat build of Keycloak 26.4.19／Red Hat build of Keycloak 26.4／Red Hat Single Sign-On 7",
+      "profile": "unknown",
+      "score": 7.4,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T00:18:08+08:00（NVD）；CNA 2026-12-16T00:01:42+08:00",
+      "updated": "2026-12-17T05:21:26+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "CNA 將 26.4.19-2、26.4-33、26.4-34 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-133222"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "漏洞類型待核對",
+      "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+      "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+      "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-133227",
+      "product": "New Red Hat build of Keycloak 26.4.19／Red Hat build of Keycloak 26.4／Red Hat Single Sign-On 7",
+      "profile": "unknown",
+      "score": 7.4,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T00:18:08+08:00（NVD）；CNA 2026-12-16T00:01:44+08:00",
+      "updated": "2026-12-16T03:18:15+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "CNA 將 26.4.19-2、26.4-33、26.4-34 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-133227"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "漏洞類型待核對",
+      "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+      "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+      "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-133431",
+      "product": "New Red Hat build of Keycloak 26.4.19／Red Hat build of Keycloak 26.4／Red Hat Single Sign-On 7",
+      "profile": "unknown",
+      "score": 7.2,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T00:18:08+08:00（NVD）；CNA 2026-12-16T00:01:47+08:00",
+      "updated": "2026-12-16T03:18:16+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "CNA 將 26.4.19-2、26.4-33、26.4-34 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-133431"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "漏洞類型待核對",
+      "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+      "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+      "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-133434",
+      "product": "New Red Hat build of Keycloak 26.4.19／Red Hat build of Keycloak 26.4／Red Hat Single Sign-On 7",
+      "profile": "dos",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T00:18:08+08:00（NVD）；CNA 2026-12-16T00:01:54+08:00",
+      "updated": "2026-12-16T06:19:39+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "CNA 將 26.4.19-2、26.4-33、26.4-34 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-133434"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+      "kind": "資源耗盡或拒絕服務",
+      "path": "元件處理不受信任輸入後可能耗盡資源、崩潰或無法提供服務。",
+      "detect": "關聯處理延遲、記憶體、CPU、程序崩潰與重啟。",
+      "mitigate": "更新後比對版本；限制輸入來源與處理大小，為工作程序設置逾時和資源上限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-135100",
+      "product": "New Red Hat build of Keycloak 26.4.19／Red Hat build of Keycloak 26.4／Red Hat Single Sign-On 7",
+      "profile": "scope",
+      "score": 7.2,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T00:18:10+08:00（NVD）；CNA 2026-12-16T00:02:04+08:00",
+      "updated": "2026-12-16T03:18:16+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "CNA 將 26.4.19-2、26.4-33、26.4-34 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-135100"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-152213",
+      "product": "Red Hat OpenShift Serverless",
+      "profile": "scope",
+      "score": 7.7,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T00:18:57+08:00（NVD）；CNA 2026-12-16T00:05:41+08:00",
+      "updated": "2026-12-17T05:22:09+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-152213"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-152749",
+      "product": "Red Hat Security Profiles Operator",
+      "profile": "scope",
+      "score": 9.6,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T00:19:07+08:00（NVD）；CNA 2026-12-16T00:05:44+08:00",
+      "updated": "2026-12-16T01:17:58+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-152749"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "嚴重"
+    },
+    {
+      "id": "CVE-2026-147407",
+      "product": "Red Hat Exploit Intelligence／Red Hat OpenShift Serverless／Red Hat AMQ Broker 7／Red Hat AMQ Clients／Red Hat build of Apache Camel 4 for Quarkus 3／Red Hat build of Apache Camel for Spring Boot 4",
+      "profile": "tls",
+      "score": 7.4,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T02:17:55+08:00（NVD）；CNA 2026-12-16T01:18:24+08:00",
+      "updated": "2026-12-16T02:17:55+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-147407"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "傳輸或 TLS 驗證不足",
+      "path": "具備網路中介位置的對手可能接觸傳輸資料；未證實已攔截。",
+      "detect": "檢查 TLS 驗證失敗、非預期憑證及明文傳輸，核對相關憑證使用。",
+      "mitigate": "更新元件並驗證強制 TLS、可信 CA 與主機名驗證；輪替疑似洩露的憑證或金鑰。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-147409",
+      "product": "Red Hat Exploit Intelligence／Red Hat OpenShift Serverless／Red Hat AMQ Broker 7／Red Hat AMQ Clients／Red Hat build of Apache Camel 4 for Quarkus 3／Red Hat build of Apache Camel for Spring Boot 4",
+      "profile": "local",
+      "score": 7.0,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T02:17:55+08:00（NVD）；CNA 2026-12-16T01:18:26+08:00",
+      "updated": "2026-12-16T18:17:49+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-147409"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "本機檔案或權限邊界不足",
+      "path": "在本機或客戶端檔案作業中，預期權限或檔案邊界可能未生效。",
+      "detect": "稽核敏感位置的檔案擁有者、權限變更與異常檔案寫入。",
+      "mitigate": "更新；避免提升權限執行檔案操作並檢查現有檔案權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-147410",
+      "product": "Red Hat AMQ Broker 7／Red Hat AMQ Clients／Red Hat build of Apache Camel 4 for Quarkus 3／Red Hat build of Apache Camel for Spring Boot 4／Red Hat build of Debezium 3／Red Hat Fuse 7",
+      "profile": "unknown",
+      "score": 7.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T02:17:56+08:00（NVD）；CNA 2026-12-16T01:18:31+08:00",
+      "updated": "2026-12-16T02:17:56+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-147410"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "漏洞類型待核對",
+      "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+      "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+      "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-147424",
+      "product": "Red Hat Exploit Intelligence／Red Hat OpenShift Serverless／Red Hat AMQ Broker 7／Red Hat AMQ Clients／Red Hat build of Apache Camel 4 for Quarkus 3／Red Hat build of Apache Camel for Spring Boot 4",
+      "profile": "memory",
+      "score": 7.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T02:17:56+08:00（NVD）；CNA 2026-12-16T01:18:32+08:00",
+      "updated": "2026-12-17T05:21:39+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-147424"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-150246",
+      "product": "Red Hat Enterprise Linux 10／Red Hat Enterprise Linux 6／Red Hat Enterprise Linux 7／Red Hat Enterprise Linux 8／Red Hat Enterprise Linux 9／Red Hat Hardened Images",
+      "profile": "rce",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-16T02:17:58+08:00（NVD）；CNA 2026-12-16T01:55:43+08:00",
+      "updated": "2026-12-17T01:17:56+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-150246"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "程式碼或系統命令注入",
+      "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+      "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+      "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-18389",
+      "product": "Red Hat OpenShift Dev Spaces",
+      "profile": "unknown",
+      "score": 8.6,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-16T02:18:18+08:00（NVD）；CNA 2026-12-16T01:18:22+08:00",
+      "updated": "2026-12-16T03:19:38+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-18389"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "漏洞類型待核對",
+      "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+      "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+      "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-152697",
+      "product": "Red Hat Compliance Operator",
+      "profile": "scope",
+      "score": 9.9,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T03:19:36+08:00（NVD）；CNA 2026-12-16T02:57:07+08:00",
+      "updated": "2026-12-17T05:22:11+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-152697"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "嚴重"
+    },
+    {
+      "id": "CVE-2026-152760",
+      "product": "Red Hat Exploit Intelligence／Red Hat AMQ Broker 7／Red Hat build of Apache Camel 4 for Quarkus 3／Red Hat build of Apache Camel for Spring Boot 4／Red Hat Build of Keycloak／Red Hat Data Grid 8",
+      "profile": "local",
+      "score": 7.7,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T03:19:36+08:00（NVD）；CNA 2026-12-16T02:51:44+08:00",
+      "updated": "2026-12-16T17:18:01+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-152760"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "本機檔案或權限邊界不足",
+      "path": "在本機或客戶端檔案作業中，預期權限或檔案邊界可能未生效。",
+      "detect": "稽核敏感位置的檔案擁有者、權限變更與異常檔案寫入。",
+      "mitigate": "更新；避免提升權限執行檔案操作並檢查現有檔案權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-139850",
+      "product": "Red Hat Edge Manager 1.3／Red Hat Edge Manager 1.4",
+      "profile": "unknown",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T04:20:22+08:00（NVD）；CNA 2026-12-16T03:20:05+08:00",
+      "updated": "2026-12-16T16:19:17+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "CNA 將 1797378964、1797379112、1797378971、1797378892、1797378956、1797379178、1797378922、1797378988 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-139850"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "漏洞類型待核對",
+      "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+      "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+      "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-119380",
+      "product": "Red Hat Ansible Automation Platform 2.6／Red Hat Ansible Automation Platform 2.7／Red Hat Ansible Automation Platform 2／Red Hat Satellite 6／Red Hat Update Infrastructure 4 for Cloud Providers／Red Hat Update Infrastructure 5",
+      "profile": "unknown",
+      "score": 7.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T06:19:11+08:00（NVD）；CNA 2026-12-16T04:41:41+08:00",
+      "updated": "2026-12-16T16:19:14+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "CNA 將 1796979900、1796975124 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-119380"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "漏洞類型待核對",
+      "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+      "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+      "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-142554",
+      "product": "Red Hat Ansible Automation Platform 2.6／Red Hat Ansible Automation Platform 2.7／Red Hat Ansible Automation Platform 2／Red Hat Satellite 6／Red Hat Update Infrastructure 4 for Cloud Providers／Red Hat Update Infrastructure 5",
+      "profile": "unknown",
+      "score": 7.7,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T06:19:45+08:00（NVD）；CNA 2026-12-16T04:44:27+08:00",
+      "updated": "2026-12-16T16:19:17+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "CNA 將 1796979900、1796975124 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-142554"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "漏洞類型待核對",
+      "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+      "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+      "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-3127",
+      "product": "Red Hat Enterprise Linux 10／Red Hat Enterprise Linux 7／Red Hat Enterprise Linux 8／Red Hat Enterprise Linux 9",
+      "profile": "tls",
+      "score": 8.0,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-16T06:20:17+08:00（NVD）；CNA 2026-12-16T04:43:59+08:00",
+      "updated": "2026-12-17T05:22:32+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-3127"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "傳輸或 TLS 驗證不足",
+      "path": "具備網路中介位置的對手可能接觸傳輸資料；未證實已攔截。",
+      "detect": "檢查 TLS 驗證失敗、非預期憑證及明文傳輸，核對相關憑證使用。",
+      "mitigate": "更新元件並驗證強制 TLS、可信 CA 與主機名驗證；輪替疑似洩露的憑證或金鑰。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-151698",
+      "product": "Red Hat OpenShift Pipelines",
+      "profile": "scope",
+      "score": 8.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T17:17:58+08:00（NVD）；CNA 2026-12-16T16:36:52+08:00",
+      "updated": "2026-12-17T00:19:54+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-151698"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-137554",
+      "product": "Red Hat Enterprise Linux 10／Red Hat Enterprise Linux 10.2 Extended Update Support／Red Hat Directory Server 11／Red Hat Directory Server 12／Red Hat Directory Server 13／Red Hat Enterprise Linux 6",
+      "profile": "scope",
+      "score": 9.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T19:17:47+08:00（NVD）；CNA 2026-12-16T18:24:46+08:00",
+      "updated": "2026-12-16T23:17:55+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "CNA 將 0:3.3.0-7.el10_3、0:3.2.0-15.el10_2 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-137554"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "嚴重"
+    },
+    {
+      "id": "CVE-2026-149590",
+      "product": "Red Hat Enterprise Linux 10／Red Hat Enterprise Linux 6／Red Hat Enterprise Linux 7／Red Hat Enterprise Linux 8／Red Hat Enterprise Linux 9",
+      "profile": "rce",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-16T22:20:02+08:00（NVD）；CNA 2026-12-16T21:17:39+08:00",
+      "updated": "2026-12-17T00:19:51+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-149590"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "程式碼或系統命令注入",
+      "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+      "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+      "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-154124",
+      "product": "Red Hat OpenShift distributed tracing 3",
+      "profile": "scope",
+      "score": 7.7,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-16T22:20:10+08:00（NVD）；CNA 2026-12-16T21:17:54+08:00",
+      "updated": "2026-12-17T02:19:15+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-154124"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "高風險"
+    }
+  ]
+}

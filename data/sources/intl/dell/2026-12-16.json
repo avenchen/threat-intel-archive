@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "dell",
+    "name": "Dell Security Advisories",
+    "url": "https://www.dell.com/support/security/",
+    "scope": "企業設備",
+    "path": "sources/intl/dell",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "dell",
+    "status": "入口無法確認／須人工複核",
+    "http": "403",
+    "url_checked": "https://www.dell.com/support/security/",
+    "checked_utc": "2026-12-17T01:39:22.675551+00:00"
+  },
+  "items": []
+}
