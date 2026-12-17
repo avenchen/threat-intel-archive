@@ -86,7 +86,55 @@ def pack(d, out):
     with zipfile.ZipFile(out) as z:require(not z.testzip() and len(z.namelist())==60,'封裝錯誤')
     return {**meta,'zip_sha256':sha(out)}
 
-HOME_JS = """const q=document.querySelector('#date-query');const rows=[...document.querySelectorAll('[data-date]')];const n=document.querySelector('#shown');function apply(){const value=q.value.trim();let count=0;for(const r of rows){r.hidden=!r.dataset.date.includes(value);if(!r.hidden)count++;}n.textContent='顯示 '+count+' / '+rows.length+' 份';}q.addEventListener('input',apply);apply();"""
+HOME_JS = """const q=document.querySelector('#date-query');const rows=[...document.querySelectorAll('[data-date]')];const n=document.querySelector('#shown');const empty=document.querySelector('#empty');function apply(){const value=q.value.trim();let count=0;for(const r of rows){const hit=r.dataset.date.includes(value);r.hidden=!hit;if(hit)count++;}n.textContent='顯示 '+count+' / '+rows.length+' 份';if(empty)empty.hidden=count>0;}q.addEventListener('input',apply);apply();"""
+
+HOME_CSS = """:root{color-scheme:dark}*{box-sizing:border-box}
+body{background:radial-gradient(1100px 560px at 50% -12%,#17293f 0%,#0a1120 58%);color:#e4ebf7;font:16px/1.6 system-ui,-apple-system,"Noto Sans TC",sans-serif;margin:0;min-height:100vh}
+main{width:min(1040px,92%);margin:0 auto;padding:2.4rem 0 3rem}
+.hero{text-align:center;margin-bottom:1.4rem}
+.hero h1{margin:.2rem 0;font-size:clamp(1.5rem,4vw,2.2rem);background:linear-gradient(90deg,#7fe3ff,#b79cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{color:#93a4c0;margin:.35rem 0;font-size:.95rem}
+.hero .upd{color:#7fe3ff;font-size:.85rem;margin:.5rem 0 0;letter-spacing:.02em}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1.6rem 0}
+@media(max-width:640px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:#121f35;border:1px solid #22314d;border-radius:14px;padding:.95rem 1rem;text-align:center}
+.kpi .kpi-n{font-size:1.9rem;font-weight:700;line-height:1}
+.kpi .kpi-l{color:#93a4c0;font-size:.8rem;margin-top:.4rem}
+.kpi.crit .kpi-n{color:#ff6f9c}.kpi.high .kpi-n{color:#ffb454}
+.toolbar{display:flex;align-items:center;gap:.7rem;margin:1.3rem 0 .4rem}
+.toolbar label{color:#93a4c0;font-size:.9rem;white-space:nowrap}
+#date-query{flex:1;border:1px solid #2b3f63;border-radius:10px;padding:.58rem .85rem;color:#fff;background:#0f1b30;font:inherit}
+#date-query:focus{outline:2px solid #7fe3ff55;border-color:#7fe3ff}
+#shown{color:#93a4c0;font-size:.82rem;white-space:nowrap}
+ul.grid{list-style:none;padding:0;margin:.5rem 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:1rem}
+.card{display:block;text-decoration:none;color:inherit;background:#13203a;border:1px solid #22314d;border-radius:16px;padding:1.1rem 1.15rem;transition:transform .12s,border-color .12s,box-shadow .12s}
+.card:hover{transform:translateY(-3px);border-color:#7fe3ff66;box-shadow:0 12px 26px -14px #000}
+.ctop{display:flex;align-items:center;justify-content:space-between;margin-bottom:.5rem}
+.cdate{font-weight:600;font-size:1.05rem;color:#dbe7ff}
+.edition{font-size:.72rem;padding:.14rem .55rem;border-radius:999px;font-weight:600}
+.ed-daily{background:#143b4d;color:#7fe3ff;border:1px solid #1d5a73}
+.ed-flash{background:#4a3410;color:#ffce7a;border:1px solid #6b4a1a}
+.total{font-size:2rem;font-weight:700;color:#fff;line-height:1}
+.total small{font-size:.8rem;font-weight:400;color:#93a4c0}
+.bar{display:flex;height:9px;border-radius:999px;overflow:hidden;margin:.7rem 0 .55rem;background:#0f1b30}
+.seg{display:block;height:100%}.seg.crit{background:#e23d6d}.seg.high{background:#e59a3c}
+.legend{display:flex;gap:.7rem;font-size:.78rem}
+.k{display:inline-flex;align-items:center;gap:.35rem;color:#c3d0e6}
+.k::before{content:"";width:9px;height:9px;border-radius:3px;display:inline-block}
+.k.crit::before{background:#e23d6d}.k.high::before{background:#e59a3c}
+#empty{color:#93a4c0;text-align:center;padding:1.4rem;background:#121f35;border:1px dashed #2b3f63;border-radius:12px;margin-top:1rem}
+.foot{text-align:center;color:#64748b;font-size:.75rem;margin-top:2.2rem}.foot a{color:#7fe3ff}"""
+
+def _card(m):
+    ed = 'ed-daily' if m['edition'] == '日結' else 'ed-flash'
+    c, hi = m['critical'], m['high']
+    return (f'<li data-date="{m["date"]}"><a class="card" href="report/{m["date"]}/index.html">'
+            f'<div class="ctop"><span class="cdate">{m["date"]}</span><span class="edition {ed}">{m["edition"]}</span></div>'
+            f'<div class="total">{m["count"]:,}<small> 項高風險</small></div>'
+            f'<div class="bar" role="img" aria-label="嚴重 {c}，高風險 {hi}">'
+            f'<i class="seg crit" style="flex:{c}"></i><i class="seg high" style="flex:{hi}"></i></div>'
+            f'<div class="legend"><span class="k crit">嚴重 {c}</span><span class="k high">高風險 {hi}</span></div>'
+            f'</a></li>')
 def archive(days, out):
     require(not out.exists(),'輸出必須為新目錄；不要覆寫上一版網站')
     metas=[verified(d) for d in sorted(set(days),reverse=True)]
@@ -100,12 +148,19 @@ def archive(days, out):
             require('<main><header>' in body,'日報版型不符')
             (q/'index.html').write_text(body.replace('<main><header>', '<main>'+nav+'<header>',1),encoding='utf-8')
             m['published_sha256']=sha(q/'index.html')
-        li=''.join(f"""<li data-date="{m['date']}"><a href="report/{m['date']}/index.html">{m['date']} {m['edition']}</a> <span class="crit">嚴重 {m['critical']}</span> <span class="high">高風險 {m['high']}</span></li>""" for m in metas)
+        li=''.join(_card(m) for m in metas)
+        days=len(metas); total=sum(m['count'] for m in metas); tcrit=sum(m['critical'] for m in metas); thigh=sum(m['high'] for m in metas); latest=metas[0]['date'] if metas else '—'
         h=b64encode(hashlib.sha256(HOME_JS.encode()).digest()).decode()
         content=f"""<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-{h}'; base-uri 'none'">
-<title>高風險漏洞日報總覽</title><style>body{{background:#091421;color:#e4ebf7;font:16px/1.65 system-ui,sans-serif;margin:0}}main{{width:min(900px,92%);margin:2rem auto}}h1{{color:#a7ecff}}label,input{{font:inherit}}input{{border:1px solid #a7ecff;margin:0 .6rem;padding:.45rem;color:#fff;background:#122d44}}ul{{padding:0;list-style:none}}li{{padding:1rem;background:#152942;margin:.7rem 0;border-radius:12px}}a{{color:#8ae5f8}}span{{display:inline-block;border-radius:8px;padding:0 .5rem;margin-left:.45rem}}.crit{{background:#762e47}}.high{{background:#70491f}}</style>
-<main><h1>高風險漏洞日報總覽</h1><label>按日期查詢 <input type="search" id="date-query" placeholder="YYYY-MM-DD"></label><output id="shown" aria-live="polite"></output><ul>{li}</ul></main><script>{HOME_JS}</script></html>"""
+<title>高風險漏洞日報總覽</title><style>{HOME_CSS}</style>
+<main>
+<header class="hero"><h1>威脅情資 · 高風險漏洞日報</h1><p class="sub">每日自動彙整 NVD · CISA KEV · CVE Program　·　純防禦通報，不含可重現利用細節</p><p class="upd">最新歸檔　{latest}</p></header>
+<section class="kpis"><div class="kpi"><div class="kpi-n">{days}</div><div class="kpi-l">歸檔天數</div></div><div class="kpi"><div class="kpi-n">{total:,}</div><div class="kpi-l">累計高風險項</div></div><div class="kpi crit"><div class="kpi-n">{tcrit:,}</div><div class="kpi-l">嚴重 Critical</div></div><div class="kpi high"><div class="kpi-n">{thigh:,}</div><div class="kpi-l">高風險 High</div></div></section>
+<div class="toolbar"><label for="date-query">按日期查詢</label><input type="search" id="date-query" placeholder="YYYY-MM-DD"><output id="shown" aria-live="polite"></output></div>
+<ul class="grid">{li}</ul><p id="empty" hidden>查無符合的日報</p>
+<p class="foot">由 GitHub Actions 每日自動產出並發佈　·　<a href="https://github.com/avenchen/threat-intel-archive">原始碼與資料歸檔</a></p>
+</main><script>{HOME_JS}</script></html>"""
         (tree/'index.html').write_text(content,encoding='utf-8')
         (tree/'archive.json').write_text(json.dumps(metas,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         shutil.move(str(tree),str(out))
