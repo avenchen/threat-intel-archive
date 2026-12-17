@@ -13,7 +13,7 @@
     "status": "已查 NVD API 台北公告時間窗；依 NVD published，與原廠首次公布時間可能不同",
     "http": "200",
     "url_checked": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=1",
-    "checked_utc": "2026-12-17T03:45:47.611591+00:00"
+    "checked_utc": "2026-12-17T03:53:43.193099+00:00"
   },
   "items": [
     {

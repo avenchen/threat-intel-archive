@@ -13,7 +13,7 @@
     "status": "入口可達，未逐篇驗證",
     "http": "200",
     "url_checked": "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
-    "checked_utc": "2026-12-17T03:45:48.732633+00:00"
+    "checked_utc": "2026-12-17T03:53:44.651061+00:00"
   },
   "items": []
 }
