@@ -1,0 +1,74 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "cisa-kev",
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "scope": "已知遭利用",
+    "path": "sources/intl/cisa-kev",
+    "mode": "官方 JSON"
+  },
+  "coverage": {
+    "id": "cisa-kev",
+    "status": "已讀官方 KEV 快照，與本期候選 CVE 比對",
+    "http": "200",
+    "url_checked": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "checked_utc": "2026-12-17T23:59:29.036537+00:00"
+  },
+  "items": [
+    {
+      "id": "CVE-2026-131524",
+      "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software／Cisco Secure Firewall Threat Defense (FTD) Software",
+      "profile": "memory",
+      "score": 10.0,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": true,
+      "published": "2026-12-17T01:17:53+08:00（NVD）；CNA 2026-12-17T00:22:30+08:00",
+      "updated": "2026-12-17T23:22:34+08:00",
+      "affected": "9.16.1；9.16.1.28；9.16.2；9.16.2.3；9.16.2.7；9.16.2.11；9.16.2.13；9.16.2.14；9.16.3.3；9.16.3；9.16.3.14；9.18.1；9.16.3.15；9.18.1.3；9.18.2；9.16.3.19；9.16.3.23；9.18.2.5；9.16.4；9.18.2.7；9.19.1；9.16.4.9；9.18.2.8；9.16.4.14；9.18.3；9.19.1.5；9.16.4.18；9.19.1.9；9.18.3.39；9.16.4.19；9.19.1.12；9.18.3.46；9.16.4.27；9.19.1.18；9.18.3.53；9.18.3.55；9.16.4.38；9.16.4.39；9.18.3.56；9.20.1；9.16.4.42；9.19.1.22；9.18.4；9.20.1.5；9.18.4.5；9.19.1.24；9.",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "cisa-kev",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "記憶體破壞",
+      "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+      "detect": "關聯應用程式崩潰、重啟及異常流量。",
+      "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+      "level": "嚴重"
+    },
+    {
+      "id": "CVE-2026-151754",
+      "product": "Barracuda Networks Email Security Gateway (ESG)",
+      "profile": "rce",
+      "score": 9.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": true,
+      "published": "2026-12-17T05:22:07+08:00（NVD）；CNA 2026-12-17T03:30:00+08:00",
+      "updated": "2026-12-18T04:20:29+08:00",
+      "affected": "低於 9.4.0.033",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "cisa-kev",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+      "kind": "程式碼或系統命令注入",
+      "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+      "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+      "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+      "level": "嚴重"
+    }
+  ]
+}

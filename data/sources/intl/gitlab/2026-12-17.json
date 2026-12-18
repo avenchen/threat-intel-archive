@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "gitlab",
+    "name": "GitLab Releases",
+    "url": "https://about.gitlab.com/releases/categories/patch-releases/",
+    "scope": "開發平台發布與修補",
+    "path": "sources/intl/gitlab",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "gitlab",
+    "status": "入口無法確認／須人工複核",
+    "http": "301",
+    "url_checked": "https://about.gitlab.com/releases/categories/patch-releases/",
+    "checked_utc": "2026-12-17T23:59:30.154130+00:00"
+  },
+  "items": []
+}

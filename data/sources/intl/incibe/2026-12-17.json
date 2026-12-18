@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "incibe",
+    "name": "INCIBE-CERT",
+    "url": "https://www.incibe.es/en/incibe-cert/notices/alerts",
+    "scope": "西班牙資安警示",
+    "path": "sources/intl/incibe",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "incibe",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.incibe.es/en/incibe-cert/notices/alerts",
+    "checked_utc": "2026-12-17T23:59:33.095113+00:00"
+  },
+  "items": []
+}

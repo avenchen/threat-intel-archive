@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "cisco",
+    "name": "Cisco PSIRT",
+    "url": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
+    "scope": "網通",
+    "path": "sources/intl/cisco",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "cisco",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
+    "checked_utc": "2026-12-17T23:59:29.865768+00:00"
+  },
+  "items": []
+}
