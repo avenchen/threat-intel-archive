@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "govcert-hk",
+    "name": "GovCERT.HK",
+    "url": "https://www.govcert.gov.hk/en/alerts.php",
+    "scope": "香港資安警示",
+    "path": "sources/intl/govcert-hk",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "govcert-hk",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.govcert.gov.hk/en/alerts.php",
+    "checked_utc": "2026-12-18T23:58:55.184100+00:00"
+  },
+  "items": []
+}

@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "observation",
+    "id": "unit42",
+    "name": "Palo Alto Networks Unit 42",
+    "url": "https://unit42.paloaltonetworks.com/category/threat-research/",
+    "scope": "公開地下生態與事件研究",
+    "path": "sources/observation/unit42",
+    "mode": "公開研究報告"
+  },
+  "coverage": {
+    "id": "unit42",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://unit42.paloaltonetworks.com/category/threat-research/",
+    "checked_utc": "2026-12-18T23:58:57.815045+00:00"
+  },
+  "items": []
+}
