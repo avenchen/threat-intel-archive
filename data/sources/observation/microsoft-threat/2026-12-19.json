@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "observation",
+    "id": "microsoft-threat",
+    "name": "Microsoft Threat Intelligence",
+    "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/",
+    "scope": "公開攻擊事件與勒索調查",
+    "path": "sources/observation/microsoft-threat",
+    "mode": "公開研究報告"
+  },
+  "coverage": {
+    "id": "microsoft-threat",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/",
+    "checked_utc": "2026-12-19T23:38:03.151950+00:00"
+  },
+  "items": []
+}

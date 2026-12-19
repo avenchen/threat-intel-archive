@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "apple",
+    "name": "Apple Security Releases",
+    "url": "https://support.apple.com/en-us/100100",
+    "scope": "Apple 平台",
+    "path": "sources/intl/apple",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "apple",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://support.apple.com/en-us/100100",
+    "checked_utc": "2026-12-19T23:38:01.738479+00:00"
+  },
+  "items": []
+}

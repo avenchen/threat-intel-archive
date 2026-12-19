@@ -1,0 +1,3696 @@
+[
+  {
+    "id": "CVE-2026-146888",
+    "product": "Mitel MiCollab",
+    "profile": "rce",
+    "score": 9.0,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": true,
+    "network": true,
+    "published": "2026-12-19T00:18:01+08:00（NVD）；CNA 2026-12-18T23:19:58+08:00",
+    "updated": "2026-12-19T06:32:08+08:00",
+    "affected": "低於 10.3 HF1 (10.3.0.105)",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-146888"
+      },
+      {
+        "source_id": "cisa-kev",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-155112",
+    "product": "Mitel MiCollab",
+    "profile": "rce",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": true,
+    "network": true,
+    "published": "2026-12-19T00:18:15+08:00（NVD）；CNA 2026-12-18T23:21:51+08:00",
+    "updated": "2026-12-19T06:32:08+08:00",
+    "affected": "低於 10.3 HF1 (10.3.0.105)",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155112"
+      },
+      {
+        "source_id": "cisa-kev",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155111",
+    "product": "Mitel MiCollab",
+    "profile": "local",
+    "score": 8.1,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": true,
+    "network": true,
+    "published": "2026-12-19T00:18:15+08:00（NVD）；CNA 2026-12-18T23:23:48+08:00",
+    "updated": "2026-12-19T14:40:57+08:00",
+    "affected": "低於 10.3 HF1 (10.3.0.105)",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155111"
+      },
+      {
+        "source_id": "cisa-kev",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "本機檔案或權限邊界不足",
+    "path": "在本機或客戶端檔案作業中，預期權限或檔案邊界可能未生效。",
+    "detect": "稽核敏感位置的檔案擁有者、權限變更與異常檔案寫入。",
+    "mitigate": "更新；避免提升權限執行檔案操作並檢查現有檔案權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-146857",
+    "product": "Mitel MiCollab",
+    "profile": "sql",
+    "score": 7.2,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": true,
+    "network": true,
+    "published": "2026-12-19T00:18:00+08:00（NVD）；CNA 2026-12-18T23:26:32+08:00",
+    "updated": "2026-12-19T14:31:01+08:00",
+    "affected": "低於 10.3 HF1 (10.3.0.105)",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-146857"
+      },
+      {
+        "source_id": "cisa-kev",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "資料庫查詢注入",
+    "path": "應用程式不當處理不受信任的資料，可能影響後端資料庫；影響與資料庫權限相關。",
+    "detect": "關聯異常資料庫錯誤、服務查詢型態及非預期資料讀寫。",
+    "mitigate": "更新或停用受影響功能；採參數化查詢、最小資料庫權限，檢查歷史存取。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-146859",
+    "product": "Mitel MiCollab",
+    "profile": "rce",
+    "score": 7.2,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": true,
+    "network": true,
+    "published": "2026-12-19T00:18:00+08:00（NVD）；CNA 2026-12-18T23:29:06+08:00",
+    "updated": "2026-12-19T06:32:08+08:00",
+    "affected": "低於 10.3 HF1 (10.3.0.105)",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-146859"
+      },
+      {
+        "source_id": "cisa-kev",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-146879",
+    "product": "Mitel MiCollab",
+    "profile": "auth",
+    "score": 6.5,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": true,
+    "network": true,
+    "published": "2026-12-19T00:18:00+08:00（NVD）；CNA 2026-12-18T23:34:25+08:00",
+    "updated": "2026-12-19T06:32:08+08:00",
+    "affected": "低於 10.3 HF1 (10.3.0.105)",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-146879"
+      },
+      {
+        "source_id": "cisa-kev",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "身分驗證缺失或繞過",
+    "path": "受影響服務未完整查核身分或工作階段，可能讓未獲授權者使用受保護功能。",
+    "detect": "比對身分提供者與應用程式日誌，找缺少合法驗證事件的資源存取。",
+    "mitigate": "套用修補；未修補前限制來源。在疑似暴露時撤銷相關工作階段並調查受影響資源。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-127164",
+    "product": "Canonical LXD",
+    "profile": "scope",
+    "score": 9.9,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:17:55+08:00（NVD）；CNA 2026-12-18T23:20:09+08:00",
+    "updated": "2026-12-19T02:18:48+08:00",
+    "affected": "5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127164"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-127164"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-153033",
+    "product": "Canonical LXD",
+    "profile": "scope",
+    "score": 9.9,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:11+08:00（NVD）；CNA 2026-12-18T23:19:50+08:00",
+    "updated": "2026-12-19T02:19:11+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153033"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153033"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-153034",
+    "product": "Canonical LXD",
+    "profile": "rce",
+    "score": 9.9,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:11+08:00（NVD）；CNA 2026-12-18T23:21:20+08:00",
+    "updated": "2026-12-19T02:19:11+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153034"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153034"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-153047",
+    "product": "Canonical LXD",
+    "profile": "scope",
+    "score": 9.9,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:12+08:00（NVD）；CNA 2026-12-18T23:22:02+08:00",
+    "updated": "2026-12-19T02:19:11+08:00",
+    "affected": "5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153047"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153047"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-153050",
+    "product": "Canonical LXD",
+    "profile": "scope",
+    "score": 9.9,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:12+08:00（NVD）；CNA 2026-12-18T23:20:30+08:00",
+    "updated": "2026-12-19T02:19:11+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153050"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153050"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-153051",
+    "product": "Canonical LXD",
+    "profile": "file",
+    "score": 9.9,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:12+08:00（NVD）；CNA 2026-12-18T23:20:58+08:00",
+    "updated": "2026-12-19T02:19:12+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153051"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153051"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "檔案路徑驗證不足",
+    "path": "服務可能讓不受信任的檔案操作觸及預期目錄以外的位置；實際可讀寫範圍由部署權限決定。",
+    "detect": "檢查服務帳號對預期目錄以外的存取、異常檔案變更或設定差異。",
+    "mitigate": "套用修補；限制服務帳號檔案權限、隔離資料目錄，必要時停用受影響功能。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-153053",
+    "product": "Canonical LXD",
+    "profile": "auth",
+    "score": 9.9,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:13+08:00（NVD）；CNA 2026-12-18T23:18:19+08:00",
+    "updated": "2026-12-19T02:19:12+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153053"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153053"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "身分驗證缺失或繞過",
+    "path": "受影響服務未完整查核身分或工作階段，可能讓未獲授權者使用受保護功能。",
+    "detect": "比對身分提供者與應用程式日誌，找缺少合法驗證事件的資源存取。",
+    "mitigate": "套用修補；未修補前限制來源。在疑似暴露時撤銷相關工作階段並調查受影響資源。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-153054",
+    "product": "Canonical LXD",
+    "profile": "file",
+    "score": 9.9,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:13+08:00（NVD）；CNA 2026-12-18T23:19:26+08:00",
+    "updated": "2026-12-19T02:19:12+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153054"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153054"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "檔案路徑驗證不足",
+    "path": "服務可能讓不受信任的檔案操作觸及預期目錄以外的位置；實際可讀寫範圍由部署權限決定。",
+    "detect": "檢查服務帳號對預期目錄以外的存取、異常檔案變更或設定差異。",
+    "mitigate": "套用修補；限制服務帳號檔案權限、隔離資料目錄，必要時停用受影響功能。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-153056",
+    "product": "Canonical LXD",
+    "profile": "scope",
+    "score": 9.9,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:13+08:00（NVD）；CNA 2026-12-18T23:21:44+08:00",
+    "updated": "2026-12-19T02:19:12+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153056"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153056"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-128891",
+    "product": "IBM Netezza Appliance - CallHome／IBM Netezza Appliance - NPS／IBM Netezza Appliance -Cyclops／IBM Netezza Appliance - Platform",
+    "profile": "unknown",
+    "score": 9.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:05+08:00（NVD）；CNA 2026-12-19T04:37:21+08:00",
+    "updated": "2026-12-19T05:18:05+08:00",
+    "affected": "1.0.0.0 至 1.0.2.7；11.3.0.2 至 11.3.1.5 Interim Fix 002；1.0.0.0 至 1.0.2.0 SP04",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128891"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-128891"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-155221",
+    "product": "Amazon djl",
+    "profile": "supply",
+    "score": 9.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T04:19:14+08:00（NVD）；CNA 2026-12-19T03:38:49+08:00",
+    "updated": "2026-12-19T05:18:17+08:00",
+    "affected": "低於 0.37.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155221"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155221"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "元件信任或輸入驗證不足",
+    "path": "元件的來源、完整性或輸入信任檢查可能未生效；可造成的影響須依公告核對。",
+    "detect": "核對版本雜湊、簽章、套件來源和非預期資源異動。",
+    "mitigate": "升級至可信來源的修補版；限制不受信任構件與輸入並核對安裝完整性。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-155908",
+    "product": "Agenta-AI agenta",
+    "profile": "unknown",
+    "score": 9.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:26+08:00（NVD）；CNA 2026-12-19T05:02:34+08:00",
+    "updated": "2026-12-19T05:18:26+08:00",
+    "affected": "低於 0.133.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155908"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155908"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-155911",
+    "product": "LinkPi ENC1",
+    "profile": "auth",
+    "score": 9.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:27+08:00（NVD）；CNA 2026-12-19T05:02:31+08:00",
+    "updated": "2026-12-19T06:09:37+08:00",
+    "affected": "20231130 至 20260930",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155911"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155911"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "身分驗證缺失或繞過",
+    "path": "受影響服務未完整查核身分或工作階段，可能讓未獲授權者使用受保護功能。",
+    "detect": "比對身分提供者與應用程式日誌，找缺少合法驗證事件的資源存取。",
+    "mitigate": "套用修補；未修補前限制來源。在疑似暴露時撤銷相關工作階段並調查受影響資源。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-155912",
+    "product": "LinkPi ENC1",
+    "profile": "rce",
+    "score": 9.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:27+08:00（NVD）；CNA 2026-12-19T05:02:29+08:00",
+    "updated": "2026-12-19T06:09:37+08:00",
+    "affected": "20260731 至 20260930",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155912"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155912"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-155920",
+    "product": "ggml-org llama.cpp",
+    "profile": "unknown",
+    "score": 9.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:30+08:00（NVD）；CNA 2026-12-19T05:02:20+08:00",
+    "updated": "2026-12-19T05:18:30+08:00",
+    "affected": "b12658 至 b13467",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155920"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-152009",
+    "product": "budibase",
+    "profile": "rce",
+    "score": 9.4,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T14:38:47+08:00（NVD）；CNA 2026-12-19T05:21:37+08:00",
+    "updated": "2026-12-19T14:38:48+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152009"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152009"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-144287",
+    "product": "FreeRTOS-Plus-TCP",
+    "profile": "memory",
+    "score": 9.2,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:08+08:00（NVD）；CNA 2026-12-19T04:34:00+08:00",
+    "updated": "2026-12-19T05:18:08+08:00",
+    "affected": "4.2.0 至 4.4.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144287"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-144287"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "記憶體破壞",
+    "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+    "detect": "關聯應用程式崩潰、重啟及異常流量。",
+    "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-155706",
+    "product": "Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out",
+    "profile": "unknown",
+    "score": 9.2,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:20+08:00（NVD）；CNA 2026-12-19T04:25:25+08:00",
+    "updated": "2026-12-19T07:22:45+08:00",
+    "affected": "iLO 7 1.19.00 至 1.25.02；iLO 6 1.10 至 1.79；iLO 5 1.35 至 3.22",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155706"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155706"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-155114",
+    "product": "Mitel MiCollab",
+    "profile": "rce",
+    "score": 9.1,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:15+08:00（NVD）；CNA 2026-12-18T23:16:58+08:00",
+    "updated": "2026-12-19T06:32:08+08:00",
+    "affected": "低於 10.3 HF1 (10.3.0.105)",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155114"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155114"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-155716",
+    "product": "Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out 7 (iLO 7)",
+    "profile": "unknown",
+    "score": 9.1,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T14:41:31+08:00（NVD）；CNA 2026-12-19T05:28:03+08:00",
+    "updated": "2026-12-19T14:41:31+08:00",
+    "affected": "1.19.00 至 1.25.02",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155716"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155716"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "嚴重"
+  },
+  {
+    "id": "CVE-2026-128888",
+    "product": "IBM Netezza Appliance - CallHome／IBM Netezza Appliance - NPS／IBM Netezza Appliance -Cyclops／IBM Netezza Appliance - Platform",
+    "profile": "unknown",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T05:18:05+08:00（NVD）；CNA 2026-12-19T04:37:05+08:00",
+    "updated": "2026-12-19T05:18:05+08:00",
+    "affected": "1.0.0.0 至 1.0.2.7；11.3.0.2 至 11.3.1.5 Interim Fix 002；1.0.0.0 至 1.0.2.0 SP04",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128888"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-128888"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-151697",
+    "product": "Red Hat Ansible Automation Platform 2.6 for RHEL 9／Red Hat Ansible Automation Platform 2.6／Red Hat Ansible Automation Platform 2.7",
+    "profile": "scope",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T03:17:58+08:00（NVD）；CNA 2026-12-19T02:59:24+08:00",
+    "updated": "2026-12-19T05:18:11+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "CNA 將 0:2.6.20261214-2.el9ap、0:2.6.20261214-1.el9ap、1797465118、1797468467 標為不受影響；須依公告核對對應產品及分支。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151697"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-151697"
+      },
+      {
+        "source_id": "redhat",
+        "url": "https://access.redhat.com/security/cve/CVE-2026-151697"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152748",
+    "product": "JetBrains IntelliJ Platform",
+    "profile": "unknown",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T01:18:12+08:00（NVD）；CNA 2026-12-19T00:36:18+08:00",
+    "updated": "2026-12-19T02:19:10+08:00",
+    "affected": "2026.1 以上、低於 2026.1.5.3；2026.2 以上、低於 2026.2.7；2026.3 以上、低於 2026.3.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152748"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152748"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-153038",
+    "product": "Canonical LXD",
+    "profile": "tls",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:11+08:00（NVD）；CNA 2026-12-18T23:15:08+08:00",
+    "updated": "2026-12-19T04:19:13+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153038"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153038"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "傳輸或 TLS 驗證不足",
+    "path": "具備網路中介位置的對手可能接觸傳輸資料；未證實已攔截。",
+    "detect": "檢查 TLS 驗證失敗、非預期憑證及明文傳輸，核對相關憑證使用。",
+    "mitigate": "更新元件並驗證強制 TLS、可信 CA 與主機名驗證；輪替疑似洩露的憑證或金鑰。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-153048",
+    "product": "Canonical LXD",
+    "profile": "scope",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T00:18:12+08:00（NVD）；CNA 2026-12-18T23:16:23+08:00",
+    "updated": "2026-12-19T04:19:14+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153048"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153048"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-154233",
+    "product": "FreeRTOS-Plus-TCP",
+    "profile": "memory",
+    "score": 8.8,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:12+08:00（NVD）；CNA 2026-12-19T04:53:47+08:00",
+    "updated": "2026-12-19T05:18:12+08:00",
+    "affected": "4.0.0 至 4.4.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154233"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-154233"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "記憶體破壞",
+    "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+    "detect": "關聯應用程式崩潰、重啟及異常流量。",
+    "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155707",
+    "product": "Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out 7 (iLO 7)",
+    "profile": "unknown",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T05:18:20+08:00（NVD）；CNA 2026-12-19T04:36:24+08:00",
+    "updated": "2026-12-19T07:22:45+08:00",
+    "affected": "1.11.00 至 1.25.02",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155707"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155707"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155709",
+    "product": "Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out 7 (iLO 7)",
+    "profile": "unknown",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T05:18:21+08:00（NVD）；CNA 2026-12-19T04:47:35+08:00",
+    "updated": "2026-12-19T07:22:45+08:00",
+    "affected": "1.25.00 至 1.25.02",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155709"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155709"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155714",
+    "product": "Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out 7 (iLO 7)",
+    "profile": "unknown",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T14:41:31+08:00（NVD）；CNA 2026-12-19T05:21:27+08:00",
+    "updated": "2026-12-19T14:41:31+08:00",
+    "affected": "1.24.00 至 1.25.02",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155714"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155714"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155715",
+    "product": "Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out 7 (iLO 7)",
+    "profile": "unknown",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T14:41:31+08:00（NVD）；CNA 2026-12-19T05:24:51+08:00",
+    "updated": "2026-12-19T14:41:31+08:00",
+    "affected": "1.19.00 至 1.25.02",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155715"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155715"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155808",
+    "product": "qcadoo MES／qcadoo framework",
+    "profile": "scope",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T04:19:16+08:00（NVD）；CNA 2026-12-19T03:40:58+08:00",
+    "updated": "2026-12-19T05:18:22+08:00",
+    "affected": "低於 3.2.3",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155808"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155808"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155809",
+    "product": "qcadoo MES／qcadoo framework",
+    "profile": "scope",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T04:19:17+08:00（NVD）；CNA 2026-12-19T03:42:22+08:00",
+    "updated": "2026-12-19T05:16:36+08:00",
+    "affected": "低於 3.2.3",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155809"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155809"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-85752",
+    "product": "appcircleio appcircle-git-clone-component",
+    "profile": "rce",
+    "score": 8.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T03:18:04+08:00（NVD）；CNA 2026-12-19T02:47:55+08:00",
+    "updated": "2026-12-19T05:29:04+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85752"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-85752"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-127165",
+    "product": "Canonical LXD",
+    "profile": "rce",
+    "score": 8.7,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:17:56+08:00（NVD）；CNA 2026-12-18T23:13:02+08:00",
+    "updated": "2026-12-19T03:17:48+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127165"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-127165"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-137003",
+    "product": "Temporal Technologies, Inc. Temporal Server",
+    "profile": "auth",
+    "score": 8.7,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T02:18:51+08:00（NVD）；CNA 2026-12-19T01:43:57+08:00",
+    "updated": "2026-12-19T06:56:15+08:00",
+    "affected": "1.29.0 至 1.29.7；1.30.0 至 1.30.10；1.31.0 以上、低於 1.31.7；1.32.0 以上、低於 1.32.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137003"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-137003"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "身分驗證缺失或繞過",
+    "path": "受影響服務未完整查核身分或工作階段，可能讓未獲授權者使用受保護功能。",
+    "detect": "比對身分提供者與應用程式日誌，找缺少合法驗證事件的資源存取。",
+    "mitigate": "套用修補；未修補前限制來源。在疑似暴露時撤銷相關工作階段並調查受影響資源。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155732",
+    "product": "xwiki-platform",
+    "profile": "unknown",
+    "score": 8.7,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:24+08:00（NVD）；CNA 2026-12-18T23:34:00+08:00",
+    "updated": "2026-12-19T05:18:21+08:00",
+    "affected": "12.6 以上、低於 16.10.18；17.0.0-rc-1 以上、低於 17.10.9；18.0.0-rc-1 以上、低於 18.4.0-rc-1",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155732"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155732"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155749",
+    "product": "xwiki-platform",
+    "profile": "rce",
+    "score": 8.7,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T01:18:23+08:00（NVD）；CNA 2026-12-19T00:23:51+08:00",
+    "updated": "2026-12-19T02:19:19+08:00",
+    "affected": "14.0-rc-1 以上、低於 16.10.18；17.0.0-rc-1 以上、低於 17.10.9；18.0.0-rc-1 以上、低於 18.4.0-rc-1",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155749"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155749"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155794",
+    "product": "deeplook svglib",
+    "profile": "dos",
+    "score": 8.7,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T04:19:16+08:00（NVD）；CNA 2026-12-19T03:17:13+08:00",
+    "updated": "2026-12-19T05:15:56+08:00",
+    "affected": "低於 2.6.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155794"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155794"
+      }
+    ],
+    "attack": "T1499.004",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "資源耗盡或拒絕服務",
+    "path": "元件處理不受信任輸入後可能耗盡資源、崩潰或無法提供服務。",
+    "detect": "關聯處理延遲、記憶體、CPU、程序崩潰與重啟。",
+    "mitigate": "更新後比對版本；限制輸入來源與處理大小，為工作程序設置逾時和資源上限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155890",
+    "product": "venomous-maker Grav",
+    "profile": "dos",
+    "score": 8.7,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:23+08:00（NVD）；CNA 2026-12-19T05:02:55+08:00",
+    "updated": "2026-12-19T05:18:23+08:00",
+    "affected": "低於 1.21.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155890"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155890"
+      }
+    ],
+    "attack": "T1499.004",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "資源耗盡或拒絕服務",
+    "path": "元件處理不受信任輸入後可能耗盡資源、崩潰或無法提供服務。",
+    "detect": "關聯處理延遲、記憶體、CPU、程序崩潰與重啟。",
+    "mitigate": "更新後比對版本；限制輸入來源與處理大小，為工作程序設置逾時和資源上限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155891",
+    "product": "venomous-maker Grav",
+    "profile": "dos",
+    "score": 8.7,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:23+08:00（NVD）；CNA 2026-12-19T05:02:54+08:00",
+    "updated": "2026-12-19T05:18:23+08:00",
+    "affected": "1.13.0 以上、低於 1.21.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155891"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155891"
+      }
+    ],
+    "attack": "T1499.004",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "資源耗盡或拒絕服務",
+    "path": "元件處理不受信任輸入後可能耗盡資源、崩潰或無法提供服務。",
+    "detect": "關聯處理延遲、記憶體、CPU、程序崩潰與重啟。",
+    "mitigate": "更新後比對版本；限制輸入來源與處理大小，為工作程序設置逾時和資源上限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155892",
+    "product": "venomous-maker Grav",
+    "profile": "unknown",
+    "score": 8.7,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:23+08:00（NVD）；CNA 2026-12-19T05:02:53+08:00",
+    "updated": "2026-12-19T05:18:23+08:00",
+    "affected": "1.13.0 以上、低於 1.21.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155892"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155892"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155893",
+    "product": "venomous-maker Grav",
+    "profile": "dos",
+    "score": 8.7,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:23+08:00（NVD）；CNA 2026-12-19T05:02:52+08:00",
+    "updated": "2026-12-19T05:18:23+08:00",
+    "affected": "1.17.0 以上、低於 1.21.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155893"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155893"
+      }
+    ],
+    "attack": "T1499.004",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "資源耗盡或拒絕服務",
+    "path": "元件處理不受信任輸入後可能耗盡資源、崩潰或無法提供服務。",
+    "detect": "關聯處理延遲、記憶體、CPU、程序崩潰與重啟。",
+    "mitigate": "更新後比對版本；限制輸入來源與處理大小，為工作程序設置逾時和資源上限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155895",
+    "product": "venomous-maker Grav",
+    "profile": "unknown",
+    "score": 8.7,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:24+08:00（NVD）；CNA 2026-12-19T05:02:49+08:00",
+    "updated": "2026-12-19T05:18:24+08:00",
+    "affected": "1.13.0 以上、低於 1.21.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155895"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155895"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155903",
+    "product": "venomous-maker Grav",
+    "profile": "dos",
+    "score": 8.7,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:25+08:00（NVD）；CNA 2026-12-19T05:02:39+08:00",
+    "updated": "2026-12-19T05:18:25+08:00",
+    "affected": "低於 1.21.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155903"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155903"
+      }
+    ],
+    "attack": "T1499.004",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "資源耗盡或拒絕服務",
+    "path": "元件處理不受信任輸入後可能耗盡資源、崩潰或無法提供服務。",
+    "detect": "關聯處理延遲、記憶體、CPU、程序崩潰與重啟。",
+    "mitigate": "更新後比對版本；限制輸入來源與處理大小，為工作程序設置逾時和資源上限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-32855",
+    "product": "misterunknown IFM",
+    "profile": "ssrf",
+    "score": 8.7,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T04:19:17+08:00（NVD）；CNA 2026-12-19T03:24:46+08:00",
+    "updated": "2026-12-19T05:16:36+08:00",
+    "affected": "低於 4.2.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32855"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-32855"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "伺服器端請求偽造",
+    "path": "受影響服務可能向超出預期的資源發起連線，造成內部資源曝險。",
+    "detect": "監看伺服器非預期內部連線，以及請求與出站策略攔截紀錄。",
+    "mitigate": "更新套件；對出站目的地與協定採允許清單並隔離管理端點。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152705",
+    "product": "JetBrains PyCharm",
+    "profile": "supply",
+    "score": 8.6,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T01:18:12+08:00（NVD）；CNA 2026-12-19T00:36:20+08:00",
+    "updated": "2026-12-19T02:19:09+08:00",
+    "affected": "2026.3 以上、低於 2026.3.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152705"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152705"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "元件信任或輸入驗證不足",
+    "path": "元件的來源、完整性或輸入信任檢查可能未生效；可造成的影響須依公告核對。",
+    "detect": "核對版本雜湊、簽章、套件來源和非預期資源異動。",
+    "mitigate": "升級至可信來源的修補版；限制不受信任構件與輸入並核對安裝完整性。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155712",
+    "product": "Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out 7 (iLO 7)",
+    "profile": "unknown",
+    "score": 8.6,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:21+08:00（NVD）；CNA 2026-12-19T05:10:02+08:00",
+    "updated": "2026-12-19T07:22:45+08:00",
+    "affected": "1.19.00 至 1.25.02",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155712"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155712"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155726",
+    "product": "xwiki-platform",
+    "profile": "xss",
+    "score": 8.6,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:23+08:00（NVD）；CNA 2026-12-18T23:18:02+08:00",
+    "updated": "2026-12-19T05:18:21+08:00",
+    "affected": "6.4-milestone-2 以上、低於 16.10.18；17.0.0-rc-1 以上、低於 17.10.9；18.0.0-rc-1 以上、低於 18.4.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155726"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155726"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "跨站指令碼",
+    "path": "不受信任內容進入瀏覽器後可能在網站來源下執行；依案例可能需受害者互動。",
+    "detect": "監看內容異常、CSP 違規及使用者工作階段異常。",
+    "mitigate": "更新受影響套件；暫停相關輸入功能、加強內容清理與輸出編碼，CSP 作為輔助。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155760",
+    "product": "xwiki-platform",
+    "profile": "unknown",
+    "score": 8.6,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T01:18:23+08:00（NVD）；CNA 2026-12-19T01:00:52+08:00",
+    "updated": "2026-12-19T02:19:19+08:00",
+    "affected": "18.1.0-rc-1 以上、低於 18.4.3；18.5.0-rc-1 以上、低於 18.6.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155760"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155760"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155266",
+    "product": "Hiyouga LlamaFactory",
+    "profile": "supply",
+    "score": 8.5,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T02:19:17+08:00（NVD）；CNA 2026-12-19T01:58:28+08:00",
+    "updated": "2026-12-19T05:17:17+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155266"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155266"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "元件信任或輸入驗證不足",
+    "path": "元件的來源、完整性或輸入信任檢查可能未生效；可造成的影響須依公告核對。",
+    "detect": "核對版本雜湊、簽章、套件來源和非預期資源異動。",
+    "mitigate": "升級至可信來源的修補版；限制不受信任構件與輸入並核對安裝完整性。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155490",
+    "product": "Red Hat Migration Toolkit for Virtualization",
+    "profile": "scope",
+    "score": 8.5,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:19+08:00（NVD）；CNA 2026-12-19T03:57:42+08:00",
+    "updated": "2026-12-19T05:18:20+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155490"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155490"
+      },
+      {
+        "source_id": "redhat",
+        "url": "https://access.redhat.com/security/cve/CVE-2026-155490"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155914",
+    "product": "SheffieldML GPy",
+    "profile": "rce",
+    "score": 8.5,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T05:18:27+08:00（NVD）；CNA 2026-12-19T05:02:27+08:00",
+    "updated": "2026-12-19T06:08:23+08:00",
+    "affected": "1.8.1 以上、低於 1.16.1",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155914"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155914"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155915",
+    "product": "mikefarah yq",
+    "profile": "rce",
+    "score": 8.5,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T05:18:28+08:00（NVD）；CNA 2026-12-19T05:02:26+08:00",
+    "updated": "2026-12-19T06:08:23+08:00",
+    "affected": "4.35.1 至 4.55.1",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155915"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155915"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155917",
+    "product": "yolain ComfyUI-Easy-Use",
+    "profile": "rce",
+    "score": 8.5,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T05:18:28+08:00（NVD）；CNA 2026-12-19T05:02:23+08:00",
+    "updated": "2026-12-19T06:09:37+08:00",
+    "affected": "1.3.6 至 1.4.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155917"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155917"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155708",
+    "product": "Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out 7 (iLO 7)",
+    "profile": "unknown",
+    "score": 8.4,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T05:18:20+08:00（NVD）；CNA 2026-12-19T04:42:00+08:00",
+    "updated": "2026-12-19T07:22:45+08:00",
+    "affected": "1.11.00 至 1.25.02",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155708"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155708"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155810",
+    "product": "Ghost Squared Ghost Commander",
+    "profile": "file",
+    "score": 8.4,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T05:18:22+08:00（NVD）；CNA 2026-12-19T04:16:09+08:00",
+    "updated": "2026-12-19T06:09:37+08:00",
+    "affected": "低於 1.64.2b5",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155810"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155810"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "檔案路徑驗證不足",
+    "path": "服務可能讓不受信任的檔案操作觸及預期目錄以外的位置；實際可讀寫範圍由部署權限決定。",
+    "detect": "檢查服務帳號對預期目錄以外的存取、異常檔案變更或設定差異。",
+    "mitigate": "套用修補；限制服務帳號檔案權限、隔離資料目錄，必要時停用受影響功能。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-135364",
+    "product": "Canonical LXD",
+    "profile": "tls",
+    "score": 8.3,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:17:58+08:00（NVD）；CNA 2026-12-18T23:15:30+08:00",
+    "updated": "2026-12-19T04:19:07+08:00",
+    "affected": "5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135364"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-135364"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "傳輸或 TLS 驗證不足",
+    "path": "具備網路中介位置的對手可能接觸傳輸資料；未證實已攔截。",
+    "detect": "檢查 TLS 驗證失敗、非預期憑證及明文傳輸，核對相關憑證使用。",
+    "mitigate": "更新元件並驗證強制 TLS、可信 CA 與主機名驗證；輪替疑似洩露的憑證或金鑰。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-135371",
+    "product": "Canonical LXD",
+    "profile": "tls",
+    "score": 8.3,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:17:58+08:00（NVD）；CNA 2026-12-18T23:16:44+08:00",
+    "updated": "2026-12-19T04:19:09+08:00",
+    "affected": "5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135371"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-135371"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "傳輸或 TLS 驗證不足",
+    "path": "具備網路中介位置的對手可能接觸傳輸資料；未證實已攔截。",
+    "detect": "檢查 TLS 驗證失敗、非預期憑證及明文傳輸，核對相關憑證使用。",
+    "mitigate": "更新元件並驗證強制 TLS、可信 CA 與主機名驗證；輪替疑似洩露的憑證或金鑰。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-144838",
+    "product": "SUSE Rancher",
+    "profile": "scope",
+    "score": 8.3,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T04:19:13+08:00（NVD）；CNA 2026-12-19T03:49:29+08:00",
+    "updated": "2026-12-19T06:56:15+08:00",
+    "affected": "0.13.0 以上、低於 0.13.19；0.14.0 以上、低於 0.14.14；0.15.0 以上、低於 0.15.10；0.16.0 以上、低於 0.16.5；0.17.0 以上、低於 0.17.1",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144838"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-144838"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152680",
+    "product": "JetBrains IntelliJ IDEA",
+    "profile": "supply",
+    "score": 8.3,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T01:18:10+08:00（NVD）；CNA 2026-12-19T00:36:17+08:00",
+    "updated": "2026-12-19T02:19:08+08:00",
+    "affected": "低於 2025.2.6.6；2025.3 以上、低於 2025.3.6.4；2026.1 以上、低於 2026.1.5.3；2026.2 以上、低於 2026.2.7；2026.3 以上、低於 2026.3.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152680"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152680"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "元件信任或輸入驗證不足",
+    "path": "元件的來源、完整性或輸入信任檢查可能未生效；可造成的影響須依公告核對。",
+    "detect": "核對版本雜湊、簽章、套件來源和非預期資源異動。",
+    "mitigate": "升級至可信來源的修補版；限制不受信任構件與輸入並核對安裝完整性。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152683",
+    "product": "JetBrains IntelliJ IDEA",
+    "profile": "supply",
+    "score": 8.3,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T01:18:10+08:00（NVD）；CNA 2026-12-19T00:36:16+08:00",
+    "updated": "2026-12-19T02:19:08+08:00",
+    "affected": "2026.2 以上、低於 2026.2.7；2026.3 以上、低於 2026.3.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152683"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152683"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "元件信任或輸入驗證不足",
+    "path": "元件的來源、完整性或輸入信任檢查可能未生效；可造成的影響須依公告核對。",
+    "detect": "核對版本雜湊、簽章、套件來源和非預期資源異動。",
+    "mitigate": "升級至可信來源的修補版；限制不受信任構件與輸入並核對安裝完整性。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-153040",
+    "product": "Canonical LXD",
+    "profile": "csrf",
+    "score": 8.3,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:12+08:00（NVD）；CNA 2026-12-18T23:15:52+08:00",
+    "updated": "2026-12-19T04:19:14+08:00",
+    "affected": "5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153040"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153040"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "跨站請求偽造",
+    "path": "瀏覽器處理跨站內容時，應用程式可能接受非本人發起的狀態變更。",
+    "detect": "關聯瀏覽器來源、登入工作階段與同期的異常管理操作。",
+    "mitigate": "更新；限制管理入口，驗證反 CSRF 與來源檢查。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155687",
+    "product": "aws-lambda-deploy",
+    "profile": "file",
+    "score": 8.3,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:20+08:00（NVD）；CNA 2026-12-19T04:05:00+08:00",
+    "updated": "2026-12-19T05:18:20+08:00",
+    "affected": "低於 1.2.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155687"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155687"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "檔案路徑驗證不足",
+    "path": "服務可能讓不受信任的檔案操作觸及預期目錄以外的位置；實際可讀寫範圍由部署權限決定。",
+    "detect": "檢查服務帳號對預期目錄以外的存取、異常檔案變更或設定差異。",
+    "mitigate": "套用修補；限制服務帳號檔案權限、隔離資料目錄，必要時停用受影響功能。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-29019",
+    "product": "ScreenTinker",
+    "profile": "ssrf",
+    "score": 8.3,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T04:19:17+08:00（NVD）；CNA 2026-12-19T03:26:28+08:00",
+    "updated": "2026-12-19T05:18:30+08:00",
+    "affected": "低於 2.6.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-29019"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-29019"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "伺服器端請求偽造",
+    "path": "受影響服務可能向超出預期的資源發起連線，造成內部資源曝險。",
+    "detect": "監看伺服器非預期內部連線，以及請求與出站策略攔截紀錄。",
+    "mitigate": "更新套件；對出站目的地與協定採允許清單並隔離管理端點。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-102528",
+    "product": "onotelli justniffer",
+    "profile": "unknown",
+    "score": 8.2,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T03:17:46+08:00（NVD）；CNA 2026-12-19T02:44:38+08:00",
+    "updated": "2026-12-19T05:56:21+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102528"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-102528"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155710",
+    "product": "Hewlett Packard Enterprise (HPE) HPE Integrated Lights-Out 7 (iLO 7)",
+    "profile": "unknown",
+    "score": 8.2,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:21+08:00（NVD）；CNA 2026-12-19T04:52:33+08:00",
+    "updated": "2026-12-19T07:22:45+08:00",
+    "affected": "1.11.00 至 1.25.02",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155710"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155710"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155900",
+    "product": "venomous-maker Grav",
+    "profile": "exposure",
+    "score": 8.2,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:25+08:00（NVD）；CNA 2026-12-19T05:02:43+08:00",
+    "updated": "2026-12-19T05:18:25+08:00",
+    "affected": "低於 1.21.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155900"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155900"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資訊保護不足",
+    "path": "可能讓本應受限的資訊在部署或應用程式處理時外露；範圍須依公告確認。",
+    "detect": "核對敏感資源的下載、稽核與出站紀錄；勿將敏感內容寫入日誌。",
+    "mitigate": "關閉非必要公開入口，檢視資料分類與最小權限，按原廠建議修補。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-102526",
+    "product": "xwiki-contrib application-activitypub",
+    "profile": "rce",
+    "score": 8.1,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T02:18:45+08:00（NVD）；CNA 2026-12-19T01:14:59+08:00",
+    "updated": "2026-12-19T05:56:21+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102526"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-102526"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-153039",
+    "product": "Canonical LXD",
+    "profile": "auth",
+    "score": 8.1,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T00:18:11+08:00（NVD）；CNA 2026-12-18T23:13:51+08:00",
+    "updated": "2026-12-19T03:17:59+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153039"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153039"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "身分驗證缺失或繞過",
+    "path": "受影響服務未完整查核身分或工作階段，可能讓未獲授權者使用受保護功能。",
+    "detect": "比對身分提供者與應用程式日誌，找缺少合法驗證事件的資源存取。",
+    "mitigate": "套用修補；未修補前限制來源。在疑似暴露時撤銷相關工作階段並調查受影響資源。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-128977",
+    "product": "NXP Vivante/Galcore kernel driver",
+    "profile": "memory",
+    "score": 7.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T14:07:42+08:00（NVD）；CNA 2026-12-19T05:21:13+08:00",
+    "updated": "2026-12-19T14:07:42+08:00",
+    "affected": "至 6.4.11.p3",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128977"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-128977"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "記憶體破壞",
+    "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+    "detect": "關聯應用程式崩潰、重啟及異常流量。",
+    "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-13085",
+    "product": "Red Hat Enterprise Linux 10／Red Hat Enterprise Linux 6／Red Hat Enterprise Linux 7／Red Hat Enterprise Linux 8／Red Hat Enterprise Linux 9",
+    "profile": "file",
+    "score": 7.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T05:18:07+08:00（NVD）；CNA 2026-12-19T04:58:18+08:00",
+    "updated": "2026-12-19T05:18:07+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13085"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-13085"
+      },
+      {
+        "source_id": "redhat",
+        "url": "https://access.redhat.com/security/cve/CVE-2026-13085"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "檔案路徑驗證不足",
+    "path": "服務可能讓不受信任的檔案操作觸及預期目錄以外的位置；實際可讀寫範圍由部署權限決定。",
+    "detect": "檢查服務帳號對預期目錄以外的存取、異常檔案變更或設定差異。",
+    "mitigate": "套用修補；限制服務帳號檔案權限、隔離資料目錄，必要時停用受影響功能。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152686",
+    "product": "JetBrains PyCharm",
+    "profile": "file",
+    "score": 7.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T01:18:10+08:00（NVD）；CNA 2026-12-19T00:36:19+08:00",
+    "updated": "2026-12-19T02:19:08+08:00",
+    "affected": "低於 2026.3.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152686"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152686"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "檔案路徑驗證不足",
+    "path": "服務可能讓不受信任的檔案操作觸及預期目錄以外的位置；實際可讀寫範圍由部署權限決定。",
+    "detect": "檢查服務帳號對預期目錄以外的存取、異常檔案變更或設定差異。",
+    "mitigate": "套用修補；限制服務帳號檔案權限、隔離資料目錄，必要時停用受影響功能。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152687",
+    "product": "JetBrains DataGrip",
+    "profile": "file",
+    "score": 7.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T01:18:10+08:00（NVD）；CNA 2026-12-19T00:36:12+08:00",
+    "updated": "2026-12-19T02:19:08+08:00",
+    "affected": "低於 2026.1.4.3；2026.2 以上、低於 2026.2.9；2026.3 以上、低於 2026.3.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152687"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152687"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "檔案路徑驗證不足",
+    "path": "服務可能讓不受信任的檔案操作觸及預期目錄以外的位置；實際可讀寫範圍由部署權限決定。",
+    "detect": "檢查服務帳號對預期目錄以外的存取、異常檔案變更或設定差異。",
+    "mitigate": "套用修補；限制服務帳號檔案權限、隔離資料目錄，必要時停用受影響功能。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152688",
+    "product": "JetBrains PyCharm",
+    "profile": "supply",
+    "score": 7.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T01:18:10+08:00（NVD）；CNA 2026-12-19T00:36:20+08:00",
+    "updated": "2026-12-19T02:19:08+08:00",
+    "affected": "2026.1.4 以上、低於 2026.3.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152688"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152688"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "元件信任或輸入驗證不足",
+    "path": "元件的來源、完整性或輸入信任檢查可能未生效；可造成的影響須依公告核對。",
+    "detect": "核對版本雜湊、簽章、套件來源和非預期資源異動。",
+    "mitigate": "升級至可信來源的修補版；限制不受信任構件與輸入並核對安裝完整性。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152690",
+    "product": "JetBrains Rider",
+    "profile": "supply",
+    "score": 7.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T01:18:11+08:00（NVD）；CNA 2026-12-19T00:36:21+08:00",
+    "updated": "2026-12-19T02:19:09+08:00",
+    "affected": "2026.3 以上、低於 2026.3.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152690"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152690"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "元件信任或輸入驗證不足",
+    "path": "元件的來源、完整性或輸入信任檢查可能未生效；可造成的影響須依公告核對。",
+    "detect": "核對版本雜湊、簽章、套件來源和非預期資源異動。",
+    "mitigate": "升級至可信來源的修補版；限制不受信任構件與輸入並核對安裝完整性。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152692",
+    "product": "JetBrains IntelliJ Platform",
+    "profile": "unknown",
+    "score": 7.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T01:18:11+08:00（NVD）；CNA 2026-12-19T00:36:17+08:00",
+    "updated": "2026-12-19T02:19:09+08:00",
+    "affected": "2026.1 以上、低於 2026.1.5.3；2026.2 以上、低於 2026.2.7；2026.3 以上、低於 2026.3.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152692"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152692"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152702",
+    "product": "JetBrains DataGrip",
+    "profile": "file",
+    "score": 7.8,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T01:18:11+08:00（NVD）；CNA 2026-12-19T00:36:11+08:00",
+    "updated": "2026-12-19T02:19:09+08:00",
+    "affected": "2026.2 以上、低於 2026.3.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152702"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152702"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "檔案路徑驗證不足",
+    "path": "服務可能讓不受信任的檔案操作觸及預期目錄以外的位置；實際可讀寫範圍由部署權限決定。",
+    "detect": "檢查服務帳號對預期目錄以外的存取、異常檔案變更或設定差異。",
+    "mitigate": "套用修補；限制服務帳號檔案權限、隔離資料目錄，必要時停用受影響功能。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-153049",
+    "product": "Canonical LXD",
+    "profile": "dos",
+    "score": 7.7,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:12+08:00（NVD）；CNA 2026-12-18T23:17:09+08:00",
+    "updated": "2026-12-19T04:19:14+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153049"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153049"
+      }
+    ],
+    "attack": "T1499.004",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "資源耗盡或拒絕服務",
+    "path": "元件處理不受信任輸入後可能耗盡資源、崩潰或無法提供服務。",
+    "detect": "關聯處理延遲、記憶體、CPU、程序崩潰與重啟。",
+    "mitigate": "更新後比對版本；限制輸入來源與處理大小，為工作程序設置逾時和資源上限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-153055",
+    "product": "Canonical LXD",
+    "profile": "dos",
+    "score": 7.7,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:13+08:00（NVD）；CNA 2026-12-18T23:13:31+08:00",
+    "updated": "2026-12-19T03:18:00+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153055"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153055"
+      }
+    ],
+    "attack": "T1499.004",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "資源耗盡或拒絕服務",
+    "path": "元件處理不受信任輸入後可能耗盡資源、崩潰或無法提供服務。",
+    "detect": "關聯處理延遲、記憶體、CPU、程序崩潰與重啟。",
+    "mitigate": "更新後比對版本；限制輸入來源與處理大小，為工作程序設置逾時和資源上限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-153057",
+    "product": "Canonical LXD",
+    "profile": "dos",
+    "score": 7.7,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:13+08:00（NVD）；CNA 2026-12-18T23:14:40+08:00",
+    "updated": "2026-12-19T03:18:00+08:00",
+    "affected": "4.0.0 以上、低於 4.0.18；5.0.0 以上、低於 5.0.14；5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153057"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153057"
+      }
+    ],
+    "attack": "T1499.004",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "資源耗盡或拒絕服務",
+    "path": "元件處理不受信任輸入後可能耗盡資源、崩潰或無法提供服務。",
+    "detect": "關聯處理延遲、記憶體、CPU、程序崩潰與重啟。",
+    "mitigate": "更新後比對版本；限制輸入來源與處理大小，為工作程序設置逾時和資源上限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155116",
+    "product": "Mitel MiCollab",
+    "profile": "unknown",
+    "score": 7.7,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:16+08:00（NVD）；CNA 2026-12-18T23:14:01+08:00",
+    "updated": "2026-12-19T06:32:08+08:00",
+    "affected": "低於 10.3 HF1 (10.3.0.105)",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155116"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155116"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155909",
+    "product": "tastyigniter ti-ext-api",
+    "profile": "scope",
+    "score": 7.6,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:26+08:00（NVD）；CNA 2026-12-19T05:02:33+08:00",
+    "updated": "2026-12-19T06:09:37+08:00",
+    "affected": "低於 4.6.1",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155909"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155909"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-135362",
+    "product": "Canonical LXD",
+    "profile": "rce",
+    "score": 7.5,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:17:58+08:00（NVD）；CNA 2026-12-18T23:14:14+08:00",
+    "updated": "2026-12-19T03:17:50+08:00",
+    "affected": "5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135362"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-135362"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-135366",
+    "product": "Canonical LXD",
+    "profile": "rce",
+    "score": 7.5,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:17:58+08:00（NVD）；CNA 2026-12-18T23:17:53+08:00",
+    "updated": "2026-12-19T04:19:08+08:00",
+    "affected": "5.21.0 以上、低於 5.21.12；6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135366"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-135366"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "程式碼或系統命令注入",
+    "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+    "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+    "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155725",
+    "product": "Kludex starlette",
+    "profile": "dos",
+    "score": 7.5,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:23+08:00（NVD）；CNA 2026-12-18T23:14:57+08:00",
+    "updated": "2026-12-19T06:57:24+08:00",
+    "affected": "0.12.5 以上、低於 1.11.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155725"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155725"
+      }
+    ],
+    "attack": "T1499.004",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "資源耗盡或拒絕服務",
+    "path": "元件處理不受信任輸入後可能耗盡資源、崩潰或無法提供服務。",
+    "detect": "關聯處理延遲、記憶體、CPU、程序崩潰與重啟。",
+    "mitigate": "更新後比對版本；限制輸入來源與處理大小，為工作程序設置逾時和資源上限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-94554",
+    "product": "phaag nfdump",
+    "profile": "unknown",
+    "score": 7.5,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:42+08:00（NVD）；CNA 2026-12-18T23:46:36+08:00",
+    "updated": "2026-12-19T05:27:13+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94554"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-94554"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-94555",
+    "product": "phaag nfdump",
+    "profile": "unknown",
+    "score": 7.5,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T01:18:25+08:00（NVD）；CNA 2026-12-19T01:10:52+08:00",
+    "updated": "2026-12-19T05:27:13+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94555"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-94555"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-96621",
+    "product": "Haraka",
+    "profile": "dos",
+    "score": 7.5,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:42+08:00（NVD）；CNA 2026-12-18T23:25:25+08:00",
+    "updated": "2026-12-19T05:27:13+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96621"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-96621"
+      }
+    ],
+    "attack": "T1499.004",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "資源耗盡或拒絕服務",
+    "path": "元件處理不受信任輸入後可能耗盡資源、崩潰或無法提供服務。",
+    "detect": "關聯處理延遲、記憶體、CPU、程序崩潰與重啟。",
+    "mitigate": "更新後比對版本；限制輸入來源與處理大小，為工作程序設置逾時和資源上限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155918",
+    "product": "sudo-project sudo",
+    "profile": "unknown",
+    "score": 7.3,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T05:18:28+08:00（NVD）；CNA 2026-12-19T05:02:22+08:00",
+    "updated": "2026-12-19T05:18:28+08:00",
+    "affected": "1.8.6 至 1.9.17p2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155918"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155918"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-149359",
+    "product": "UBIKA SAS WAAP Gateway",
+    "profile": "unknown",
+    "score": 7.2,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T03:17:54+08:00（NVD）；CNA 2026-12-19T03:00:04+08:00",
+    "updated": "2026-12-19T07:23:48+08:00",
+    "affected": "6.11.0 至 6.11.15；6.16.0 至 6.16.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149359"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-149359"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-153031",
+    "product": "Canonical LXD",
+    "profile": "scope",
+    "score": 7.2,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:11+08:00（NVD）；CNA 2026-12-18T23:17:33+08:00",
+    "updated": "2026-12-19T04:19:13+08:00",
+    "affected": "6.10.0 以上、低於 6.10.4",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153031"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-153031"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155261",
+    "product": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web)",
+    "profile": "auth",
+    "score": 7.2,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T01:18:19+08:00（NVD）；CNA 2026-12-19T01:05:37+08:00",
+    "updated": "2026-12-19T05:17:17+08:00",
+    "affected": "10.0.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155261"
+      }
+    ],
+    "attack": "T1190",
+    "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+    "kind": "身分驗證缺失或繞過",
+    "path": "受影響服務未完整查核身分或工作階段，可能讓未獲授權者使用受保護功能。",
+    "detect": "比對身分提供者與應用程式日誌，找缺少合法驗證事件的資源存取。",
+    "mitigate": "套用修補；未修補前限制來源。在疑似暴露時撤銷相關工作階段並調查受影響資源。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152331",
+    "product": "Pepro Dev. Group PeproDev Ultimate Invoice",
+    "profile": "xss",
+    "score": 7.1,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T02:19:07+08:00（NVD）；CNA 2026-12-19T02:09:21+08:00",
+    "updated": "2026-12-19T02:19:07+08:00",
+    "affected": "低於 3.2.53",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152331"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152331"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "跨站指令碼",
+    "path": "不受信任內容進入瀏覽器後可能在網站來源下執行；依案例可能需受害者互動。",
+    "detect": "監看內容異常、CSP 違規及使用者工作階段異常。",
+    "mitigate": "更新受影響套件；暫停相關輸入功能、加強內容清理與輸出編碼，CSP 作為輔助。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152337",
+    "product": "Booknetic",
+    "profile": "xss",
+    "score": 7.1,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T02:19:07+08:00（NVD）；CNA 2026-12-19T02:09:21+08:00",
+    "updated": "2026-12-19T02:19:08+08:00",
+    "affected": "低於 6.4.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152337"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152337"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "跨站指令碼",
+    "path": "不受信任內容進入瀏覽器後可能在網站來源下執行；依案例可能需受害者互動。",
+    "detect": "監看內容異常、CSP 違規及使用者工作階段異常。",
+    "mitigate": "更新受影響套件；暫停相關輸入功能、加強內容清理與輸出編碼，CSP 作為輔助。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152703",
+    "product": "JetBrains PyCharm",
+    "profile": "supply",
+    "score": 7.1,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T01:18:11+08:00（NVD）；CNA 2026-12-19T00:36:20+08:00",
+    "updated": "2026-12-19T02:19:09+08:00",
+    "affected": "低於 2025.2.6.5；2025.3 以上、低於 2025.3.6.4；2026.1 以上、低於 2026.1.5.3；2026.2 以上、低於 2026.2.7；2026.3 以上、低於 2026.3.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152703"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152703"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "元件信任或輸入驗證不足",
+    "path": "元件的來源、完整性或輸入信任檢查可能未生效；可造成的影響須依公告核對。",
+    "detect": "核對版本雜湊、簽章、套件來源和非預期資源異動。",
+    "mitigate": "升級至可信來源的修補版；限制不受信任構件與輸入並核對安裝完整性。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-154234",
+    "product": "FreeRTOS-Plus-TCP",
+    "profile": "memory",
+    "score": 7.1,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T05:18:12+08:00（NVD）；CNA 2026-12-19T04:53:55+08:00",
+    "updated": "2026-12-19T05:18:12+08:00",
+    "affected": "4.0.0 至 4.4.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154234"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-154234"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "記憶體破壞",
+    "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+    "detect": "關聯應用程式崩潰、重啟及異常流量。",
+    "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-154404",
+    "product": "EnterpriseDB WarehousePG",
+    "profile": "scope",
+    "score": 7.1,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:14+08:00（NVD）；CNA 2026-12-18T23:18:49+08:00",
+    "updated": "2026-12-19T07:23:48+08:00",
+    "affected": "7.2.1 以上、低於 7.7.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154404"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-154404"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-154405",
+    "product": "EnterpriseDB WarehousePG",
+    "profile": "unknown",
+    "score": 7.1,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:14+08:00（NVD）；CNA 2026-12-18T23:18:56+08:00",
+    "updated": "2026-12-19T07:23:48+08:00",
+    "affected": "7.2.1 以上、低於 7.7.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154405"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-154405"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-154625",
+    "product": "JetKVM",
+    "profile": "supply",
+    "score": 7.1,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:14+08:00（NVD）；CNA 2026-12-19T04:45:10+08:00",
+    "updated": "2026-12-19T05:18:14+08:00",
+    "affected": "0.5.0；0.5.1；0.5.2；0.5.3；0.5.4；0.5.5；0.5.6；0.5.7；0.5.8；0.5.9；0.5.10；0.5.11",
+    "fix": "CNA 將 0.5.12 標為不受影響；須依公告核對對應產品及分支。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154625"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-154625"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "元件信任或輸入驗證不足",
+    "path": "元件的來源、完整性或輸入信任檢查可能未生效；可造成的影響須依公告核對。",
+    "detect": "核對版本雜湊、簽章、套件來源和非預期資源異動。",
+    "mitigate": "升級至可信來源的修補版；限制不受信任構件與輸入並核對安裝完整性。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155722",
+    "product": "EnterpriseDB WarehousePG",
+    "profile": "scope",
+    "score": 7.1,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:23+08:00（NVD）；CNA 2026-12-18T23:19:03+08:00",
+    "updated": "2026-12-19T07:23:48+08:00",
+    "affected": "7.2.1 以上、低於 7.7.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155722"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155722"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155795",
+    "product": "moonshine-software MoonShine",
+    "profile": "scope",
+    "score": 7.1,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T04:19:16+08:00（NVD）；CNA 2026-12-19T03:17:12+08:00",
+    "updated": "2026-12-19T05:16:36+08:00",
+    "affected": "3.0.0 至 3.18.1；4.0.0 以上、低於 4.21.1；5.0.0 以上、低於 5.1.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155795"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155795"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155904",
+    "product": "venomous-maker Grav",
+    "profile": "unknown",
+    "score": 7.1,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:25+08:00（NVD）；CNA 2026-12-19T05:02:38+08:00",
+    "updated": "2026-12-19T05:18:26+08:00",
+    "affected": "低於 1.21.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155904"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155904"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "漏洞類型待核對",
+    "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+    "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+    "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155906",
+    "product": "davidjurgens potato",
+    "profile": "scope",
+    "score": 7.1,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:26+08:00（NVD）；CNA 2026-12-19T05:02:36+08:00",
+    "updated": "2026-12-19T06:09:37+08:00",
+    "affected": "低於 2.16.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155906"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155906"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155919",
+    "product": "lightpanda-io browser",
+    "profile": "memory",
+    "score": 7.1,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:28+08:00（NVD）；CNA 2026-12-19T05:02:21+08:00",
+    "updated": "2026-12-19T06:09:37+08:00",
+    "affected": "1.0.2 以上、低於 1.0.10",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155919"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155919"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "記憶體破壞",
+    "path": "可達的元件解析不受信任資料，可能導致程序中止；是否可執行程式需依公告確認。",
+    "detect": "關聯應用程式崩潰、重啟及異常流量。",
+    "mitigate": "按型號與版本套用原廠更新；暫時隔離管理面、限制輸入來源。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-32858",
+    "product": "jhd3197 ServerKit",
+    "profile": "scope",
+    "score": 7.1,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T04:19:17+08:00（NVD）；CNA 2026-12-19T03:25:30+08:00",
+    "updated": "2026-12-19T05:16:36+08:00",
+    "affected": "低於 1.7.114",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-32858"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-32858"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-63629",
+    "product": "e621ng glutamate",
+    "profile": "xss",
+    "score": 7.1,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T00:18:25+08:00（NVD）；CNA 2026-12-18T23:41:49+08:00",
+    "updated": "2026-12-19T05:39:00+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63629"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-63629"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "跨站指令碼",
+    "path": "不受信任內容進入瀏覽器後可能在網站來源下執行；依案例可能需受害者互動。",
+    "detect": "監看內容異常、CSP 違規及使用者工作階段異常。",
+    "mitigate": "更新受影響套件；暫停相關輸入功能、加強內容清理與輸出編碼，CSP 作為輔助。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-81183",
+    "product": "openstack-k8s-operators osp-director-dev-tools",
+    "profile": "scope",
+    "score": 7.1,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T03:18:04+08:00（NVD）；CNA 2026-12-19T02:24:09+08:00",
+    "updated": "2026-12-19T05:27:13+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81183"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-81183"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-81184",
+    "product": "openstack-k8s-operators osp-director-dev-tools",
+    "profile": "scope",
+    "score": 7.1,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T03:18:04+08:00（NVD）；CNA 2026-12-19T02:27:03+08:00",
+    "updated": "2026-12-19T05:27:13+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81184"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-81184"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-93407",
+    "product": "Shelf-nu shelf.nu",
+    "profile": "scope",
+    "score": 7.1,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T03:18:05+08:00（NVD）；CNA 2026-12-19T02:35:53+08:00",
+    "updated": "2026-12-19T05:29:04+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93407"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-93407"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-146652",
+    "product": "產品待原廠公告確認",
+    "profile": "scope",
+    "score": 7.0,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T03:17:52+08:00（NVD）；CNA 2026-12-19T02:20:07+08:00",
+    "updated": "2026-12-19T05:18:09+08:00",
+    "affected": "版本須依原廠公告核對",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146652"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-146652"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資源層授權不足",
+    "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+    "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+    "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-152693",
+    "product": "JetBrains IntelliJ Platform",
+    "profile": "file",
+    "score": 7.0,
+    "score_ver": "3.1",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": false,
+    "published": "2026-12-19T01:18:11+08:00（NVD）；CNA 2026-12-19T00:36:18+08:00",
+    "updated": "2026-12-19T02:19:09+08:00",
+    "affected": "2026.3.1 以上、低於 2026.3.2",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152693"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-152693"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "檔案路徑驗證不足",
+    "path": "服務可能讓不受信任的檔案操作觸及預期目錄以外的位置；實際可讀寫範圍由部署權限決定。",
+    "detect": "檢查服務帳號對預期目錄以外的存取、異常檔案變更或設定差異。",
+    "mitigate": "套用修補；限制服務帳號檔案權限、隔離資料目錄，必要時停用受影響功能。",
+    "level": "高風險"
+  },
+  {
+    "id": "CVE-2026-155688",
+    "product": "aws-lambda-deploy",
+    "profile": "exposure",
+    "score": 7.0,
+    "score_ver": "4.0",
+    "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+    "kev": false,
+    "network": true,
+    "published": "2026-12-19T05:18:20+08:00（NVD）；CNA 2026-12-19T04:05:06+08:00",
+    "updated": "2026-12-19T05:18:20+08:00",
+    "affected": "低於 1.2.0",
+    "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+    "sources": [
+      {
+        "source_id": "nist-nvd",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155688"
+      },
+      {
+        "source_id": "cve-program",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-155688"
+      }
+    ],
+    "attack": "",
+    "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+    "kind": "資訊保護不足",
+    "path": "可能讓本應受限的資訊在部署或應用程式處理時外露；範圍須依公告確認。",
+    "detect": "核對敏感資源的下載、稽核與出站紀錄；勿將敏感內容寫入日誌。",
+    "mitigate": "關閉非必要公開入口，檢視資料分類與最小權限，按原廠建議修補。",
+    "level": "高風險"
+  }
+]

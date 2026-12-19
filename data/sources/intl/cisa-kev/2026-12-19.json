@@ -1,0 +1,182 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "cisa-kev",
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "scope": "已知遭利用",
+    "path": "sources/intl/cisa-kev",
+    "mode": "官方 JSON"
+  },
+  "coverage": {
+    "id": "cisa-kev",
+    "status": "已讀官方 KEV 快照，與本期候選 CVE 比對",
+    "http": "200",
+    "url_checked": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "checked_utc": "2026-12-19T23:38:01.294169+00:00"
+  },
+  "items": [
+    {
+      "id": "CVE-2026-146857",
+      "product": "Mitel MiCollab",
+      "profile": "sql",
+      "score": 7.2,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": true,
+      "published": "2026-12-19T00:18:00+08:00（NVD）；CNA 2026-12-18T23:26:32+08:00",
+      "updated": "2026-12-19T14:31:01+08:00",
+      "affected": "低於 10.3 HF1 (10.3.0.105)",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "cisa-kev",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+      "kind": "資料庫查詢注入",
+      "path": "應用程式不當處理不受信任的資料，可能影響後端資料庫；影響與資料庫權限相關。",
+      "detect": "關聯異常資料庫錯誤、服務查詢型態及非預期資料讀寫。",
+      "mitigate": "更新或停用受影響功能；採參數化查詢、最小資料庫權限，檢查歷史存取。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-146859",
+      "product": "Mitel MiCollab",
+      "profile": "rce",
+      "score": 7.2,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": true,
+      "published": "2026-12-19T00:18:00+08:00（NVD）；CNA 2026-12-18T23:29:06+08:00",
+      "updated": "2026-12-19T06:32:08+08:00",
+      "affected": "低於 10.3 HF1 (10.3.0.105)",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "cisa-kev",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+      "kind": "程式碼或系統命令注入",
+      "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+      "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+      "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-146879",
+      "product": "Mitel MiCollab",
+      "profile": "auth",
+      "score": 6.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": true,
+      "published": "2026-12-19T00:18:00+08:00（NVD）；CNA 2026-12-18T23:34:25+08:00",
+      "updated": "2026-12-19T06:32:08+08:00",
+      "affected": "低於 10.3 HF1 (10.3.0.105)",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "cisa-kev",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+      "kind": "身分驗證缺失或繞過",
+      "path": "受影響服務未完整查核身分或工作階段，可能讓未獲授權者使用受保護功能。",
+      "detect": "比對身分提供者與應用程式日誌，找缺少合法驗證事件的資源存取。",
+      "mitigate": "套用修補；未修補前限制來源。在疑似暴露時撤銷相關工作階段並調查受影響資源。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-146888",
+      "product": "Mitel MiCollab",
+      "profile": "rce",
+      "score": 9.0,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": true,
+      "published": "2026-12-19T00:18:01+08:00（NVD）；CNA 2026-12-18T23:19:58+08:00",
+      "updated": "2026-12-19T06:32:08+08:00",
+      "affected": "低於 10.3 HF1 (10.3.0.105)",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "cisa-kev",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+      "kind": "程式碼或系統命令注入",
+      "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+      "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+      "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+      "level": "嚴重"
+    },
+    {
+      "id": "CVE-2026-155111",
+      "product": "Mitel MiCollab",
+      "profile": "local",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": true,
+      "published": "2026-12-19T00:18:15+08:00（NVD）；CNA 2026-12-18T23:23:48+08:00",
+      "updated": "2026-12-19T14:40:57+08:00",
+      "affected": "低於 10.3 HF1 (10.3.0.105)",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "cisa-kev",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "本機檔案或權限邊界不足",
+      "path": "在本機或客戶端檔案作業中，預期權限或檔案邊界可能未生效。",
+      "detect": "稽核敏感位置的檔案擁有者、權限變更與異常檔案寫入。",
+      "mitigate": "更新；避免提升權限執行檔案操作並檢查現有檔案權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-155112",
+      "product": "Mitel MiCollab",
+      "profile": "rce",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": true,
+      "published": "2026-12-19T00:18:15+08:00（NVD）；CNA 2026-12-18T23:21:51+08:00",
+      "updated": "2026-12-19T06:32:08+08:00",
+      "affected": "低於 10.3 HF1 (10.3.0.105)",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "cisa-kev",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+      "kind": "程式碼或系統命令注入",
+      "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+      "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+      "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+      "level": "高風險"
+    }
+  ]
+}
