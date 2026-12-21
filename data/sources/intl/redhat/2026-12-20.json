@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "redhat",
+    "name": "Red Hat Security",
+    "url": "https://access.redhat.com/security/security-updates/",
+    "scope": "Linux",
+    "path": "sources/intl/redhat",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "redhat",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://access.redhat.com/security/security-updates/",
+    "checked_utc": "2026-12-21T00:00:11.093433+00:00"
+  },
+  "items": []
+}

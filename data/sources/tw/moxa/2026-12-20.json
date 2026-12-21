@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "tw",
+    "id": "moxa",
+    "name": "四零四科技 Moxa",
+    "url": "https://www.moxa.com/en/support/product-support/security-advisory/security-advisories-all",
+    "scope": "工控與網通",
+    "path": "sources/tw/moxa",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "moxa",
+    "status": "入口無法確認／須人工複核",
+    "http": "403",
+    "url_checked": "https://www.moxa.com/en/support/product-support/security-advisory/security-advisories-all",
+    "checked_utc": "2026-12-21T00:00:13.076682+00:00"
+  },
+  "items": []
+}

@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "observation",
+    "id": "google-gtig",
+    "name": "Google Threat Intelligence / Mandiant",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence",
+    "scope": "公開勒索與地下生態調查",
+    "path": "sources/observation/google-gtig",
+    "mode": "公開研究報告"
+  },
+  "coverage": {
+    "id": "google-gtig",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://cloud.google.com/blog/topics/threat-intelligence",
+    "checked_utc": "2026-12-21T00:00:13.271538+00:00"
+  },
+  "items": []
+}

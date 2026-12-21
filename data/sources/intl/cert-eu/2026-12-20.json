@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "cert-eu",
+    "name": "CERT-EU",
+    "url": "https://cert.europa.eu/publications/security-advisories/",
+    "scope": "歐盟政府",
+    "path": "sources/intl/cert-eu",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "cert-eu",
+    "status": "入口無法確認／須人工複核",
+    "http": "000",
+    "url_checked": "https://cert.europa.eu/publications/security-advisories/",
+    "checked_utc": "2026-12-21T00:00:36.658615+00:00"
+  },
+  "items": []
+}

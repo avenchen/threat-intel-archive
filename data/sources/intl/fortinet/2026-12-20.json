@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "fortinet",
+    "name": "Fortinet PSIRT",
+    "url": "https://www.fortiguard.com/psirt",
+    "scope": "邊界設備",
+    "path": "sources/intl/fortinet",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "fortinet",
+    "status": "入口無法確認／須人工複核",
+    "http": "500",
+    "url_checked": "https://www.fortiguard.com/psirt",
+    "checked_utc": "2026-12-21T00:00:12.272963+00:00"
+  },
+  "items": []
+}

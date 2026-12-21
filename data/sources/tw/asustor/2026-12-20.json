@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "tw",
+    "id": "asustor",
+    "name": "華芸科技",
+    "url": "https://www.asustor.com/security/security_advisory",
+    "scope": "NAS",
+    "path": "sources/tw/asustor",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "asustor",
+    "status": "入口無法確認／須人工複核",
+    "http": "403",
+    "url_checked": "https://www.asustor.com/security/security_advisory",
+    "checked_utc": "2026-12-21T00:00:12.863397+00:00"
+  },
+  "items": []
+}

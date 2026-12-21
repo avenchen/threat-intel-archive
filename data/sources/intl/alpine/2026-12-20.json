@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "alpine",
+    "name": "Alpine SecDB",
+    "url": "https://secdb.alpinelinux.org/",
+    "scope": "Linux",
+    "path": "sources/intl/alpine",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "alpine",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://secdb.alpinelinux.org/",
+    "checked_utc": "2026-12-21T00:00:11.482450+00:00"
+  },
+  "items": []
+}
