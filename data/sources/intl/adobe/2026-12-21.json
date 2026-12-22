@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "adobe",
+    "name": "Adobe Security Bulletins",
+    "url": "https://helpx.adobe.com/security.html",
+    "scope": "端點應用",
+    "path": "sources/intl/adobe",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "adobe",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://helpx.adobe.com/security.html",
+    "checked_utc": "2026-12-22T02:28:39.070859+00:00"
+  },
+  "items": []
+}

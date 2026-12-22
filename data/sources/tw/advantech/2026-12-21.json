@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "tw",
+    "id": "advantech",
+    "name": "研華",
+    "url": "https://www.advantech.com/zh-tw/security-advisory",
+    "scope": "工控",
+    "path": "sources/tw/advantech",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "advantech",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.advantech.com/zh-tw/security-advisory",
+    "checked_utc": "2026-12-22T02:28:39.799512+00:00"
+  },
+  "items": []
+}

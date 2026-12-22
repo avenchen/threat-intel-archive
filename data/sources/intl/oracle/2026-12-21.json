@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "oracle",
+    "name": "Oracle Security Alerts",
+    "url": "https://www.oracle.com/security-alerts/",
+    "scope": "資料庫與中介軟體",
+    "path": "sources/intl/oracle",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "oracle",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.oracle.com/security-alerts/",
+    "checked_utc": "2026-12-22T02:28:39.110674+00:00"
+  },
+  "items": []
+}
