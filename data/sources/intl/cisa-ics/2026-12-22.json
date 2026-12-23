@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "cisa-ics",
+    "name": "CISA ICS",
+    "url": "https://www.cisa.gov/news-events/ics-advisories",
+    "scope": "工控",
+    "path": "sources/intl/cisa-ics",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "cisa-ics",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.cisa.gov/news-events/ics-advisories",
+    "checked_utc": "2026-12-23T00:52:51.765546+00:00"
+  },
+  "items": []
+}

@@ -1,0 +1,47 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "cisa-kev",
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "scope": "已知遭利用",
+    "path": "sources/intl/cisa-kev",
+    "mode": "官方 JSON"
+  },
+  "coverage": {
+    "id": "cisa-kev",
+    "status": "已讀官方 KEV 快照，與本期候選 CVE 比對",
+    "http": "200",
+    "url_checked": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "checked_utc": "2026-12-23T00:52:51.734416+00:00"
+  },
+  "items": [
+    {
+      "id": "CVE-2026-145459",
+      "product": "Apple iOS and iPadOS",
+      "profile": "sql",
+      "score": 7.0,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": false,
+      "published": "2026-12-22T05:18:02+08:00（NVD）；CNA 2026-12-22T04:46:03+08:00",
+      "updated": "2026-12-23T04:14:06+08:00",
+      "affected": "低於 27.3.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "cisa-kev",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資料庫查詢注入",
+      "path": "應用程式不當處理不受信任的資料，可能影響後端資料庫；影響與資料庫權限相關。",
+      "detect": "關聯異常資料庫錯誤、服務查詢型態及非預期資料讀寫。",
+      "mitigate": "更新或停用受影響功能；採參數化查詢、最小資料庫權限，檢查歷史存取。",
+      "level": "高風險"
+    }
+  ]
+}

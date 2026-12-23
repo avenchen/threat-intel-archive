@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "kubernetes",
+    "name": "Kubernetes CVE Feed",
+    "url": "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+    "scope": "容器編排",
+    "path": "sources/intl/kubernetes",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "kubernetes",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+    "checked_utc": "2026-12-23T00:52:53.191376+00:00"
+  },
+  "items": []
+}

@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "tw",
+    "id": "nics",
+    "name": "國家資通安全研究院",
+    "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/",
+    "scope": "漏洞預警",
+    "path": "sources/tw/nics",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "nics",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/",
+    "checked_utc": "2026-12-23T00:52:53.133653+00:00"
+  },
+  "items": []
+}

@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "f5",
+    "name": "F5 Security Advisories",
+    "url": "https://my.f5.com/manage/s/article/K67091411",
+    "scope": "應用交付與邊界",
+    "path": "sources/intl/f5",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "f5",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://my.f5.com/manage/s/article/K67091411",
+    "checked_utc": "2026-12-23T00:52:53.195547+00:00"
+  },
+  "items": []
+}

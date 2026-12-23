@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "mozilla",
+    "name": "Mozilla Security Advisories",
+    "url": "https://www.mozilla.org/en-US/security/advisories/",
+    "scope": "瀏覽器",
+    "path": "sources/intl/mozilla",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "mozilla",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.mozilla.org/en-US/security/advisories/",
+    "checked_utc": "2026-12-23T00:52:52.391788+00:00"
+  },
+  "items": []
+}

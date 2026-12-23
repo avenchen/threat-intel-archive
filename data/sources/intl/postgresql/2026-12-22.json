@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "postgresql",
+    "name": "PostgreSQL Security",
+    "url": "https://www.postgresql.org/support/security/",
+    "scope": "資料庫",
+    "path": "sources/intl/postgresql",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "postgresql",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.postgresql.org/support/security/",
+    "checked_utc": "2026-12-23T00:52:52.787892+00:00"
+  },
+  "items": []
+}

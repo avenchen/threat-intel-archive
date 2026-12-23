@@ -1,0 +1,130 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "apple",
+    "name": "Apple Security Releases",
+    "url": "https://support.apple.com/en-us/100100",
+    "scope": "Apple 平台",
+    "path": "sources/intl/apple",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "apple",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://support.apple.com/en-us/100100",
+    "checked_utc": "2026-12-23T00:52:52.240189+00:00"
+  },
+  "items": [
+    {
+      "id": "CVE-2026-114015",
+      "product": "Apple HomePod／Apple HomeView Software／Apple Safari／Apple iOS and iPadOS／Apple iPadOS／Apple macOS",
+      "profile": "tls",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-22T05:18:01+08:00（NVD）；CNA 2026-12-22T04:46:03+08:00",
+      "updated": "2026-12-22T18:18:00+08:00",
+      "affected": "低於 27.3.1；低於 18.7.13；低於 17.7.12；低於 26.7.5；低於 14.8.10；低於 15.8.5；低於 26.6.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150281"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150282"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150283"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150284"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150285"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150286"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150287"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150288"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150289"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150290"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150291"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150292"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150293"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150294"
+        },
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150298"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "傳輸或 TLS 驗證不足",
+      "path": "具備網路中介位置的對手可能接觸傳輸資料；未證實已攔截。",
+      "detect": "檢查 TLS 驗證失敗、非預期憑證及明文傳輸，核對相關憑證使用。",
+      "mitigate": "更新元件並驗證強制 TLS、可信 CA 與主機名驗證；輪替疑似洩露的憑證或金鑰。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-145459",
+      "product": "Apple iOS and iPadOS",
+      "profile": "sql",
+      "score": 7.0,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": false,
+      "published": "2026-12-22T05:18:02+08:00（NVD）；CNA 2026-12-22T04:46:03+08:00",
+      "updated": "2026-12-23T04:14:06+08:00",
+      "affected": "低於 27.3.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "apple",
+          "url": "https://support.apple.com/en-us/150281"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資料庫查詢注入",
+      "path": "應用程式不當處理不受信任的資料，可能影響後端資料庫；影響與資料庫權限相關。",
+      "detect": "關聯異常資料庫錯誤、服務查詢型態及非預期資料讀寫。",
+      "mitigate": "更新或停用受影響功能；採參數化查詢、最小資料庫權限，檢查歷史存取。",
+      "level": "高風險"
+    }
+  ]
+}

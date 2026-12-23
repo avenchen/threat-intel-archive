@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "paloalto",
+    "name": "Palo Alto Networks PSIRT",
+    "url": "https://security.paloaltonetworks.com/",
+    "scope": "邊界設備",
+    "path": "sources/intl/paloalto",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "paloalto",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://security.paloaltonetworks.com/",
+    "checked_utc": "2026-12-23T00:52:52.927619+00:00"
+  },
+  "items": []
+}
