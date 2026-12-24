@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "cert-cc",
+    "name": "CERT/CC VINCE",
+    "url": "https://kb.cert.org/vuls/",
+    "scope": "協調揭露",
+    "path": "sources/intl/cert-cc",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "cert-cc",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://kb.cert.org/vuls/",
+    "checked_utc": "2026-12-24T00:59:43.676041+00:00"
+  },
+  "items": []
+}

@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "microsoft",
+    "name": "Microsoft MSRC",
+    "url": "https://msrc.microsoft.com/update-guide/",
+    "scope": "Microsoft 產品",
+    "path": "sources/intl/microsoft",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "microsoft",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://msrc.microsoft.com/update-guide/",
+    "checked_utc": "2026-12-24T00:59:44.055675+00:00"
+  },
+  "items": []
+}

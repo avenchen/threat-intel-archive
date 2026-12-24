@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "chrome",
+    "name": "Chrome Releases",
+    "url": "https://chromereleases.googleblog.com/search/label/Stable%20updates",
+    "scope": "瀏覽器",
+    "path": "sources/intl/chrome",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "chrome",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://chromereleases.googleblog.com/search/label/Stable%20updates",
+    "checked_utc": "2026-12-24T00:59:44.261092+00:00"
+  },
+  "items": []
+}

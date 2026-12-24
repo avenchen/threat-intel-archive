@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "suse",
+    "name": "SUSE Security",
+    "url": "https://www.suse.com/security/",
+    "scope": "Linux",
+    "path": "sources/intl/suse",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "suse",
+    "status": "入口無法確認／須人工複核",
+    "http": "301",
+    "url_checked": "https://www.suse.com/security/",
+    "checked_utc": "2026-12-24T00:59:43.908391+00:00"
+  },
+  "items": []
+}

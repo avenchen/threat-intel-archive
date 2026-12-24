@@ -1,0 +1,47 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "cisa-kev",
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "scope": "已知遭利用",
+    "path": "sources/intl/cisa-kev",
+    "mode": "官方 JSON"
+  },
+  "coverage": {
+    "id": "cisa-kev",
+    "status": "已讀官方 KEV 快照，與本期候選 CVE 比對",
+    "http": "200",
+    "url_checked": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "checked_utc": "2026-12-24T00:59:43.440282+00:00"
+  },
+  "items": [
+    {
+      "id": "CVE-2026-144980",
+      "product": "Six Apart Ltd. Movable Type／Six Apart Ltd. Movable Type Advanced／Six Apart Ltd. Movable Type Premium／Six Apart Ltd. Movable Type Premium Advanced Edition",
+      "profile": "unknown",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": true,
+      "published": "2026-12-23T14:18:08+08:00（NVD）；CNA 2026-12-23T13:51:56+08:00",
+      "updated": "2026-12-24T04:39:15+08:00",
+      "affected": "2.21",
+      "fix": "CNA 將 9.3.3、9.0.13、8.8.9 標為不受影響；須依公告核對對應產品及分支。",
+      "sources": [
+        {
+          "source_id": "cisa-kev",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "漏洞類型待核對",
+      "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+      "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+      "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    }
+  ]
+}

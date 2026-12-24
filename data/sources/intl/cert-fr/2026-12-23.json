@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "cert-fr",
+    "name": "CERT-FR",
+    "url": "https://cert.cyber.gouv.fr/avis/",
+    "scope": "法國政府",
+    "path": "sources/intl/cert-fr",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "cert-fr",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://cert.cyber.gouv.fr/avis/",
+    "checked_utc": "2026-12-24T00:59:43.400886+00:00"
+  },
+  "items": []
+}

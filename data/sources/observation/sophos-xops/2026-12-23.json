@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "observation",
+    "id": "sophos-xops",
+    "name": "Sophos X-Ops",
+    "url": "https://www.sophos.com/en-us/blog/category/threat-research",
+    "scope": "公開勒索與事件研究",
+    "path": "sources/observation/sophos-xops",
+    "mode": "公開研究報告"
+  },
+  "coverage": {
+    "id": "sophos-xops",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.sophos.com/en-us/blog/category/threat-research",
+    "checked_utc": "2026-12-24T00:59:45.670936+00:00"
+  },
+  "items": []
+}

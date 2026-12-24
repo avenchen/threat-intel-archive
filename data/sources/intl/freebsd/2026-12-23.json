@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "freebsd",
+    "name": "FreeBSD Security",
+    "url": "https://www.freebsd.org/security/advisories/",
+    "scope": "BSD",
+    "path": "sources/intl/freebsd",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "freebsd",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.freebsd.org/security/advisories/",
+    "checked_utc": "2026-12-24T00:59:44.055252+00:00"
+  },
+  "items": []
+}
