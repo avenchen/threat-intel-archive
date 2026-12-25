@@ -1,0 +1,236 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "redhat",
+    "name": "Red Hat Security",
+    "url": "https://access.redhat.com/security/security-updates/",
+    "scope": "Linux",
+    "path": "sources/intl/redhat",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "redhat",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://access.redhat.com/security/security-updates/",
+    "checked_utc": "2026-12-25T00:57:06.130332+00:00"
+  },
+  "items": [
+    {
+      "id": "CVE-2026-151656",
+      "product": "Red Hat Enterprise Linux 10／Red Hat Enterprise Linux 6／Red Hat Enterprise Linux 7／Red Hat Enterprise Linux 8／Red Hat Enterprise Linux 9",
+      "profile": "file",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-24T00:19:46+08:00（NVD）；CNA 2026-12-23T23:52:26+08:00",
+      "updated": "2026-12-24T01:18:05+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-151656"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "檔案路徑驗證不足",
+      "path": "服務可能讓不受信任的檔案操作觸及預期目錄以外的位置；實際可讀寫範圍由部署權限決定。",
+      "detect": "檢查服務帳號對預期目錄以外的存取、異常檔案變更或設定差異。",
+      "mitigate": "套用修補；限制服務帳號檔案權限、隔離資料目錄，必要時停用受影響功能。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-158908",
+      "product": "Red Hat Enterprise Linux 10／Red Hat Enterprise Linux 6／Red Hat Enterprise Linux 7／Red Hat Enterprise Linux 8／Red Hat Enterprise Linux 9",
+      "profile": "rce",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-24T00:19:49+08:00（NVD）；CNA 2026-12-23T23:35:00+08:00",
+      "updated": "2026-12-24T13:19:01+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-158908"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "程式碼或系統命令注入",
+      "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+      "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+      "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-158191",
+      "product": "Red Hat Confidential Compute Attestation",
+      "profile": "scope",
+      "score": 9.9,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-24T01:18:14+08:00（NVD）；CNA 2026-12-24T01:09:25+08:00",
+      "updated": "2026-12-24T03:18:18+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-158191"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "嚴重"
+    },
+    {
+      "id": "CVE-2026-158195",
+      "product": "Red Hat OpenShift API for Data Protection",
+      "profile": "scope",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-24T01:18:14+08:00（NVD）；CNA 2026-12-24T01:04:46+08:00",
+      "updated": "2026-12-24T02:19:23+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-158195"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-158196",
+      "product": "Red Hat OpenShift Container Platform 4／Red Hat OpenShift Container Platform 5",
+      "profile": "scope",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-24T01:18:15+08:00（NVD）；CNA 2026-12-24T01:09:21+08:00",
+      "updated": "2026-12-25T03:18:17+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-158196"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-158641",
+      "product": "Pen Drive Powered by Red Hat Lightspeed／Red Hat Enterprise Linux 10／Red Hat Enterprise Linux 6／Red Hat Enterprise Linux 7／Red Hat Enterprise Linux 8／Red Hat Enterprise Linux 9",
+      "profile": "unknown",
+      "score": 7.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2026-12-24T02:19:25+08:00（NVD）；CNA 2026-12-24T01:12:40+08:00",
+      "updated": "2026-12-24T02:19:25+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-158641"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "漏洞類型待核對",
+      "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+      "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+      "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-155945",
+      "product": "Red Hat Cryostat 4",
+      "profile": "scope",
+      "score": 7.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-24T03:18:10+08:00（NVD）；CNA 2026-12-24T02:44:55+08:00",
+      "updated": "2026-12-25T03:18:17+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-155945"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "資源層授權不足",
+      "path": "已登入的低權限帳號可能影響不屬於其授權範圍的資源。",
+      "detect": "核對權限變更、跨租戶或跨工作區的資源存取、管理及稽核記錄。",
+      "mitigate": "更新並驗證伺服器端物件層授權；限制受影響功能，撤銷不必要的寫入權限。",
+      "level": "高風險"
+    },
+    {
+      "id": "CVE-2026-157950",
+      "product": "Red Hat build of Apicurio Registry 3",
+      "profile": "unknown",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2026-12-24T23:18:06+08:00（NVD）；CNA 2026-12-24T23:05:14+08:00",
+      "updated": "2026-12-24T23:18:06+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "redhat",
+          "url": "https://access.redhat.com/security/cve/CVE-2026-157950"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。",
+      "kind": "漏洞類型待核對",
+      "path": "結構化資料不足，須先核對受影響元件、版本及部署條件。",
+      "detect": "建立資產清單並保留異常服務與安全事件記錄。",
+      "mitigate": "依原廠公告確認受影響範圍與更新；補丁未明前，維持最小必要曝險。",
+      "level": "高風險"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "drupal",
+    "name": "Drupal Security Advisories",
+    "url": "https://www.drupal.org/security",
+    "scope": "CMS",
+    "path": "sources/intl/drupal",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "drupal",
+    "status": "入口無法確認／須人工複核",
+    "http": "302",
+    "url_checked": "https://www.drupal.org/security",
+    "checked_utc": "2026-12-25T00:57:07.079627+00:00"
+  },
+  "items": []
+}
