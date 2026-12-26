@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "sap",
+    "name": "SAP Security Notes",
+    "url": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
+    "scope": "企業應用",
+    "path": "sources/intl/sap",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "sap",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
+    "checked_utc": "2026-12-26T00:44:27.157016+00:00"
+  },
+  "items": []
+}

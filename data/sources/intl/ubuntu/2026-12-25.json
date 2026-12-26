@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "ubuntu",
+    "name": "Ubuntu Security Notices",
+    "url": "https://ubuntu.com/security/notices",
+    "scope": "Linux",
+    "path": "sources/intl/ubuntu",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "ubuntu",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://ubuntu.com/security/notices",
+    "checked_utc": "2026-12-26T00:44:27.125564+00:00"
+  },
+  "items": []
+}

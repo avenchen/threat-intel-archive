@@ -1,0 +1,19 @@
+{
+  "source": {
+    "group": "tw",
+    "id": "twcert-tvn",
+    "name": "TWCERT/CC TVN",
+    "url": "https://www.twcert.org.tw/tw/lp-132-1-1-60.html",
+    "scope": "台灣漏洞揭露",
+    "path": "sources/tw/twcert-tvn",
+    "mode": "公告索引／來源適配"
+  },
+  "coverage": {
+    "id": "twcert-tvn",
+    "status": "入口可達，未逐篇驗證",
+    "http": "200",
+    "url_checked": "https://www.twcert.org.tw/tw/lp-132-1-1-60.html",
+    "checked_utc": "2026-12-26T00:44:29.130884+00:00"
+  },
+  "items": []
+}
