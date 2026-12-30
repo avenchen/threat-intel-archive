@@ -1,0 +1,47 @@
+{
+  "source": {
+    "group": "intl",
+    "id": "cisa-kev",
+    "name": "CISA KEV",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "scope": "已知遭利用",
+    "path": "sources/intl/cisa-kev",
+    "mode": "官方 JSON"
+  },
+  "coverage": {
+    "id": "cisa-kev",
+    "status": "已讀官方 KEV 快照，與本期候選 CVE 比對",
+    "http": "200",
+    "url_checked": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "checked_utc": "2026-12-30T01:43:31.329455+00:00"
+  },
+  "items": [
+    {
+      "id": "CVE-2026-161211",
+      "product": "validator／nu.validator validator／validator vnu-jar",
+      "profile": "rce",
+      "score": 9.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": true,
+      "published": "2026-12-29T06:19:27+08:00（NVD）；CNA 2026-12-29T05:11:30+08:00",
+      "updated": "2026-12-30T04:06:23+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "cisa-kev",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。",
+      "kind": "程式碼或系統命令注入",
+      "path": "可達的受影響服務處理不受信任輸入後，可能在服務帳號權限內執行程式。",
+      "detect": "關聯服務錯誤、異常子程序與非預期對外連線；保留程序及流量時序。",
+      "mitigate": "套用原廠修補；未確認前移除外網暴露、限管理來源、以最小權限執行並限制對外連線。",
+      "level": "嚴重"
+    }
+  ]
+}
