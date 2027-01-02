@@ -1,0 +1,3830 @@
+{
+  "day": "2027-01-01",
+  "scope": "日結｜台北時間 00:00–23:59。NVD 索引 361 筆紀錄，依 CVSS 3.x／4.0 的最高收錄分數 ≥7 或 KEV 命中納入；已核對 132/132 筆 CVE Program 的結構化原始紀錄。其餘收錄入口未逐篇全量確認。修補狀態以分支及官方公告為準。",
+  "editorial": "先盤點已確認曝險的外網服務及受影響管理平面；已列 KEV 者優先核對。對高分但修補版未確定的項目，先限制管理來源，保留調查所需日誌。確認裝置型號及套件分支後，以原廠公告為準。",
+  "coverage": [
+    {
+      "id": "cisa-kev",
+      "status": "已讀官方 KEV 快照，與本期候選 CVE 比對",
+      "http": "200",
+      "url_checked": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "checked_utc": "2027-01-02T01:45:32.907838+00:00"
+    },
+    {
+      "id": "cisa-ics",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.cisa.gov/news-events/ics-advisories",
+      "checked_utc": "2027-01-02T01:45:33.074539+00:00"
+    },
+    {
+      "id": "nist-nvd",
+      "status": "已查 NVD API 台北公告時間窗；依 NVD published，與原廠首次公布時間可能不同",
+      "http": "200",
+      "url_checked": "https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=1",
+      "checked_utc": "2027-01-02T01:45:33.172311+00:00"
+    },
+    {
+      "id": "cve-program",
+      "status": "已以 CVE Program 核對 132 筆高／嚴重候選；非當日全站逐篇檢查",
+      "http": "200",
+      "url_checked": "https://www.cve.org/",
+      "checked_utc": "2027-01-02T01:45:32.915937+00:00"
+    },
+    {
+      "id": "cert-cc",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://kb.cert.org/vuls/",
+      "checked_utc": "2027-01-02T01:45:32.889565+00:00"
+    },
+    {
+      "id": "cert-fr",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://cert.cyber.gouv.fr/avis/",
+      "checked_utc": "2027-01-02T01:45:32.913698+00:00"
+    },
+    {
+      "id": "cert-eu",
+      "status": "入口無法確認／須人工複核",
+      "http": "301",
+      "url_checked": "https://cert.europa.eu/publications/security-advisories/",
+      "checked_utc": "2027-01-02T01:45:33.729216+00:00"
+    },
+    {
+      "id": "jvn",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://jvn.jp/en/",
+      "checked_utc": "2027-01-02T01:45:32.964581+00:00"
+    },
+    {
+      "id": "govcert-hk",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.govcert.gov.hk/en/alerts.php",
+      "checked_utc": "2027-01-02T01:45:34.281907+00:00"
+    },
+    {
+      "id": "singcert",
+      "status": "入口無法確認／須人工複核",
+      "http": "301",
+      "url_checked": "https://www.csa.gov.sg/alerts-and-advisories",
+      "checked_utc": "2027-01-02T01:45:32.973996+00:00"
+    },
+    {
+      "id": "incibe",
+      "status": "入口無法確認／須人工複核",
+      "http": "404",
+      "url_checked": "https://www.incibe.es/en/incibe-cert/notices/alerts",
+      "checked_utc": "2027-01-02T01:45:42.541022+00:00"
+    },
+    {
+      "id": "cert-in",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.cert-in.org.in/s2cMainServlet?pageid=VLNLIST02",
+      "checked_utc": "2027-01-02T01:45:43.037290+00:00"
+    },
+    {
+      "id": "github-advisory",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://github.com/advisories",
+      "checked_utc": "2027-01-02T01:45:33.382174+00:00"
+    },
+    {
+      "id": "osv",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://osv.dev/list",
+      "checked_utc": "2027-01-02T01:45:33.063950+00:00"
+    },
+    {
+      "id": "ubuntu",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://ubuntu.com/security/notices",
+      "checked_utc": "2027-01-02T01:45:33.902802+00:00"
+    },
+    {
+      "id": "debian",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://security-tracker.debian.org/tracker/",
+      "checked_utc": "2027-01-02T01:45:33.227201+00:00"
+    },
+    {
+      "id": "redhat",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://access.redhat.com/security/security-updates/",
+      "checked_utc": "2027-01-02T01:45:33.101116+00:00"
+    },
+    {
+      "id": "suse",
+      "status": "入口無法確認／須人工複核",
+      "http": "301",
+      "url_checked": "https://www.suse.com/security/",
+      "checked_utc": "2027-01-02T01:45:33.375352+00:00"
+    },
+    {
+      "id": "alpine",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://secdb.alpinelinux.org/",
+      "checked_utc": "2027-01-02T01:45:33.579253+00:00"
+    },
+    {
+      "id": "arch",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://security.archlinux.org/",
+      "checked_utc": "2027-01-02T01:45:34.167336+00:00"
+    },
+    {
+      "id": "freebsd",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.freebsd.org/security/advisories/",
+      "checked_utc": "2027-01-02T01:45:33.377797+00:00"
+    },
+    {
+      "id": "microsoft",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://msrc.microsoft.com/update-guide/",
+      "checked_utc": "2027-01-02T01:45:33.499050+00:00"
+    },
+    {
+      "id": "apple",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://support.apple.com/en-us/100100",
+      "checked_utc": "2027-01-02T01:45:33.377498+00:00"
+    },
+    {
+      "id": "android",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://source.android.com/docs/security/bulletin",
+      "checked_utc": "2027-01-02T01:45:34.024919+00:00"
+    },
+    {
+      "id": "chrome",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://chromereleases.googleblog.com/search/label/Stable%20updates",
+      "checked_utc": "2027-01-02T01:45:33.593246+00:00"
+    },
+    {
+      "id": "mozilla",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.mozilla.org/en-US/security/advisories/",
+      "checked_utc": "2027-01-02T01:45:33.479772+00:00"
+    },
+    {
+      "id": "adobe",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://helpx.adobe.com/security.html",
+      "checked_utc": "2027-01-02T01:45:33.626614+00:00"
+    },
+    {
+      "id": "oracle",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.oracle.com/security-alerts/",
+      "checked_utc": "2027-01-02T01:45:33.651300+00:00"
+    },
+    {
+      "id": "sap",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news.html",
+      "checked_utc": "2027-01-02T01:45:33.613993+00:00"
+    },
+    {
+      "id": "cisco",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x",
+      "checked_utc": "2027-01-02T01:45:34.043225+00:00"
+    },
+    {
+      "id": "fortinet",
+      "status": "入口無法確認／須人工複核",
+      "http": "500",
+      "url_checked": "https://www.fortiguard.com/psirt",
+      "checked_utc": "2027-01-02T01:45:33.988075+00:00"
+    },
+    {
+      "id": "paloalto",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://security.paloaltonetworks.com/",
+      "checked_utc": "2027-01-02T01:45:34.077292+00:00"
+    },
+    {
+      "id": "postgresql",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.postgresql.org/support/security/",
+      "checked_utc": "2027-01-02T01:45:34.095254+00:00"
+    },
+    {
+      "id": "f5",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://my.f5.com/manage/s/article/K67091411",
+      "checked_utc": "2027-01-02T01:45:34.203203+00:00"
+    },
+    {
+      "id": "broadcom-vmware",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://support.broadcom.com/web/ecx/security-advisory",
+      "checked_utc": "2027-01-02T01:45:34.008047+00:00"
+    },
+    {
+      "id": "jenkins",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.jenkins.io/security/advisories/",
+      "checked_utc": "2027-01-02T01:45:34.500666+00:00"
+    },
+    {
+      "id": "dell",
+      "status": "入口無法確認／須人工複核",
+      "http": "403",
+      "url_checked": "https://www.dell.com/support/security/",
+      "checked_utc": "2027-01-02T01:45:34.107304+00:00"
+    },
+    {
+      "id": "gitlab",
+      "status": "入口無法確認／須人工複核",
+      "http": "301",
+      "url_checked": "https://about.gitlab.com/releases/categories/patch-releases/",
+      "checked_utc": "2027-01-02T01:45:34.046682+00:00"
+    },
+    {
+      "id": "kubernetes",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://kubernetes.io/docs/reference/issues-security/official-cve-feed/",
+      "checked_utc": "2027-01-02T01:45:34.304122+00:00"
+    },
+    {
+      "id": "drupal",
+      "status": "入口無法確認／須人工複核",
+      "http": "302",
+      "url_checked": "https://www.drupal.org/security",
+      "checked_utc": "2027-01-02T01:45:34.114507+00:00"
+    },
+    {
+      "id": "twcert-tvn",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.twcert.org.tw/tw/lp-132-1-1-60.html",
+      "checked_utc": "2027-01-02T01:45:36.117835+00:00"
+    },
+    {
+      "id": "nics",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/",
+      "checked_utc": "2027-01-02T01:45:34.327545+00:00"
+    },
+    {
+      "id": "synology",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.synology.com/zh-tw/security/advisory",
+      "checked_utc": "2027-01-02T01:45:34.278774+00:00"
+    },
+    {
+      "id": "qnap",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.qnap.com/zh-tw/security-advisories",
+      "checked_utc": "2027-01-02T01:45:34.195380+00:00"
+    },
+    {
+      "id": "asustor",
+      "status": "入口無法確認／須人工複核",
+      "http": "403",
+      "url_checked": "https://www.asustor.com/security/security_advisory",
+      "checked_utc": "2027-01-02T01:45:34.291463+00:00"
+    },
+    {
+      "id": "asus",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.asus.com/content/asus-product-security-advisory/",
+      "checked_utc": "2027-01-02T01:45:34.229114+00:00"
+    },
+    {
+      "id": "zyxel",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.zyxel.com/global/en/support/security-advisories",
+      "checked_utc": "2027-01-02T01:45:34.285277+00:00"
+    },
+    {
+      "id": "dlink",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.dlink.com/en/security-advisories",
+      "checked_utc": "2027-01-02T01:45:34.976402+00:00"
+    },
+    {
+      "id": "moxa",
+      "status": "入口無法確認／須人工複核",
+      "http": "403",
+      "url_checked": "https://www.moxa.com/en/support/product-support/security-advisory/security-advisories-all",
+      "checked_utc": "2027-01-02T01:45:34.340231+00:00"
+    },
+    {
+      "id": "advantech",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.advantech.com/zh-tw/security-advisory",
+      "checked_utc": "2027-01-02T01:45:34.366810+00:00"
+    },
+    {
+      "id": "google-gtig",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://cloud.google.com/blog/topics/threat-intelligence",
+      "checked_utc": "2027-01-02T01:45:34.407248+00:00"
+    },
+    {
+      "id": "microsoft-threat",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/",
+      "checked_utc": "2027-01-02T01:45:36.347201+00:00"
+    },
+    {
+      "id": "unit42",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://unit42.paloaltonetworks.com/category/threat-research/",
+      "checked_utc": "2027-01-02T01:45:35.588304+00:00"
+    },
+    {
+      "id": "sophos-xops",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.sophos.com/en-us/blog/category/threat-research",
+      "checked_utc": "2027-01-02T01:45:34.593868+00:00"
+    },
+    {
+      "id": "trend-research",
+      "status": "入口可達，未逐篇驗證",
+      "http": "200",
+      "url_checked": "https://www.trendmicro.com/en_us/research.html",
+      "checked_utc": "2027-01-02T01:45:34.497868+00:00"
+    }
+  ],
+  "items": [
+    {
+      "id": "CVE-2026-160909",
+      "product": "joomboost.com JoomVideos extension for Joomla",
+      "profile": "supply",
+      "score": 9.0,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T00:22:07+08:00（NVD）；CNA 2027-01-01T00:12:15+08:00",
+      "updated": "2027-01-01T00:22:07+08:00",
+      "affected": "1.0.0-6.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160909"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-160909"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-160904",
+      "product": "astroidframe.work Astroid Template Framework extension for Joomla",
+      "profile": "xss",
+      "score": 8.4,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T01:18:05+08:00（NVD）；CNA 2027-01-01T00:19:42+08:00",
+      "updated": "2027-01-01T01:18:05+08:00",
+      "affected": "3.1.0-4.0.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160904"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-160904"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-160905",
+      "product": "astroidframe.work Astroid Template Framework extension for Joomla",
+      "profile": "xss",
+      "score": 8.3,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T01:18:05+08:00（NVD）；CNA 2027-01-01T00:17:23+08:00",
+      "updated": "2027-01-01T01:18:05+08:00",
+      "affected": "3.1.0-4.0.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160905"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-160905"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-162937",
+      "product": "Tenda AC15",
+      "profile": "memory",
+      "score": 7.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T01:18:06+08:00（NVD）；CNA 2027-01-01T00:15:13+08:00",
+      "updated": "2027-01-01T01:18:07+08:00",
+      "affected": "15.03.05.19",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162937"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162937"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-162938",
+      "product": "Tenda AC15",
+      "profile": "memory",
+      "score": 7.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T02:19:39+08:00（NVD）；CNA 2027-01-01T01:15:16+08:00",
+      "updated": "2027-01-01T02:19:39+08:00",
+      "affected": "15.03.05.19",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162938"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162938"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-162939",
+      "product": "TOTOLINK EX200",
+      "profile": "memory",
+      "score": 7.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T02:19:39+08:00（NVD）；CNA 2027-01-01T01:30:13+08:00",
+      "updated": "2027-01-01T02:19:39+08:00",
+      "affected": "5.2.3c.7200_B20190524",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162939"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162939"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-162941",
+      "product": "macrozheng mall",
+      "profile": "supply",
+      "score": 7.3,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T02:19:40+08:00（NVD）；CNA 2027-01-01T02:00:12+08:00",
+      "updated": "2027-01-01T02:19:40+08:00",
+      "affected": "dcaa93b3150352e5044708d7211b5bed0af4509f",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162941"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162941"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163604",
+      "product": "craftcms cms",
+      "profile": "sql",
+      "score": 9.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T02:19:43+08:00（NVD）；CNA 2027-01-01T01:48:18+08:00",
+      "updated": "2027-01-01T02:19:43+08:00",
+      "affected": "5.0.0-beta.1 以上、低於 5.12.8；6.0.0-beta.1 以上、低於 6.0.0-beta.7",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163604"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163604"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163626",
+      "product": "jeecgboot JimuBI",
+      "profile": "scope",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:37+08:00（NVD）；CNA 2027-01-01T02:53:17+08:00",
+      "updated": "2027-01-01T03:18:37+08:00",
+      "affected": "2.5.0 以上、低於 2.5.6",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163626"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163626"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163629",
+      "product": "gameyfin",
+      "profile": "auth",
+      "score": 7.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:38+08:00（NVD）；CNA 2027-01-01T02:53:13+08:00",
+      "updated": "2027-01-01T03:18:38+08:00",
+      "affected": "2.7.0 以上、低於 2.8.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163629"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163629"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163630",
+      "product": "PrzemekSkw imagemagick-webui",
+      "profile": "unknown",
+      "score": 9.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:38+08:00（NVD）；CNA 2027-01-01T02:53:12+08:00",
+      "updated": "2027-01-01T03:18:38+08:00",
+      "affected": "低於 1.1.10",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163630"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163630"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163631",
+      "product": "PrzemekSkw imagemagick-webui",
+      "profile": "unknown",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:38+08:00（NVD）；CNA 2027-01-01T02:53:11+08:00",
+      "updated": "2027-01-01T03:18:38+08:00",
+      "affected": "低於 1.1.10",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163631"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163631"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163632",
+      "product": "xiaokai-wang nginx-stream-upsync-module",
+      "profile": "memory",
+      "score": 8.3,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:38+08:00（NVD）；CNA 2027-01-01T02:53:10+08:00",
+      "updated": "2027-01-01T03:18:38+08:00",
+      "affected": "1.0.0 以上、低於 1.4.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163632"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163632"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163633",
+      "product": "error311 FileRise",
+      "profile": "scope",
+      "score": 7.1,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:38+08:00（NVD）；CNA 2027-01-01T02:53:09+08:00",
+      "updated": "2027-01-01T03:18:39+08:00",
+      "affected": "低於 3.49.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163633"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163633"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163637",
+      "product": "sassanix Warracker",
+      "profile": "scope",
+      "score": 7.1,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:39+08:00（NVD）；CNA 2027-01-01T02:53:04+08:00",
+      "updated": "2027-01-01T03:18:39+08:00",
+      "affected": "低於 1.1.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163637"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163637"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163638",
+      "product": "bpatrik pigallery2",
+      "profile": "unknown",
+      "score": 7.0,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:39+08:00（NVD）；CNA 2027-01-01T02:53:03+08:00",
+      "updated": "2027-01-01T03:18:39+08:00",
+      "affected": "低於 4.0.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163638"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163638"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163641",
+      "product": "Finb bark-server",
+      "profile": "dos",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:40+08:00（NVD）；CNA 2027-01-01T02:53:00+08:00",
+      "updated": "2027-01-01T03:18:40+08:00",
+      "affected": "2.1.9 以上、低於 2.4.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163641"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163641"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163642",
+      "product": "AnQiCMS",
+      "profile": "scope",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:40+08:00（NVD）；CNA 2027-01-01T02:52:58+08:00",
+      "updated": "2027-01-01T03:18:40+08:00",
+      "affected": "低於 3.9.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163642"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163642"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163643",
+      "product": "AnQiCMS",
+      "profile": "file",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:41+08:00（NVD）；CNA 2027-01-01T02:52:57+08:00",
+      "updated": "2027-01-01T03:18:41+08:00",
+      "affected": "低於 3.9.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163643"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163643"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163644",
+      "product": "AnQiCMS",
+      "profile": "scope",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:41+08:00（NVD）；CNA 2027-01-01T02:52:56+08:00",
+      "updated": "2027-01-01T03:18:41+08:00",
+      "affected": "低於 3.9.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163644"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163644"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163645",
+      "product": "comet-ml opik",
+      "profile": "unknown",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:41+08:00（NVD）；CNA 2027-01-01T02:52:55+08:00",
+      "updated": "2027-01-01T03:18:41+08:00",
+      "affected": "2.2.123 以上、低於 2.5.13",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163645"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163645"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163647",
+      "product": "coderaiser cloudcmd",
+      "profile": "xss",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:41+08:00（NVD）；CNA 2027-01-01T02:52:53+08:00",
+      "updated": "2027-01-01T03:18:41+08:00",
+      "affected": "低於 20.0.5",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163647"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163647"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163648",
+      "product": "coderaiser cloudcmd",
+      "profile": "xss",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:42+08:00（NVD）；CNA 2027-01-01T02:52:52+08:00",
+      "updated": "2027-01-01T03:18:42+08:00",
+      "affected": "低於 20.0.5",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163648"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163648"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163649",
+      "product": "kmalakoff extract-base-iterator",
+      "profile": "file",
+      "score": 7.1,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:42+08:00（NVD）；CNA 2027-01-01T02:52:51+08:00",
+      "updated": "2027-01-01T03:18:42+08:00",
+      "affected": "低於 3.5.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163649"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163649"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163652",
+      "product": "openJiuwen-ai jiuwenswarm",
+      "profile": "tls",
+      "score": 7.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:42+08:00（NVD）；CNA 2027-01-01T02:52:47+08:00",
+      "updated": "2027-01-01T03:18:42+08:00",
+      "affected": "至 0.2.11",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163652"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163652"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163655",
+      "product": "openJiuwen-ai jiuwenswarm",
+      "profile": "scope",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T03:18:43+08:00（NVD）；CNA 2027-01-01T02:52:44+08:00",
+      "updated": "2027-01-01T03:18:43+08:00",
+      "affected": "低於 0.2.11",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163655"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163655"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163656",
+      "product": "siyuan-note siyuan",
+      "profile": "xss",
+      "score": 8.4,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T03:18:43+08:00（NVD）；CNA 2027-01-01T02:52:43+08:00",
+      "updated": "2027-01-01T03:18:43+08:00",
+      "affected": "至 3.9.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163656"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163656"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163657",
+      "product": "siyuan-note siyuan",
+      "profile": "xss",
+      "score": 8.4,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T03:18:43+08:00（NVD）；CNA 2027-01-01T02:52:41+08:00",
+      "updated": "2027-01-01T03:18:44+08:00",
+      "affected": "至 3.9.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163657"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163657"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163658",
+      "product": "aiortc aioquic",
+      "profile": "dos",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T03:18:44+08:00（NVD）；CNA 2027-01-01T02:52:40+08:00",
+      "updated": "2027-01-01T03:18:44+08:00",
+      "affected": "低於 1.11.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163658"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163658"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-109880",
+      "product": "Elementor Website Builder",
+      "profile": "csrf",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T04:19:11+08:00（NVD）；CNA 2027-01-01T04:03:03+08:00",
+      "updated": "2027-01-01T04:19:12+08:00",
+      "affected": "至 4.4.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109880"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-109880"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-162945",
+      "product": "D-Link DIR-868L",
+      "profile": "auth",
+      "score": 7.3,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T04:19:13+08:00（NVD）；CNA 2027-01-01T03:15:08+08:00",
+      "updated": "2027-01-01T04:19:13+08:00",
+      "affected": "2.05WWB02",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162945"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162945"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-162946",
+      "product": "radzevich ffmpeg_mcp",
+      "profile": "rce",
+      "score": 7.3,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T04:19:13+08:00（NVD）；CNA 2027-01-01T03:30:09+08:00",
+      "updated": "2027-01-01T04:19:14+08:00",
+      "affected": "461f97a1bca52f5c0805e3ca5df7ddb0e3d5dc2a",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162946"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162946"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-162947",
+      "product": "SourceCodester Patients Waiting Area Queue Management System",
+      "profile": "auth",
+      "score": 7.3,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T04:19:14+08:00（NVD）；CNA 2027-01-01T04:00:15+08:00",
+      "updated": "2027-01-01T04:19:14+08:00",
+      "affected": "1.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162947"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162947"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163661",
+      "product": "The HDF Group HDF4",
+      "profile": "memory",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T04:19:15+08:00（NVD）；CNA 2027-01-01T03:33:25+08:00",
+      "updated": "2027-01-01T04:19:15+08:00",
+      "affected": "至 4.4.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163661"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163661"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163662",
+      "product": "The HDF Group HDF4",
+      "profile": "memory",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T04:19:15+08:00（NVD）；CNA 2027-01-01T03:35:50+08:00",
+      "updated": "2027-01-01T04:19:15+08:00",
+      "affected": "至 4.4.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163662"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163662"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163663",
+      "product": "The HDF Group HDF4",
+      "profile": "memory",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T04:19:15+08:00（NVD）；CNA 2027-01-01T03:36:59+08:00",
+      "updated": "2027-01-01T04:19:15+08:00",
+      "affected": "至 4.4.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163663"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163663"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163664",
+      "product": "The HDF Group HDF4",
+      "profile": "memory",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T04:19:15+08:00（NVD）；CNA 2027-01-01T03:38:09+08:00",
+      "updated": "2027-01-01T04:19:15+08:00",
+      "affected": "至 4.4.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163664"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163664"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163665",
+      "product": "The HDF Group HDF4",
+      "profile": "memory",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T04:19:15+08:00（NVD）；CNA 2027-01-01T03:39:15+08:00",
+      "updated": "2027-01-01T04:19:15+08:00",
+      "affected": "至 4.4.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163665"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163665"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163672",
+      "product": "eanygo SadernT",
+      "profile": "sql",
+      "score": 9.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T04:19:16+08:00（NVD）；CNA 2027-01-01T04:00:27+08:00",
+      "updated": "2027-01-01T04:19:16+08:00",
+      "affected": "4.2.27.25",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163672"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163672"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-162948",
+      "product": "SourceCodester Patients Waiting Area Queue Management System",
+      "profile": "unknown",
+      "score": 7.3,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T05:18:01+08:00（NVD）；CNA 2027-01-01T04:15:11+08:00",
+      "updated": "2027-01-01T05:18:01+08:00",
+      "affected": "1.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162948"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162948"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-162950",
+      "product": "Tenda AC15",
+      "profile": "memory",
+      "score": 9.9,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T05:18:02+08:00（NVD）；CNA 2027-01-01T04:30:11+08:00",
+      "updated": "2027-01-01T05:18:02+08:00",
+      "affected": "15.03.05.19",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162950"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162950"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-162952",
+      "product": "D-Link DIR-868L",
+      "profile": "rce",
+      "score": 9.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T05:18:02+08:00（NVD）；CNA 2027-01-01T05:00:10+08:00",
+      "updated": "2027-01-01T05:18:02+08:00",
+      "affected": "2.03b01；2.05WWB02",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162952"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162952"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163674",
+      "product": "eanygo SadernT",
+      "profile": "scope",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T05:18:03+08:00（NVD）；CNA 2027-01-01T04:26:57+08:00",
+      "updated": "2027-01-01T05:18:03+08:00",
+      "affected": "4.2.27.25",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163674"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163674"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-162953",
+      "product": "code-projects Concert Management System",
+      "profile": "sql",
+      "score": 7.3,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T06:19:16+08:00（NVD）；CNA 2027-01-01T05:15:10+08:00",
+      "updated": "2027-01-01T06:19:16+08:00",
+      "affected": "1.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162953"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162953"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-162954",
+      "product": "code-projects Concert Management System",
+      "profile": "auth",
+      "score": 7.3,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T06:19:16+08:00（NVD）；CNA 2027-01-01T05:30:10+08:00",
+      "updated": "2027-01-01T06:19:16+08:00",
+      "affected": "1.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162954"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162954"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-162955",
+      "product": "code-projects Concert Management System",
+      "profile": "sql",
+      "score": 7.3,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T06:19:16+08:00（NVD）；CNA 2027-01-01T05:45:10+08:00",
+      "updated": "2027-01-01T06:19:16+08:00",
+      "affected": "1.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162955"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162955"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163680",
+      "product": "anomalyco blood",
+      "profile": "scope",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T06:19:17+08:00（NVD）；CNA 2027-01-01T05:16:15+08:00",
+      "updated": "2027-01-01T06:19:17+08:00",
+      "affected": "低於 0.0.27",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163680"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163680"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163681",
+      "product": "anomalyco blood",
+      "profile": "dos",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T06:19:17+08:00（NVD）；CNA 2027-01-01T05:16:14+08:00",
+      "updated": "2027-01-01T06:19:17+08:00",
+      "affected": "低於 0.0.27",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163681"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163681"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163684",
+      "product": "madarco agentbox",
+      "profile": "rce",
+      "score": 9.3,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T06:19:18+08:00（NVD）；CNA 2027-01-01T05:16:10+08:00",
+      "updated": "2027-01-01T06:19:18+08:00",
+      "affected": "低於 0.39.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163684"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163684"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163685",
+      "product": "Apich-Organization bincode-next",
+      "profile": "unknown",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T06:19:18+08:00（NVD）；CNA 2027-01-01T05:16:09+08:00",
+      "updated": "2027-01-01T06:19:18+08:00",
+      "affected": "至 3.2.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163685"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163685"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163686",
+      "product": "tastyeffectco sandboxd",
+      "profile": "file",
+      "score": 8.3,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T06:19:18+08:00（NVD）；CNA 2027-01-01T05:16:08+08:00",
+      "updated": "2027-01-01T06:19:18+08:00",
+      "affected": "0.1.0 以上、低於 0.3.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163686"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163686"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163694",
+      "product": "Kilo-Org kilocode",
+      "profile": "auth",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T06:19:18+08:00（NVD）；CNA 2027-01-01T06:00:13+08:00",
+      "updated": "2027-01-01T06:19:18+08:00",
+      "affected": "低於 7.4.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163694"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163694"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163695",
+      "product": "labymod4-server-api",
+      "profile": "unknown",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T06:19:18+08:00（NVD）；CNA 2027-01-01T06:00:11+08:00",
+      "updated": "2027-01-01T06:19:18+08:00",
+      "affected": "低於 1.0.14",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163695"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163695"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163697",
+      "product": "QuantumNous new-api",
+      "profile": "unknown",
+      "score": 7.1,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T06:19:19+08:00（NVD）；CNA 2027-01-01T06:00:08+08:00",
+      "updated": "2027-01-01T06:19:19+08:00",
+      "affected": "0.10.8-alpha.1 以上、低於 1.0.0-rc.53",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163697"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163697"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163699",
+      "product": "Krayin laravel-crm",
+      "profile": "scope",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T06:19:19+08:00（NVD）；CNA 2027-01-01T06:00:06+08:00",
+      "updated": "2027-01-01T06:19:19+08:00",
+      "affected": "低於 2.2.9",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163699"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163699"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-162958",
+      "product": "SourceCodester Employee Payslip Generator",
+      "profile": "rce",
+      "score": 7.3,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T07:18:15+08:00（NVD）；CNA 2027-01-01T06:30:10+08:00",
+      "updated": "2027-01-01T07:18:16+08:00",
+      "affected": "1.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162958"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162958"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-162959",
+      "product": "SourceCodester School Management System",
+      "profile": "auth",
+      "score": 7.3,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T07:18:16+08:00（NVD）；CNA 2027-01-01T06:45:10+08:00",
+      "updated": "2027-01-01T07:18:16+08:00",
+      "affected": "1.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162959"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162959"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-162960",
+      "product": "Linksys RE6700",
+      "profile": "rce",
+      "score": 10.0,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T07:18:16+08:00（NVD）；CNA 2027-01-01T07:00:11+08:00",
+      "updated": "2027-01-01T07:18:16+08:00",
+      "affected": "1.2.07.001",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162960"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-162960"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163700",
+      "product": "LabyMedia LabyMod 4",
+      "profile": "unknown",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T07:18:16+08:00（NVD）；CNA 2027-01-01T07:08:48+08:00",
+      "updated": "2027-01-01T07:18:16+08:00",
+      "affected": "4.0.0 以上、低於 4.4.12",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163700"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163700"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163708",
+      "product": "產品待原廠公告確認",
+      "profile": "unknown",
+      "score": 7.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T07:18:16+08:00（NVD）；CNA 2027-01-01T06:22:39+08:00",
+      "updated": "2027-01-01T07:18:16+08:00",
+      "affected": "版本須依原廠公告核對",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163708"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163708"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163718",
+      "product": "uFTP Project uFTP",
+      "profile": "unknown",
+      "score": 7.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T08:19:41+08:00（NVD）；CNA 2027-01-01T07:31:11+08:00",
+      "updated": "2027-01-01T08:19:41+08:00",
+      "affected": "低於 4.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163718"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163718"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163719",
+      "product": "uFTP Project uFTP",
+      "profile": "dos",
+      "score": 7.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T08:19:41+08:00（NVD）；CNA 2027-01-01T07:33:14+08:00",
+      "updated": "2027-01-01T08:19:41+08:00",
+      "affected": "低於 4.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163719"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163719"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163720",
+      "product": "uFTP Project uFTP",
+      "profile": "local",
+      "score": 7.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T08:19:42+08:00（NVD）；CNA 2027-01-01T07:35:25+08:00",
+      "updated": "2027-01-01T08:19:42+08:00",
+      "affected": "低於 4.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163720"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163720"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163721",
+      "product": "uFTP Project uFTP",
+      "profile": "file",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T08:19:42+08:00（NVD）；CNA 2027-01-01T07:37:17+08:00",
+      "updated": "2027-01-01T08:19:42+08:00",
+      "affected": "低於 4.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163721"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163721"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163723",
+      "product": "uFTP Project uFTP",
+      "profile": "file",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T08:19:42+08:00（NVD）；CNA 2027-01-01T07:39:10+08:00",
+      "updated": "2027-01-01T08:19:42+08:00",
+      "affected": "低於 4.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163723"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163723"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163725",
+      "product": "uFTP Project uFTP",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T08:19:43+08:00（NVD）；CNA 2027-01-01T07:41:45+08:00",
+      "updated": "2027-01-01T08:19:43+08:00",
+      "affected": "低於 4.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163725"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163725"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163730",
+      "product": "uFTP Project uFTP",
+      "profile": "unknown",
+      "score": 7.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T08:19:43+08:00（NVD）；CNA 2027-01-01T07:49:32+08:00",
+      "updated": "2027-01-01T08:19:43+08:00",
+      "affected": "低於 4.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163730"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163730"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163731",
+      "product": "uFTP Project uFTP",
+      "profile": "memory",
+      "score": 7.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T08:19:44+08:00（NVD）；CNA 2027-01-01T07:51:34+08:00",
+      "updated": "2027-01-01T08:19:44+08:00",
+      "affected": "低於 4.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163731"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163731"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163733",
+      "product": "tracel-ai burn-ndarray",
+      "profile": "memory",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T08:19:44+08:00（NVD）；CNA 2027-01-01T07:58:00+08:00",
+      "updated": "2027-01-01T08:19:44+08:00",
+      "affected": "0.17.0 以上、低於 0.22.0-pre.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163733"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163733"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163734",
+      "product": "amodm webbrowser",
+      "profile": "rce",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T08:19:45+08:00（NVD）；CNA 2027-01-01T07:59:52+08:00",
+      "updated": "2027-01-01T08:19:45+08:00",
+      "affected": "低於 1.2.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163734"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163734"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163735",
+      "product": "Krayin laravel-crm",
+      "profile": "scope",
+      "score": 7.1,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T11:17:36+08:00（NVD）；CNA 2027-01-01T10:19:01+08:00",
+      "updated": "2027-01-01T11:17:36+08:00",
+      "affected": "低於 2.2.9",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163735"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163735"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163736",
+      "product": "Krayin laravel-crm",
+      "profile": "scope",
+      "score": 7.1,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T11:17:36+08:00（NVD）；CNA 2027-01-01T10:19:00+08:00",
+      "updated": "2027-01-01T11:17:36+08:00",
+      "affected": "2.1.0 以上、低於 2.2.9",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163736"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163736"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163738",
+      "product": "smodels",
+      "profile": "rce",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T11:17:36+08:00（NVD）；CNA 2027-01-01T10:18:57+08:00",
+      "updated": "2027-01-01T11:17:36+08:00",
+      "affected": "至 3.3.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163738"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163738"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163740",
+      "product": "Dolibarr ERP CRM",
+      "profile": "auth",
+      "score": 9.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T11:17:37+08:00（NVD）；CNA 2027-01-01T10:18:55+08:00",
+      "updated": "2027-01-01T11:17:37+08:00",
+      "affected": "8.0.0 至 24.0.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163740"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163740"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163741",
+      "product": "LeeMangold OpenGRC",
+      "profile": "auth",
+      "score": 9.3,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T11:17:37+08:00（NVD）；CNA 2027-01-01T10:18:54+08:00",
+      "updated": "2027-01-01T11:17:37+08:00",
+      "affected": "低於 1.1.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163741"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163741"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163742",
+      "product": "1Panel-dev MaxKB",
+      "profile": "scope",
+      "score": 7.1,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T11:17:37+08:00（NVD）；CNA 2027-01-01T10:18:53+08:00",
+      "updated": "2027-01-01T11:17:37+08:00",
+      "affected": "2.0.0 至 2.10.11-lts；3.0.0 以上、低於 3.1.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163742"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163742"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163743",
+      "product": "ruby rdoc",
+      "profile": "file",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T11:17:37+08:00（NVD）；CNA 2027-01-01T10:18:52+08:00",
+      "updated": "2027-01-01T11:17:37+08:00",
+      "affected": "4.0.0 以上、低於 8.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163743"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163743"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163744",
+      "product": "tomas needle",
+      "profile": "dos",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T11:17:38+08:00（NVD）；CNA 2027-01-01T10:18:51+08:00",
+      "updated": "2027-01-01T11:17:38+08:00",
+      "affected": "低於 2.9.2；3.0.0 以上、低於 3.5.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163744"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163744"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163746",
+      "product": "tomas needle",
+      "profile": "unknown",
+      "score": 8.2,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T11:17:38+08:00（NVD）；CNA 2027-01-01T10:18:48+08:00",
+      "updated": "2027-01-01T11:17:38+08:00",
+      "affected": "低於 2.9.2；3.0.0 以上、低於 3.5.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163746"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163746"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163755",
+      "product": "php-http message",
+      "profile": "unknown",
+      "score": 8.2,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T11:17:40+08:00（NVD）；CNA 2027-01-01T10:18:37+08:00",
+      "updated": "2027-01-01T11:17:40+08:00",
+      "affected": "低於 1.17.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163755"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163755"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163768",
+      "product": "WGDashboard",
+      "profile": "unknown",
+      "score": 9.3,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T11:17:42+08:00（NVD）；CNA 2027-01-01T10:18:23+08:00",
+      "updated": "2027-01-01T11:17:42+08:00",
+      "affected": "4.3.0 以上、低於 4.3.5",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163768"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163768"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163769",
+      "product": "scrapy",
+      "profile": "ssrf",
+      "score": 7.1,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T11:17:43+08:00（NVD）；CNA 2027-01-01T10:18:22+08:00",
+      "updated": "2027-01-01T11:17:43+08:00",
+      "affected": "低於 2.20.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163769"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163769"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163770",
+      "product": "fastavro",
+      "profile": "dos",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T11:17:43+08:00（NVD）；CNA 2027-01-01T10:18:20+08:00",
+      "updated": "2027-01-01T11:17:43+08:00",
+      "affected": "低於 1.16.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163770"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163770"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-111857",
+      "product": "CyrusIMAP Cyrus IMAP",
+      "profile": "memory",
+      "score": 7.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T15:18:04+08:00（NVD）；CNA 2027-01-01T14:29:39+08:00",
+      "updated": "2027-01-01T15:18:04+08:00",
+      "affected": "3.0.0 至 3.12.4",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111857"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-111857"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-138584",
+      "product": "Pexip Infinity",
+      "profile": "dos",
+      "score": 8.6,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T15:18:08+08:00（NVD）；CNA 2027-01-01T14:38:28+08:00",
+      "updated": "2027-01-01T15:18:08+08:00",
+      "affected": "至 42.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138584"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-138584"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-156884",
+      "product": "Pexip Infinity",
+      "profile": "memory",
+      "score": 9.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T15:18:08+08:00（NVD）；CNA 2027-01-01T14:41:01+08:00",
+      "updated": "2027-01-01T15:18:08+08:00",
+      "affected": "低於 41.3；42.0 以上、低於 42.2",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156884"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-156884"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-158615",
+      "product": "HAProxy／HAProxy Enterprise／HAProxy ALOHA",
+      "profile": "memory",
+      "score": 7.4,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T15:18:10+08:00（NVD）；CNA 2027-01-01T14:48:57+08:00",
+      "updated": "2027-01-01T15:18:10+08:00",
+      "affected": "3.2.5 以上、低於 3.2.31；3.3.0 以上、低於 3.3.21；3.4.0 以上、低於 3.4.11；3.5.0 以上、低於 3.5.2；3.2r1 以上、低於 3.2r1-lb-1.0.0-380.1675；3.3r1 以上、低於 3.3r1-lb-1.0.0-379.1473；3.4r1 以上、低於 3.4r1-lb-1.0.0-383.1042；17.5 以上、低於 17.5.43；18.0 以上、低於 18.0.22；18.5 以上、低於 18.5.7",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158615"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-158615"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2027-1979",
+      "product": "GitroomHQ postiz-app",
+      "profile": "csrf",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T18:17:25+08:00（NVD）；CNA 2027-01-01T17:57:34+08:00",
+      "updated": "2027-01-01T18:17:25+08:00",
+      "affected": "2.26.1 以上、低於 2.27.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1979"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2027-1979"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2027-1980",
+      "product": "GitroomHQ postiz-app",
+      "profile": "scope",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T18:17:26+08:00（NVD）；CNA 2027-01-01T18:02:00+08:00",
+      "updated": "2027-01-01T18:17:26+08:00",
+      "affected": "2.26.1 以上、低於 2.28.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1980"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2027-1980"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-143988",
+      "product": "DAEXT Autolinks Manager",
+      "profile": "xss",
+      "score": 7.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:38+08:00（NVD）；CNA 2027-01-01T19:00:12+08:00",
+      "updated": "2027-01-01T19:17:39+08:00",
+      "affected": "低於 1.10.17",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143988"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-143988"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-144109",
+      "product": "tacticais Payment gateway via Teya SecurePay for WooCommerce",
+      "profile": "xss",
+      "score": 7.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:39+08:00（NVD）；CNA 2027-01-01T19:00:12+08:00",
+      "updated": "2027-01-01T19:17:40+08:00",
+      "affected": "低於 1.3.44",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144109"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-144109"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-159093",
+      "product": "YayCommerce YayExtra",
+      "profile": "xss",
+      "score": 7.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:40+08:00（NVD）；CNA 2027-01-01T19:00:12+08:00",
+      "updated": "2027-01-01T19:17:40+08:00",
+      "affected": "低於 2.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159093"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-159093"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-159832",
+      "product": "WP Smart Widgets Better Post & Filter Widgets for Elementor",
+      "profile": "xss",
+      "score": 7.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:40+08:00（NVD）；CNA 2027-01-01T19:00:16+08:00",
+      "updated": "2027-01-01T19:17:40+08:00",
+      "affected": "低於 1.9.6",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159832"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-159832"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-159883",
+      "product": "Magepeople inc. Booking and Rental Manager",
+      "profile": "dos",
+      "score": 7.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:40+08:00（NVD）；CNA 2027-01-01T19:00:14+08:00",
+      "updated": "2027-01-01T19:17:41+08:00",
+      "affected": "低於 2.8.13",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159883"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-159883"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-159885",
+      "product": "Magepeople inc. WpTravelly",
+      "profile": "xss",
+      "score": 7.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:41+08:00（NVD）；CNA 2027-01-01T19:00:14+08:00",
+      "updated": "2027-01-01T19:17:41+08:00",
+      "affected": "低於 2.3.25",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159885"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-159885"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-159922",
+      "product": "POSIMYTH Innovations Nexter Blocks",
+      "profile": "dos",
+      "score": 7.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:41+08:00（NVD）；CNA 2027-01-01T19:00:13+08:00",
+      "updated": "2027-01-01T19:17:42+08:00",
+      "affected": "低於 5.0.20",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159922"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-159922"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-159974",
+      "product": "WPFunnels Team WPFunnels",
+      "profile": "file",
+      "score": 7.7,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:42+08:00（NVD）；CNA 2027-01-01T19:00:15+08:00",
+      "updated": "2027-01-01T19:17:42+08:00",
+      "affected": "低於 3.13.16",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159974"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-159974"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-159977",
+      "product": "Techsupport ECPay Ecommerce for WooCommerce",
+      "profile": "xss",
+      "score": 7.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:42+08:00（NVD）；CNA 2027-01-01T19:00:15+08:00",
+      "updated": "2027-01-01T19:17:43+08:00",
+      "affected": "低於 1.1.2612280",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159977"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-159977"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-159979",
+      "product": "miniOrange WordPress Social Login and Register",
+      "profile": "xss",
+      "score": 7.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:43+08:00（NVD）；CNA 2027-01-01T19:00:16+08:00",
+      "updated": "2027-01-01T19:17:43+08:00",
+      "affected": "低於 7.9.5",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159979"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-159979"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-159985",
+      "product": "POSIMYTH Innovations WDesignkit",
+      "profile": "rce",
+      "score": 8.0,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:43+08:00（NVD）；CNA 2027-01-01T19:00:13+08:00",
+      "updated": "2027-01-01T19:17:43+08:00",
+      "affected": "低於 2.9.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159985"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-159985"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-159995",
+      "product": "Subscriptions for WooCommerce by Sublium",
+      "profile": "csrf",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:43+08:00（NVD）；CNA 2027-01-01T19:00:13+08:00",
+      "updated": "2027-01-01T19:17:44+08:00",
+      "affected": "低於 1.3.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159995"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-159995"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-159999",
+      "product": "Iqonic Design KiviCare",
+      "profile": "csrf",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T19:17:44+08:00（NVD）；CNA 2027-01-01T19:00:14+08:00",
+      "updated": "2027-01-01T19:17:44+08:00",
+      "affected": "低於 4.5.7",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159999"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-159999"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-149358",
+      "product": "CAREL Industries S.p.A. boss／CAREL Industries S.p.A. boss one／CAREL Industries S.p.A. boss micro／CAREL Industries S.p.A. boss mini",
+      "profile": "unknown",
+      "score": 9.3,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": true,
+      "network": true,
+      "published": "2027-01-01T20:19:17+08:00（NVD）；CNA 2027-01-01T19:31:05+08:00",
+      "updated": "2027-01-01T20:19:17+08:00",
+      "affected": "低於 1.15.0；低於 1.15.0 hotfix 20260501",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-149358"
+        },
+        {
+          "source_id": "cisa-kev",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2027-26722",
+      "product": "WebberZone Top 10",
+      "profile": "sql",
+      "score": 8.5,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T21:17:23+08:00（NVD）；CNA 2027-01-01T20:26:42+08:00",
+      "updated": "2027-01-01T21:17:23+08:00",
+      "affected": "低於 4.8.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26722"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2027-26722"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-148696",
+      "product": "eMudhra emBridge",
+      "profile": "auth",
+      "score": 7.6,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T22:18:35+08:00（NVD）；CNA 2027-01-01T21:33:20+08:00",
+      "updated": "2027-01-01T22:18:35+08:00",
+      "affected": "version 5.9.4.1；version 3.2.7.0；version 3.3.1.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148696"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-148696"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-160013",
+      "product": "Wasiliy Strecker Contest Gallery",
+      "profile": "rce",
+      "score": 9.9,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T22:18:42+08:00（NVD）；CNA 2027-01-01T22:00:24+08:00",
+      "updated": "2027-01-01T22:18:42+08:00",
+      "affected": "低於 35.0.3",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160013"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-160013"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163877",
+      "product": "KSJaay Lunalytics",
+      "profile": "scope",
+      "score": 7.0,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T22:18:48+08:00（NVD）；CNA 2027-01-01T21:34:16+08:00",
+      "updated": "2027-01-01T22:18:48+08:00",
+      "affected": "至 0.10.23",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163877"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163877"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2024-58413",
+      "product": "VICIdial Group VICIdial",
+      "profile": "sql",
+      "score": 7.0,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:23+08:00（NVD）；CNA 2027-01-01T23:09:49+08:00",
+      "updated": "2027-01-01T23:17:23+08:00",
+      "affected": "低於 SVN 3816",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-58413"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2024-58413"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163880",
+      "product": "Countly Server",
+      "profile": "unknown",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:27+08:00（NVD）；CNA 2027-01-01T23:09:44+08:00",
+      "updated": "2027-01-01T23:17:27+08:00",
+      "affected": "低於 24.05.53；25.03.0 以上、低於 25.03.53-LTS",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163880"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163880"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163881",
+      "product": "strangerstudios Paid Memberships Pro – Content Restriction, User Registration, & Paid Subscriptions",
+      "profile": "unknown",
+      "score": 8.2,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:27+08:00（NVD）；CNA 2027-01-01T23:09:43+08:00",
+      "updated": "2027-01-01T23:17:27+08:00",
+      "affected": "低於 3.8.8",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163881"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163881"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163885",
+      "product": "HumanSignal label-studio",
+      "profile": "ssrf",
+      "score": 7.7,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:28+08:00（NVD）；CNA 2027-01-01T23:09:39+08:00",
+      "updated": "2027-01-01T23:17:28+08:00",
+      "affected": "低於 1.23.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163885"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163885"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163887",
+      "product": "huggingface_hub",
+      "profile": "supply",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:28+08:00（NVD）；CNA 2027-01-01T23:09:36+08:00",
+      "updated": "2027-01-01T23:17:28+08:00",
+      "affected": "1.9.0 以上、低於 1.29.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163887"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163887"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163888",
+      "product": "kovidgoyal calibre",
+      "profile": "unknown",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:28+08:00（NVD）；CNA 2027-01-01T23:09:35+08:00",
+      "updated": "2027-01-01T23:17:28+08:00",
+      "affected": "低於 9.22.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163888"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163888"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163890",
+      "product": "PGYER codefever",
+      "profile": "scope",
+      "score": 8.6,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:29+08:00（NVD）；CNA 2027-01-01T23:09:31+08:00",
+      "updated": "2027-01-01T23:17:29+08:00",
+      "affected": "低於 a698d5a7fe950542fdc6ae4290ff4610ce97c053",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163890"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163890"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163891",
+      "product": "PGYER codefever",
+      "profile": "unknown",
+      "score": 9.1,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:29+08:00（NVD）；CNA 2027-01-01T23:09:29+08:00",
+      "updated": "2027-01-01T23:17:29+08:00",
+      "affected": "低於 a698d5a7fe950542fdc6ae4290ff4610ce97c053",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163891"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163891"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163892",
+      "product": "aureuserp",
+      "profile": "scope",
+      "score": 7.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:29+08:00（NVD）；CNA 2027-01-01T23:09:28+08:00",
+      "updated": "2027-01-01T23:17:29+08:00",
+      "affected": "低於 1.8.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163892"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163892"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163895",
+      "product": "melgarafael DeskcommCRM",
+      "profile": "scope",
+      "score": 7.1,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:30+08:00（NVD）；CNA 2027-01-01T23:09:25+08:00",
+      "updated": "2027-01-01T23:17:30+08:00",
+      "affected": "低於 1.180.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163895"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163895"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163899",
+      "product": "ilyasakin bloodpdf",
+      "profile": "dos",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:30+08:00（NVD）；CNA 2027-01-01T23:09:20+08:00",
+      "updated": "2027-01-01T23:17:30+08:00",
+      "affected": "低於 1.7.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163899"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163899"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163900",
+      "product": "horizon-rust horizon-server",
+      "profile": "dos",
+      "score": 8.2,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:30+08:00（NVD）；CNA 2027-01-01T23:09:19+08:00",
+      "updated": "2027-01-01T23:17:30+08:00",
+      "affected": "6f8511e04a2c5c4a979fb033de5bb792b70065f3 以上、低於 71e6acbe5003f99dc06e31913d248d80b4f72ccc",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163900"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163900"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163901",
+      "product": "DavidDragonsage FooocusPlus",
+      "profile": "file",
+      "score": 7.1,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:31+08:00（NVD）；CNA 2027-01-01T23:09:18+08:00",
+      "updated": "2027-01-01T23:17:31+08:00",
+      "affected": "低於 1.1.9.02",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163901"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163901"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163904",
+      "product": "PostGIS",
+      "profile": "sql",
+      "score": 8.6,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:31+08:00（NVD）；CNA 2027-01-01T23:09:13+08:00",
+      "updated": "2027-01-01T23:17:31+08:00",
+      "affected": "2.2.0 以上、低於 3.3.11；3.4.0 以上、低於 3.4.7；3.5.0 以上、低於 3.5.8；3.6.0 以上、低於 3.6.5；3.7.0 以上、低於 3.7.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163904"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163904"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163905",
+      "product": "NocoBase",
+      "profile": "scope",
+      "score": 9.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:32+08:00（NVD）；CNA 2027-01-01T23:09:12+08:00",
+      "updated": "2027-01-01T23:17:32+08:00",
+      "affected": "低於 2.2.59",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163905"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163905"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2026-163906",
+      "product": "NocoBase",
+      "profile": "file",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:32+08:00（NVD）；CNA 2027-01-01T23:09:11+08:00",
+      "updated": "2027-01-01T23:17:32+08:00",
+      "affected": "低於 2.2.57",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163906"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163906"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2026-163907",
+      "product": "hyscaler HyScribe",
+      "profile": "dos",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:32+08:00（NVD）；CNA 2027-01-01T23:09:10+08:00",
+      "updated": "2027-01-01T23:17:32+08:00",
+      "affected": "低於 0.2.13",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163907"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-163907"
+        }
+      ],
+      "attack": "T1499.004",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2027-26731",
+      "product": "geraked phpscript-sgh",
+      "profile": "sql",
+      "score": 8.7,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:32+08:00（NVD）；CNA 2027-01-01T23:09:08+08:00",
+      "updated": "2027-01-01T23:17:32+08:00",
+      "affected": "至 1.5.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26731"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2027-26731"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    },
+    {
+      "id": "CVE-2027-26732",
+      "product": "treeverse dvc",
+      "profile": "file",
+      "score": 8.1,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:33+08:00（NVD）；CNA 2027-01-01T23:09:06+08:00",
+      "updated": "2027-01-01T23:17:33+08:00",
+      "affected": "至 3.68.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26732"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2027-26732"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2027-26734",
+      "product": "beir-cellar beir",
+      "profile": "supply",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T23:17:33+08:00（NVD）；CNA 2027-01-01T23:09:04+08:00",
+      "updated": "2027-01-01T23:17:33+08:00",
+      "affected": "至 2.2.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26734"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2027-26734"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2027-26735",
+      "product": "fritzsedlazeck Sniffles",
+      "profile": "supply",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T23:17:33+08:00（NVD）；CNA 2027-01-01T23:09:03+08:00",
+      "updated": "2027-01-01T23:17:33+08:00",
+      "affected": "2.0.1 至 2.8.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26735"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2027-26735"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2027-26736",
+      "product": "zjunlp DeepKE",
+      "profile": "supply",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T23:17:34+08:00（NVD）；CNA 2027-01-01T23:09:02+08:00",
+      "updated": "2027-01-01T23:17:34+08:00",
+      "affected": "至 2.2.7",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26736"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2027-26736"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2027-26737",
+      "product": "dmlc gluon-cv",
+      "profile": "supply",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T23:17:34+08:00（NVD）；CNA 2027-01-01T23:09:01+08:00",
+      "updated": "2027-01-01T23:17:34+08:00",
+      "affected": "至 0.10.5.post0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26737"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2027-26737"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2027-26738",
+      "product": "danielegrattarola spektral",
+      "profile": "supply",
+      "score": 8.5,
+      "score_ver": "4.0",
+      "score_source": "NVD 收錄分數（其他評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": false,
+      "published": "2027-01-01T23:17:35+08:00（NVD）；CNA 2027-01-01T23:09:00+08:00",
+      "updated": "2027-01-01T23:17:35+08:00",
+      "affected": "至 1.3.1",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26738"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2027-26738"
+        }
+      ],
+      "attack": "",
+      "attack_basis": "僅憑結構化紀錄不足以可靠對照，未強行標記。"
+    },
+    {
+      "id": "CVE-2027-26739",
+      "product": "fcwu deskduet",
+      "profile": "auth",
+      "score": 8.8,
+      "score_ver": "3.1",
+      "score_source": "NVD 收錄分數（主要評分來源；完整來源見原紀錄）",
+      "kev": false,
+      "network": true,
+      "published": "2027-01-01T23:17:35+08:00（NVD）；CNA 2027-01-01T23:08:59+08:00",
+      "updated": "2027-01-01T23:17:35+08:00",
+      "affected": "9.0.0 以上、低於 9.1.0",
+      "fix": "尚未從結構化記錄核實修補版；請以對應原廠公告為準。",
+      "sources": [
+        {
+          "source_id": "nist-nvd",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26739"
+        },
+        {
+          "source_id": "cve-program",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2027-26739"
+        }
+      ],
+      "attack": "T1190",
+      "attack_basis": "依 CVSS 與結構化 CWE 推定的防守對照；不代表已證實攻擊或實際外網可達。"
+    }
+  ]
+}
